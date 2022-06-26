@@ -1,7 +1,7 @@
 # Apricot Stone City Wiki
 _Welcome to the Apricot Stone City Dev Platform!_
 <br />
-<img src="https://user-images.githubusercontent.com/5395091/175829571-2bc77cad-bd75-48d0-83c7-301112d0e546.png" width="210" height="143" />
+![apricot_stone_city_night_icon](https://user-images.githubusercontent.com/5395091/175830425-d815ed07-26ac-4d92-ba4c-cd32dbceecae.png)
 <br />
 ## Table of contents
 * Architect's "how to" guide
