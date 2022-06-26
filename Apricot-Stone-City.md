@@ -1,5 +1,6 @@
 # Apricot Stone City Wiki
 _Welcome to the Apricot Stone City Dev Platform!_
+![apricot-fruit-circle-icon-509169](https://user-images.githubusercontent.com/5395091/175829571-2bc77cad-bd75-48d0-83c7-301112d0e546.png)
 ## Table of contents
 * Architect's "how to" guide
 * Neighborhoods
