@@ -1,9 +1,11 @@
-# Intro
-_Welcome to the Apricot Stone City Dev Platform._
-
+# Apricot Stone City Wiki
+_Welcome to the Apricot Stone City Dev Platform!_
+## Table of contents
+* Architect's "how to" guide
+* Neighborhoods
+> * Welcome wagon
 ## Overview
 The goal of this wiki is provide a community space for developing content for the interactive Apricot Nut City game.
-
 ## Terminology 
 Throughout this wiki, you will see the following domain specific terms used. We introduce these here with their definitions.
 ### Architect
@@ -30,4 +32,5 @@ This means converting convo scripts into runnable chatbot code.
 Code that is running on a remote server and can be used by anyone in the real world at any time (unless the remote server crashes).
 ### Local
 Code that is running on a personal computer and can be used by anyone in the real world only as long as the personal computer is running the server.
-
+## Architect's "how to" guide
+TODO (Dylan)
