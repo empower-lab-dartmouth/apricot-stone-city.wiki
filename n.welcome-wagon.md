@@ -12,4 +12,8 @@ none
 This is the first neighborhood that explorers see, it's essentially our onboarding. It should be delightful, engaging, and introduce users to some key guides and skills for the game.
 
 ### Convo scripts
-* welcome script
+* [opening, setting the scene](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.welcome-wagon.welcome-to-the-neighborhood)
+> Narrator sets the scene: you are a traveller coming to Apricot Stone City
+* Ruby welcomes you:
+> Ruby rides in a on a wagon and offers you gifts and tells you about places you should check out in the city.
+ 
