@@ -51,6 +51,7 @@ other abbreviations:
 ### Creating learning missions
 Learning missions should be created with following header content structure: 
 * mission content
+* Linked neighborhood planning pages
 * milestones (optional)
 * assessment (optional)
 * reason for inclusion (optional)
@@ -62,8 +63,14 @@ Story ore pages should be created with following header content structure:
 * Raw content links
 * Field Interview Notes
 
-### Creating story ore pages 
+### Creating neighborhood planning pages 
 Story ore pages should be created with following header content structure: 
-* Metadata
-* Raw content links
-* Field Interview Notes
+* Linked story ore pages
+* Linked learning missions pages
+* Neighborhood Plan with links to convo scripts
+
+### Creating convo script pages
+Story ore pages should be created with following header content structure: 
+* Linked neighborhood
+* Linked learning mission
+* Convo script (using hyperlinks to handle choices)
