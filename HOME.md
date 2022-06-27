@@ -64,13 +64,20 @@ Story ore pages should be created with following header content structure:
 * Field Interview Notes
 
 ### Creating neighborhood planning pages 
-Story ore pages should be created with following header content structure: 
+Neighborhood planning pages should be created with following header content structure: 
 * Linked story ore pages
 * Linked learning missions pages
 * Neighborhood Plan with links to convo scripts
 
+### Guide pages 
+Guide pages should be created with following header content structure: 
+* Guide function
+* Related guides (links)
+* Guide traits
+* Guide character arc (with links to convos or neighborhoods)
+
 ### Creating convo script pages
-Story ore pages should be created with following header content structure: 
+Convo script pages should be created with following header content structure: 
 * Linked neighborhood
 * Linked learning mission
 * Convo script (using hyperlinks to handle choices)
