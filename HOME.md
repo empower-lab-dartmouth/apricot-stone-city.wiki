@@ -15,6 +15,8 @@ Throughout this wiki, you will see the following domain specific terms used. We 
 Someone who is involved in creating content on the wiki and/or developing the chatbot itself.
 ### Learning mission
 A learning mission is a concept, often framed as a definition of a term or a series of milestones, that the architects have decided should be a learning objective for the platform.
+### Guide
+A character who repeatedly appears in the game and plays a particular role in moving the plot or learning missions along.
 ### Story ore
 A story from the real world that is put onto the wiki by an architect. Story ore can include text, audio, video, etc.
 ### Townsperson
