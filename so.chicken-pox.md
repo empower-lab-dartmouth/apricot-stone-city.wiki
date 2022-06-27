@@ -2,7 +2,7 @@
 ## Metadata
 * Date of interview: June 26, 2022 6:40PM 
 * Name of interviewee: Lilia
-* Architect conducting interview: @alyay000
+* Architect conducting interview: @alyayooo
 * Location where interview was conducted: Lily's Grandma's and sister's house
 * Age of interviewee: 17
 ...
