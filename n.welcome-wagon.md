@@ -1,5 +1,7 @@
 owners: @dylanedwardmoore
 # [neighborhood] Welcome wagon
+![Localogy-Insights-Newsletter-HEADLINE-STORY-GRAPHIC-33](https://user-images.githubusercontent.com/108260573/175900147-989ac677-dc4b-4150-8329-7ed5cfc45226.png)
+
 ## Linked story ore pages
 none
 ## Linked learning missions pages
