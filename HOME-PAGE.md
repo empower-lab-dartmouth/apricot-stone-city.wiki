@@ -36,4 +36,34 @@ Code that is running on a remote server and can be used by anyone in the real wo
 ### Local
 Code that is running on a personal computer and can be used by anyone in the real world only as long as the personal computer is running the server.
 ## Architect's "how to" guide
-TODO (Dylan)
+### Organization
+All pages in the wiki should be named with the following structure, with words separated by dashes:
+[page type abbreviation].[page subtype/subtype abbreviation, if applicable].[page name].[page name index, if applicable]
+For instance:
+lm.machine-learning.supervised-learning.definitions
+
+other abbreviations:
+* Story ore -> so
+* world design -> wd
+* convo blueprint -> cb
+* neighborhood -> n
+
+### Creating learning missions
+Learning missions should be created with following header content structure: 
+* mission content
+* milestones (optional)
+* assessment (optional)
+* reason for inclusion (optional)
+* reference links (optional)
+
+### Creating story ore pages 
+Story ore pages should be created with following header content structure: 
+* Metadata
+* Raw content links
+* Field Interview Notes
+
+### Creating story ore pages 
+Story ore pages should be created with following header content structure: 
+* Metadata
+* Raw content links
+* Field Interview Notes
