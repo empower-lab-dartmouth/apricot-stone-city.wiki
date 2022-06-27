@@ -1,3 +1,4 @@
+owners: @alyayooo
 # [Story Ore] Chicken Pox
 ## Metadata
 * Date of interview: June 26, 2022 6:40PM 
