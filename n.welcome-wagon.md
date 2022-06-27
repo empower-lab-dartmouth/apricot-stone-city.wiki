@@ -2,7 +2,7 @@
 ## Linked story ore pages
 none
 ## Linked learning missions pages
-TODO: (create learning missions for how to use the game)
+[TODO](@dylanedwardmoore): (create learning missions for how to use the game)
 
 ## Neighborhood Plan with links to convo scripts
 ### Objective: 
