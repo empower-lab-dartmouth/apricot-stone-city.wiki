@@ -1,6 +1,4 @@
-###
-page owners:
-@dylanedwardmoore
+owners: @dylanedwardmoore
 
 # Apricot Stone City Wiki
 _Welcome to the Apricot Stone City Dev Platform!_
