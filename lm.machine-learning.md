@@ -4,7 +4,7 @@ owners: @dylanedwardmoore
 # Definitions:
 ## Machine learning
 A statistical based approach to finding patterns in real world data and using these patterns to make predictions about the future/
-## Supervised learning (bonus)
+## Supervised learning
 A set of machine learning problems and approaches where training data can be considered as a key-value labeled pair, that is: where every training example has a provided “correct” answer.
 ## Classification
 A subset of supervised learning problems where the labels, aka  “correct answers,” are a discrete set, that is. (for example: either “apples,” “oranges,”  or “pears”).
