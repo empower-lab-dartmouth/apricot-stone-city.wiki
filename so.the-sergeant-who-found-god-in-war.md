@@ -19,9 +19,10 @@ So what was the reason of his malady? It surely remained a mystery to the doctor
 Although he felt as if he was receiving a sign. 
 Finally, he got pneumonia. He was held in a hospital, even though he tried "escaping" many times. 
 "Escaping is a little a exxagerrated, but my doctor surely felt me trying to get away. I was always saying, like ''hey doc, I'm going back to my friends today, aren't I?'' but he always said 'not today, pal'."
-
-One day the doctor almost gave in and let him go, but decided at the last moment not to. 
-"I almost got into the car assigned for the soldiers to go into for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there," he said with a sad smile. 
-"I was grieving my friends but grateful to God for saving my life."
+As the days went by, he went to the church again, praying and enjoying the morning service. 
+"After the service I felt drawn to pick up a book from the altar, even though I didn't know what the book was. The name wasn't visible. I grabbed it and felt God call my name and I immediately felt myself think 'this is how I win.' And I don't just mean war. I meant life. I meant I would win the great battle of life if I remained loyal to 'this'. When I picked it up, surely it was the Bible. I opened the book and a note fell from the book. 'This is how you win' it said. Words written from God's breath." The interview was conducted in Armenian, and the word Bible in this language means "God's Breath" or something written by God's breath. Therefore, the Bible, belief and religion is how he believed he'd win. It gave me hope and peace to some extent.
+One day, at the hospital, the doctor almost gave in and let him go, but decided at the last moment not to. 
+"I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there," he said with a sad smile. 
+"I was grieving my friends but grateful to God for sparing my life."
 He found God and never let go ever since. He is guided by belief, hope and kindness. 
-"I recieved other signs that signified my victory in life. I will always win if I stick to what I believe in. I will be on the side of good and kindness." 
+"I received my signs and found God. Those signs showed me how to achieve my victory in life. I will always win if I stick to what I believe in. I don't mean that I'd win by doing something selfish or evil. I would win on the side of 'the good' and hopefully save someone during my journey. I will be on the side of good and kindness."  
