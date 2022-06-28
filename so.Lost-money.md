@@ -1,4 +1,4 @@
-owners: @NaneYeng & 
+owners: @NaneYeng & @vermitchel
 # [Story Ore] Lost money
 ## Metadata
 * Date of interview: June 27, 2022 2:30PM 
