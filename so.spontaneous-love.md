@@ -25,6 +25,7 @@ This might have sounded cheesy, but that was a regular line to hear at our house
 My mom cut him off again. "Which ones?" she asked.
 He shrugged and said "You'll never know," and winked.
 "Anyway," he continued, "next I took her near the city center Opera House, where my car was parked. It had been broken for two weeks and I had left it there."
+
 "He told me 'Even though it's broken, I have a car, just so you know.' which wasn't very impressive, but rather ridiculously funny." mom said.
 "Yeah, laughed hard at that one, didn't you? My guitar though impressed you more, didn't it?" dad asked.
 
