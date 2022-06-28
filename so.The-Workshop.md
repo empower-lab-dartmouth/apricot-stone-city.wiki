@@ -1,5 +1,5 @@
 owners: @NektarMelikyan
-# [Story Ore] Chicken Pox
+# [Story Ore] The Workshop
 ## Metadata
 * Date of interview: June 24, 2022 4:30PM 
 * Name of interviewee: Anahit
