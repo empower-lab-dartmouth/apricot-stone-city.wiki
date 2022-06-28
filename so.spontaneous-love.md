@@ -55,7 +55,7 @@ They went on their Honeymoon to a town specifically known for their skiing resor
 
 They had a lot of fun stories, but somehow, during the actual interviews, people get philosophical and symbolic. No actual stories told, if not lead into it. But since I knew some of their stories I can confidently share the day I was born. And not just a story about it, I actually share a birthday! With my dad!
 
-It was my dad's 33rd birthday and mom was pregnant with me. She bought cake for dad, like a feisty pregnant lady she is, she didn't even feel the contractions! She went to the doctor's for a weekly check-up and the doctor said "Well, get settled in, you're about to give birth." and my mom didn't think she was actually about to give birth so she said "Oh, my husband's birthday is today, can we do it tomorrow?" The nurses looked at my mom, holding a birthday cake and balloons, showing no pain at all, and they realize she's actually serious! 
+It was my dad's 33rd birthday and mom was pregnant with me. She bought cake for dad, like a feisty pregnant lady she is, she didn't even feel the contractions! She went to the doctor's for a weekly check-up and the doctor said "Well, get settled in, you're about to give birth." and my mom didn't think she was actually about to give birth so she said "Oh, my husband's birthday is today, can we do it tomorrow?" The nurses looked at my mom holding a birthday cake and balloons, showing no pain at all, and they realize she was actually serious! 
 
 
 
