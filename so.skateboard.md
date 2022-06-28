@@ -9,4 +9,8 @@ owners: @NektarMelikyan
 ...
 ## [Raw Data](https://drive.google.com/file/d/1Jbfv1QpHib4Q544jVpj0JYv7xmLcWT09/view?usp=sharing)
 ## Field Notes Summary
-She wanted skateboard. When her brother had come from USA, he brought with him skateboard for his sister. The last time Sona's stomach hurt laughing happened when she was at exam and suddenly her classmate entered and told a teacher that the teacher was so kind, cute, friendly person that she has ever seen. She told that to the teacher because she didn't study her exam. The teacher said that he was not going to give mark without answering questions. And then the class started laughing. 
+She wanted skateboard. When her brother had come from USA, he brought with him skateboard for his sister. 
+The last time Sona's stomach hurt laughing happened when she was at exam and suddenly her classmate entered and told a teacher that the teacher was so kind, beautiful, friendly person that she has ever seen. She told that to the teacher because she didn't study her exam. The teacher said that he was not going to give mark without answering questions. And then the class started laughing.
+Sona's favourite location is everywhere in Yerevan, where you can find a little group of people. When she goes there, she starts listening music and thinking.
+Sona told that she had joyful memories with her father, because she loves her father so much. He is very friendly, kind person.
+She told that she had player that she associate it with joy and she takes that with her everywhere.
