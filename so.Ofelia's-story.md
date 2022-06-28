@@ -1,5 +1,5 @@
 owners: 
-# [Story Ore] Chicken Pox
+# [Story Ore] 
 ## Metadata
 * Date of interview: June 24, 2022 2:52PM 
 * Name of interviewee: Ofelia
