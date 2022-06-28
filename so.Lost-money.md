@@ -12,9 +12,8 @@ owners: @NaneYeng & @vermitchel
 _The story is inspired by the interview with this anonymous person._
 Nare was cleaning her room, when suddenly she found an old dusty journal in the shells above her desk. It was small but heavy of joyful memories. 
 ![journal](https://user-images.githubusercontent.com/44678642/176141992-bcc56702-e807-423b-814a-7cf5a2b09e61.jpg)
-Nare sat on the edge of her bed and started to browse through her personal journal. Each page was full of stories and stickers - like any teenager would decorate. While Nare was flip through the journal, 
-Adventures
-Went to Georgia with mother and sister: cool girls trio 
-Had to go to another city, half way through it, when they had to sit on the bus, they found out they have left money in the hotel. The bus was leaving already. Canceled the bus trip, used taxi to go back to hotel. It was all of their savings, they laugh a lot about it. still had 7 days to leave with no money
 
-Old personal journal with lots of joyful memories.
+Nare sat on the edge of her bed and started to browse through her personal journal. Each page was full of stories and stickers - like any teenager would decorate. While Nare was flipping through the journal, a ticket of Georgia caught her attention. The trip was long time ago, but memories were fresh as if it happened yesterday. A trio of cool girls - Nare, her mother and sister - were walking in the streets of Georgia, taking selfies, buying new clothes and souvenirs for friend.  
+
+Adventures
+Had to go to another city, half way through it, when they had to sit on the bus, they found out they have left money in the hotel. The bus was leaving already. Canceled the bus trip, used taxi to go back to hotel. It was all of their savings, they laugh a lot about it. still had 7 days to leave with no money
