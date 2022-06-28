@@ -1,6 +1,6 @@
 owner: Lusine77777
 # [Story Ore] Shushanik
-##Metadata
+## Metadata
 * Date of interview: June 27
 * Name of interview: Shushanik
 * Architect conducting interview: @Lusine77777
