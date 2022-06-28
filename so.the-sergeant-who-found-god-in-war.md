@@ -9,4 +9,4 @@ owners: @alyayooo
 ## [Raw Data](https://drive.google.com/drive/folders/1CSzrb3iFn8QsBxXcEbOlW7BQjkqF-R4n)
 ## Fiend Notes Summary
 
-The sergeant whose life got saved by fainting and pneumonia. 
+This is a story about a sergeant whose life got saved by fainting and pneumonia. We approached the man who was sketching the view of the Kievyan bridge from the park, sitting on a wooden board and listening to [A Little Less Conversation by Elvis Presley](https://www.youtube.com/watch?v=9fVF-FAaZDM) 
