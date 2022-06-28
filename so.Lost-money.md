@@ -17,7 +17,4 @@ Nare sat on the edge of her bed and started to browse through her personal journ
 
 ![trio](https://user-images.githubusercontent.com/44678642/176145115-c5b770e3-deed-4fa1-9033-b920364491d2.jpg)
 
-"OMG, I thought we will never get home. I was so scared that I was laughing all the way of getting back of hotel))". Nare started laughing so hard. They still had 7 days to survive in Georgia
-
-Adventures
-Had to go to another city, half way through it, when they had to sit on the bus, they found out they have left money in the hotel. The bus was leaving already. Canceled the bus trip, used taxi to go back to hotel. It was all of their savings, they laugh a lot about it. still had 7 days to leave with no money
+"OMG, I thought we will never get home. I was so scared that I was laughing all the way of getting back of hotel))". Nare started laughing so hard. They still had 7 days to survive in Georgia, but as they got on a bus to move to another city, suddenly they realized they have left all of the money in the hotel room. "We canceled our bus trip and now we are in a taxi. If we don't manage to get to the hotel by 2 PM, the money will probably be gone. Hotel service will start cleaning the room!!!". The smile in Nare's face became larger and she continued reading: "Thank god! Lol, everything is fine. Our money is with us, and we are now on the way to X city!!!!"
