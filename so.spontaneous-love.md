@@ -2,7 +2,7 @@ owners: @alyayooo
 # [Story Ore] Spontaneous Love
 ## Metadata
 * Date of interview: June 27, 2022 10:33 PM 
-* Name of interviewee(s): Nana (mother) and Karen (father)
+* Name of interviewee(s):anonymous
 * Architect conducting interview: @alyayooo
 * Location where interview was conducted: our family house
 * Age of interviewee: 41 (mother) 50 (father)
