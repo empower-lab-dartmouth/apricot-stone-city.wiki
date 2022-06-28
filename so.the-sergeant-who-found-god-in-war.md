@@ -18,4 +18,10 @@ The next couple of weeks, he continued fainting, but everytime the doctors check
 So what was the reason of his malady? It surely remained a mystery to the doctors. 
 Although he felt as if he was receiving a sign. 
 Finally, he got pneumonia. He was held in a hospital, even though he tried "escaping" many times. 
-"Escaping is a little a exxagerrated, but my doctor surely felt me trying to get away. I was always saying, like ''hey doc, I'm going back to my friends today, aren't I?'' but he always said 'not today, pal'. 
+"Escaping is a little a exxagerrated, but my doctor surely felt me trying to get away. I was always saying, like ''hey doc, I'm going back to my friends today, aren't I?'' but he always said 'not today, pal'."
+
+One day the doctor almost gave in and let him go, but decided at the last moment not to. 
+"I almost got into the car assigned for the soldiers to go into for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there," he said with a sad smile. 
+"I was grieving my friends but grateful to God for saving my life."
+He found God and never let go ever since. He is guided by belief, hope and kindness. 
+"I recieved other signs that signified my victory in life. I will always win if I stick to what I believe in. I will be on the side of good and kindness." 
