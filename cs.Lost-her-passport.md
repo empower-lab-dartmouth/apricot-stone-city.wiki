@@ -12,7 +12,7 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 
 > **Carol arrives at the cafe** with the intensions of getting her head clear of all the stress she encountered today And also at the same time she can try to communicate with the locals , _she tries to kill two birds with one stone_. At the cafe she sees locals and **Carol tries to communicate with them** but she is unsuccessful because the locals don't speak her language. Through the pressure she gets angry and frustrated and decides to leave the cafe.
 
-* She decides to walk
+* [She decides to walk](#she-decides-to-walk)
 
 ## Get a shelter
 
@@ -20,7 +20,7 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 
 <img src="https://gorgeghamian.files.wordpress.com/2011/08/photo1239.jpg" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="400" height="300" />
 
-* She decides to walk
+* [She decides to walk](#she-decides-to-walk)
 
 ***
 
