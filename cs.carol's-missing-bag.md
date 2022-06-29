@@ -6,7 +6,9 @@ owners: @NektarMelikyan, @monicaharutyunyan
 * [She can't find her baggage.](#she-cant-find-her-baggage)
 
 
-![](https://media.istockphoto.com/vectors/two-travel-suitcases-with-tags-and-stickers-vector-id539684330?k=20&m=539684330&s=612x612&w=0&h=AiDEJhCmOY8djz7qxt8kNPCKNeuNV-kZyDEjLE6457A=)
+![](https://media.istockphoto.com/vectors/two-travel-suitcases-with-tags-and-stickers-vector-id539684330?
+k=20&m=539684330&s=612x612&w=0&h=AiDEJhCmOY8djz7qxt8kNPCKNeuNV-kZyDEjLE6457A=)
+
 ## She take someone else's baggage.
 >Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think that is my baggage with you, if you don't mind can we check it?". Carol agrees. They find out that the baggage do not belong to Carol. Carol's bags are missing.
 * Carol decides to walk.
