@@ -27,13 +27,13 @@
 
 **_Taxi Driver:_** Vochinch! I speak English very well! Where are we going qurs?
 
-Carol absent-mindedly looks outside the window. The rain pours even harder.
+> Carol absent-mindedly looks outside the window. The rain pours even harder.
 
 **_Carol:_** Uuuuh... To the Center of the City, I guess?
 
 **_Taxi Driver:_** Where?
 
-Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
+> Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
 
 * [Carol takes her phone from her bag.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-takes-off-her-phone)
 * [Carol tries to describe the place.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-tries-to-describe)
@@ -48,9 +48,9 @@ Carol realizes that she has to talk as simply as possible. She nervously licks h
 
 _**Taxi Driver:**_Haaaaaaaaa! Kentron? Eh Center?
 
-Carol eagerly bobs her head.
+> Carol eagerly bobs her head.
 
-_**Taxi Driver:**_OK!
+ _**Taxi Driver:**_OK!
 
 # Carol tries to describe
 
