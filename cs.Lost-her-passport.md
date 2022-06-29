@@ -27,3 +27,5 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 ## She decides to walk
 
 > She's not sure where she's going, she's just upset. Carol is soaking wet after just a few blocks. It's pouring.
+* Shelter at the Cascade.
+* She doesn't know where, she just goes.
