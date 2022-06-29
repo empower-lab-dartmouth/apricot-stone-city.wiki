@@ -96,4 +96,4 @@ Carol in google translate: I am sorry, who are you. Who were you talking to just
 
 Google Translate: My name is Anoush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
-> Carol is confused who is this Arpi, or whether Arpi is a she or he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
+> Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
