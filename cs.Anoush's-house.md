@@ -6,3 +6,9 @@ Carol, Arpi and Anoush just entered Anoush's house. Anoush's father welcomed the
 Hosts offer Carol to eat Armenian food. At first, she refuses, because she felt shy. Then, hospital armenian family asks once more and she takes the offer.
 * Carol eats Tolma.
 * Carol eats Khorovats
+
+## Carol eats Tolma.
+Carol falls in love with tolma and eats whole plate of tolma. Anoush also offers her to add more, but she already felt full.
+## Carol eats Khorocats
+Carol eats a big piece of Khorovats and likes it so much.
+
