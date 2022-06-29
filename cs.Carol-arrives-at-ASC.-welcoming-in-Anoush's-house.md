@@ -30,10 +30,16 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 > Hayk tells about her granddaughter Shushanik, who is currently studying in the USA. He also tells about the likes of Shushanik when she was little. The thing that brought her joy the most was collecting flowers and catching fish with her grandpa.
 
 -Pap ba hishum es vor mer shuny korel er, Shushans el shat er neghvel,-says Anoush.
+
 -Ha hishum em, vonc chem hishum,- Hayk replies with a smile.
+
 -Whaaaaat? ,-Carol asks because she can't understand anything. 
+
 -Uremn Carol jan, once our dog was missing. His name was Chalo.Everyone was sad about it except one person. It was her dear grandfather,-Anoush starts to explain excitingly.
--To be honest Carol jan I hated that dog and I was happy when it was missing,-says Hayk,-Anyway, my Shushanik was really sad and I suggested going to the mountains and collecting some flowers. And we went to the place which always brought us harmony and joy. It was the native mountains of our dear Lori. I promise you one day we'll go there together. So long story short, my happiness didn't last long, when we came back home Chalo was home and was playing ball with Garnik.
+
+-To be honest Carol jan I hated that dog and I was happy when it was missing,-says Hayk,
+
+-Anyway, my Shushanik was really sad and I suggested going to the mountains and collecting some flowers. And we went to the place which always brought us harmony and joy. It was the native mountains of our dear Lori. I promise you one day we'll go there together. So long story short, my happiness didn't last long, when we came back home Chalo was home and was playing ball with Garnik.
 
  
 
