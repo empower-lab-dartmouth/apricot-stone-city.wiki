@@ -5,7 +5,7 @@ owners: @10Arman10 @ArsenDarbiny
 How would anyone even contact her if they did find the passport?
 She realizes she'll definitely be missing her planned might well be stuck in Armenia for a while.
 
-* Grab a drink
+* [Grab a drink](#grab-a-drink)
 * Get a shelter
 
 ## Grab a drink
