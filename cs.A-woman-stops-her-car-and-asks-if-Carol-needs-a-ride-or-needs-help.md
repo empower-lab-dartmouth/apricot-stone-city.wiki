@@ -1,23 +1,59 @@
 owners: @Lusine77777 @AniDashyan7
 ## Introduction
 > It's raining heavily. Carol is wet and frustrated. She doesn't know where she is. A car stops and the driver is a woman who asks if she wants a ride.
-The woman says: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
-Carol responds: I'm sorry, what? I don't speak armenian.
+
+
+The woman: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
+
+
+Carol: I'm sorry, what? I don't speak Armenian.
+
+
 * [The woman knows English](#The-woman-knows-English)
 * [The woman does not know English](#The-woman-does-not-know-English)
+
+
 ## The woman knows English 
-> She says: Oh, I can take you by car if you want. Otherwise you'll catch cold.
+> The woman: Oh, I can take you by car if you want. Otherwise you'll catch cold.
+
+
   * [She refuses](#She-refuses)
   * [She accepts the ride](#She-accepts-the-ride)
+
+
 ## She refuses
->Carol replies: I already had enough, I don't need your help, I am strong and independent, okay?!
+
+
+>Carol: I already had enough, I don't need your help, I am strong and independent, okay?!
+
+
 The woman is frightened and rides away.
   
 ## She accepts the ride
+
+
 > Carol thanks the lady and gets into the car.
->The woman introduces herself saying that her name is Anoush. 
->Anoush calls her mom Arpi and confirms that she is on her way to Cascade.
->Anoush and Carol go to Cascade and pick up Arpi.
+
+
+The woman: My name is Anoush, by the way. And what is yours.
+
+Carol: Um... Carol. My name is Carol.
+
+
+>Anoush takes out her phone and starts to call someone. She then talks to somebody in her native language. Carol is confused and a little bit scared, because she doesn't understand. Anoush stops talking.
+
+Carol: Sorry... Um... To whom were you talking to?
+
+Anoush: Oh! it was my daughter! Arpi! She actually works in a museum nearby.
+
+> The car started to move again. Carol panicked more.
+
+Carol: Hey! Where are we going?!
+
+Anoush: Don't worry dear. We are going to pick up my daughter from Cascade. Then I am gonna take you to our house, since you lost your bag you can't go to any hotel and I can't just let you stay under the rain. 
+
+
+>The car stops. Carol looks out of the window and sees a big statue of some man. The man was standing behind what appeared to be a table. He put both of his hands on the table and appeared to be thinking.
 
 ## The woman does not know English
   * Knowing that Carol only speaks English she rides away.
