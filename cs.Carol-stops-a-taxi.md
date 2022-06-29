@@ -24,6 +24,7 @@
 
  **_Taxi Driver:_** Oqey 
 
+> They drive in silence
 
 ## sorry I only speak English
 
@@ -68,6 +69,8 @@ _**Taxi Driver:**_ Kentron? Eh Center?
 > Carol smiled. She calmed down a little bit.
 
  _**Taxi Driver:**_ Oqey.
+
+## During the taxi ride
 
  _**Taxi Driver:**_ So, qurs, u tink I alvays been a taxi drayver?!?!?!?!?! NOoOoO!?!?!?!?! I do it for hobi! I am internacional biznesmen! Do u even nou vat bizneses I do beq in my deyz?!? Our Prezident axpersa (my brother), my brat (brother), my bro, femili u nou? 
 
