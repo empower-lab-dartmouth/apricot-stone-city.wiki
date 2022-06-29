@@ -70,8 +70,8 @@ Carol: Hey! Where are we going?!
 
 Anoush: Don't worry dear. We are going to pick up my mother from Cascade. Then I am gonna take you to our house, since you lost your bag you can't go to any hotel and I can't just let you stay under the rain. 
 
+* [They continue driving](#they-continue-driving)
 
->The car stops. Carol looks out of the window and sees a big grey statue of some man. The man is standing behind what appeared to be a table. He put both of his hands on the table and appeared to be thinking.
 
 ## The woman does not know English
 
@@ -90,10 +90,44 @@ Google Translate: Hello. Why are you out here under the rain. You will catch col
 
 > Carol stops to think for a moment. She realizes that she has no other options left. She hesitantly opens the door of the car and gets in. The woman looks pleased. The woman takes out her phone and starts to call someone. She then talks to somebody in her native language. Carol is confused and a little bit scared, because she doesn't understand. The woman stops talking. Carol takes out her own phone and types the following in Google translate.
 
-Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you taking me?
+Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you going to take me?
 
 > The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
 
 Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
 > Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
+* [They start driving](#they-start-driving)
+
+## They start driving
+
+> Carol sees a man on the street, as their car pulls up next to him, she questionably looks at Anoush. 
+**_"So her mother is this guy? Nah, can't be. too young." Carol thinks to herself._**
+
+"This isn't my mother, but don't worry, he's harmless." the translator voices. 
+* [the man gets into the car](#the-man-gets-into-the-car)
+
+## They continue driving
+> Carol sees a man on the street, as their car pulls up next to him, she questionably looks at Anoush. 
+**_"Her mother is a guy? Nah, can't be. too young. Although, you never know these days." Carol thinks to herself._**
+
+"This isn't my mother, but don't worry, he's harmless."
+* [the man gets into the car](#the-man-gets-into-the-car)
+
+## The man gets into the car
+
+"Barev dzez! Barev, Anoush jan. (Hello! Hello, dear Anoush) Amerikacia?" the man asks as soon as he gets into the backseat of the car. 
+
+Carol sees Anoush nod and is completely baffled, but she makes out the word **_America_** in that sentence. 
+
+"Nice to meet you! I'm Artak! Anoush's friend. Welcome to Apricot City! Are you American? What city are you from?" Artak tells Carol. 
+
+"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback, when Artak takes her hand and kisses it.
+
+"So, Carol, are you a believer in God?" Artak asks her.
+
+"Not really. I was raised in a religious 
+
+
+
+ 
