@@ -62,4 +62,10 @@ _**Carol:**_ Umm... City!
 
 **_Carol:_** Center!
 
+_**Taxi Driver:**_ Kentron? Eh Center?
+
+> Carol smiled. She calmed down a little bit.
+
+ _**Taxi Driver:**_ OK.
+
 
