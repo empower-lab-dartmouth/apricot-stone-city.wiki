@@ -15,11 +15,11 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 
 > Carol starts to feel very excited as she begins to experience cultural shock. Anoush's brother, Garnik explains why is the carpet on the wall, explains a lot of Armenian traditions and suggests to go up to the second floor of the house. As they go up she notices that the volume of a pleasant melody starts increasing
 * [she asks what music is that](#She-asks-about-music) 
-* [she walks down the hall and enters the last opened door](#She-enters-open-door)
+* [she walks down the hall and enters the last opened door](#She-enters-the-open-door)
 ## She-asks-about-music
 > Garnik tells about the singer, Aram Asatryan and shows his gradpas collection of tapes of Aram Asatryan's best hits. Carol feels a lot better and excited she wants to listen more from that artist. They play some of the cassettes and she recognizes [one of them ](https://www.youtube.com/watch?v=XGzpU15nkLU). it was playing in the taxi earlier today. She tries to sing along and they both burst out laughing as she can't pronounce most of the words correctly and just makes some funny sounds.
 * [they hear a voice from downstairs](#Arpi-calls-them-downstairs)
-## She-enters-open-door
+## She-enters-the-opened-door
 > when she enters the door, she sees a room full of old stuff. Radios, TVs, a rusty bike with deflated wheels. Every item there looked like if it could speak it would tell so many interesting stories about the past of this family. 
 * [they hear a voice from downstairs](#Arpi-calls-them-downstairs)
 ## Arpi-calls-them-downstairs
