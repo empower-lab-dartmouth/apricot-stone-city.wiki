@@ -1,0 +1,26 @@
+owners: @gagasik
+## walk-under-the-rain
+> It is raining cats and dogs, she's frustrated and angry. She makes a decision to walk, despite the weather and her wet, soggy shoes. 
+
+> "This was supposed to be a good trip! I should've just stayed at the airport!"
+
+## Carol-is-in-despair
+> After walking for about what feels like eternity, she gives up on her mission of just walking. She is tired as fork, her feet can't bear it anymore. 
+
+> "What the heck is this woman even thinking?!" the left foot mumbles grumpily. 
+
+> "Don't you remember the last guy she went on a date with?! Her brain is just a meaty greek nut!" the right foot responds.
+
+> She crashes on the wet concrete and sees a 13 year old boy in a yellow raincoat running after a paper boat. She sees that the boat falls into the sewers and the boy follows the boat, attempting to get it back.  
+ Carol thinks she hears something crash. She looks in the direction of the noise. Turns out it was a cat jumping into a trash can. 
+
+* [turn back](#turn-around)
+* [go check on the cat](#go-check-the-cat)
+
+## turn-around 
+
+> As soon as she turns back, a blue car stops by...
+
+## go-check-the-cat
+
+>
