@@ -28,6 +28,7 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 > Carol walks in to the guest-room. Her eyes go wide from the view of a huge table with more than 15 plates on it. Arpi realizes that Carol looks amazed from the variety of food. They sit and have dinner while listening to Aram Asatryan's best hits. 
 > Around the dinner table Carol and the other members of Anoush's family start to tell stories. 
 > Hayk tells about her granddaughter Shushanik, who is currently studying in the USA. He also tells about the likes of Shushanik when she was little. The thing that brought her joy the most was collecting flowers and catching fish with her grandpa.
+
 -Pap ba hishum es vor mer shuny korel er, Shushans el shat er neghvel,-says Anoush.
 -Ha hishum em, vonc chem hishum,- Hayk replies with a smile.
 -Whaaaaat? ,-Carol asks because she can't understand anything. 
