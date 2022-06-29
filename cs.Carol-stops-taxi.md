@@ -8,19 +8,19 @@
 * [**_Carol:_** Sorry, I only speak English. ](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#sorry-i-only-speak-english)
 # I don't understand
 
-> **_Taxi Driver:_** Why so munat qurs? 
+ **_Taxi Driver:_** Why so munat qurs? 
 
 
 > Carol gets in and angrily slams the door. 
 
 
-> **_Carol:_** Drive me to the Center of the City! 
+ **_Carol:_** Drive me to the Center of the City! 
 
 
 > Taxi driver rolls his eyes. 
 
 
-> **_Taxi Driver:_** OK. 
+ **_Taxi Driver:_** OK. 
 
 
 # Sorry, I only speak English
