@@ -1,8 +1,6 @@
 owners: @NektarMelikyan, @monicaharutyunyan
 ## carol's-missing-bag
->Carol's bags are missing, the airport promises they'll find them, but they were put on a different plane, bound for a distant country.
-
-At first Carol check out and then she goes to take her baggage. She is at the line, trying to find her baggage. Carol has bad feeling and restless standing at the line. Someone hit her shoulder and go away. Carol feels unconfident in Apricot Stone City.
+>At first Carol check out and then she goes to take her baggage. She is at the line, trying to find her baggage. Carol has bad feeling and restless standing at the line. Someone hit her shoulder and go away. Carol feels unconfident in Apricot Stone City.
 * [She takes someone else's baggage.](#she-takes-someone-elses-baggage).
 * [She can't find her baggage.](#she-cant-find-her-baggage).
 ## She take someone else's baggage.
