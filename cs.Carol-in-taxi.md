@@ -35,8 +35,10 @@ Carol absent-mindedly looks outside the window. The rain pours even harder.
 
 Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
 
-* 
+* [Carol takes her phone from her bag.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-takes-off-her-phone)
 
 # Carol takes off her phone
+
+# Carol tries to describe
 
 
