@@ -43,25 +43,44 @@ Arpi: It happened when my daughters were still little girls. I have two daughter
 Arpi: Seems like my daughter arrived. I am leaving and my offer still stands you may come still come to stay at our house overnight. You are having a hard time with no language and friends to help and all. I just want to help you out.
 
 * [Decline the invitation](#Carol-declines-the-offer)
-* [Accept](#Carol-accepts-the-offer)
+* [Accept the invitation](#Carol-accepts-the-offer)
 
 ## Carol declines the offer
->They go home together.
 
-## They-get-Carol-to-hotel
-> Anoush gives Carol her phone number and asks to call her if she needs help. Carol realizes that she has no money after their departure.
-* [She calls Anoush](#She-calls-Anoush)
-* [Carol tries to stay at hotel](#Carol-tries-to-stay-at-hotel)
+> Arpi looks displeased. 
 
-## She-calls-Anoush
-> Anoush returs back and picks Carol up. They go to their home to stay overnight.
+Arpi: Well that's a pity. What are you gonna do now?
 
-## Carol-tries-to-stay-at-hotel
-> She asks if she can stay there without money, instead she could do some work to offset by. But she gets rejected.
-* [She calls Anoush](#She-calls-Anoush)
+Carol: I... I think I'll try to find a hotel. Maybe they'll let me stay overnight until I find my luggage and pay them back.
 
-## Carol-hesitates
-Her mood gets worse and worse she gets depressed and doesn't know what to do and how to find her luggage and passport. Bad thoughts make her feel more uncomfortable and because of the rain she is freezing. She remembers that all the money she had was left in her luggage and she has not enough money to pay for hotel. Seeing no other choice she decides to accept the invitation.
-* [accept the invitation](#Carol-accepts-the-invitation)
+> Arpi looks thoughtful.
+
+Arpi: Then... Then maybe we can give you a ride to the nearby hotel? Hm? How does that sound?
+
+Carol: No... I don't wanna cause any trouble.
+
+Arpi: Young lady! That's not a trouble at all. I will feel very bad if I don't help you now somehow! Come! My daughter is waiting outside. 
+
+> Carol realizes she has no other options left. It's not like she can stay in the museum all night, can she? She follows Arpi out of the museum. They get inside Anoush's car. Arpi it seemed was briefly explaining the situation to Anoush in their language, as Carol patiently waits for someone to engage her in a conversation. Anoush seems to have agreed to give Carol a ride, as soon as the car starts to move. It soon stops in front of a beautiful building. 'Studio Hotel' Carol reads as she is getting out of the car. Anoush does not drive away. It seems they want to make sure whether Carol will manage to settle down or not. Carol goes inside and approaches the front desk. A young woman sitting there smiles at her.
+
+Manager: Hello Miss. How can I help you?
+
+Carol: Ok... I lost all of my belongings and I don't have anyone in this country to ask for help. It is getting late and with all this rain outside... I was wondering... if I could stay tonight for free? I will surely pay you back afterward once I get my luggage back.
+
+> Manager gave her a sad look.
+
+Manager: I am sorry Miss, but unfortunately I will have to decline. We charge our customers immediately during the booking process, that's how our hotel always worked and that's how almost all the hotels do. I am sorry Miss. You should find another solution.
+
+> It's not like Carol did not expect this answer. Something hot burns in the back of her eyes. She notices that Anoush's car is still outside. She approaches the car. Arpi and Anoush probably already realized what answer she got from the look on her face.
+
+Arpi: I want you to know that I am still inviting you to our house. You may still come.
+
+* [Accept the invitation](#Carol-accepts-the-offer)
+
+## Carol accepts the invitation
+
+> Arpi looks happy. Carol gets into the car and they drive to their house.
+
+
 
 
