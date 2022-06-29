@@ -7,6 +7,10 @@ owners: @NaneYeng
 * Location where interview was conducted: Tumo park
 * Age of interviewee: 25
 
+## Used by:
+* [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
+
+
 ## [Raw Data](https://drive.google.com/file/d/1VMJup_OkqMgEUsM5yF-Dm2yH7R79AMv_/view?usp=sharing)
 ## Field Notes Summary
 _The story is inspired by the interview with this anonymous person. All names are imaginary_
