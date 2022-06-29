@@ -8,7 +8,7 @@ _Welcome to the Apricot Stone City Dev Platform!_
 ## Table of contents
 * Architect's "how to" guide
 * Neighborhoods
-> * Welcome wagon
+> * Carol Arrives at Apricot Stone City
 ## Overview
 The goal of this wiki is provide a community space for developing content for the interactive Apricot Nut City game.
 ## Terminology 
