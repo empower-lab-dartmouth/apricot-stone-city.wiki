@@ -2,6 +2,7 @@ owners: @10Arman10 @ArsenDarbiny
 
 ## Lost her Passport
 <img src="https://www.nicepng.com/png/detail/216-2165764_passport-cartoon-passport-png.png" data-canonical-src="https://www.nicepng.com/png/detail/216-2165764_passport-cartoon-passport-png.png" width="400" height="300" />
+
 > She gets dropped off and realizes her bag is open. She looks in, her passport is missing.It was in that first pocket, it must have fallen out.She's devastated. She has no way to contact the taxi.Her phone doesn't work here and her email isn't written on the passport. 
 How would anyone even contact her if they did find the passport?
 She realizes she'll definitely be missing her planned might well be stuck in Armenia for a while.
