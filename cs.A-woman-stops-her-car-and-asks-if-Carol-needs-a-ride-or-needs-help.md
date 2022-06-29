@@ -6,7 +6,7 @@ Carol responds: I'm sorry, what? I don't speak armenian.
 * [The woman knows English](#The-woman-knows-English)
 * [The woman does not know English](#The-woman-does-not-know-English)
 ## The woman knows English 
-> She and says: Oh, I can take you by car if you want.Otherwise you'll catch cold.
+> She says: Oh, I can take you by car if you want. Otherwise you'll catch cold.
   * [She refuses](#She-refuses)
   * [She accepts the ride](She-accepts-the-ride)
 ## She refuses
