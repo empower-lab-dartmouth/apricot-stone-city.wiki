@@ -10,7 +10,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 ### Possible state variables changed: 
 
 ## Linked convo scripts with story ore and learning mission pages
-> * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane)
+> * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
 > > * [Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
 > * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
