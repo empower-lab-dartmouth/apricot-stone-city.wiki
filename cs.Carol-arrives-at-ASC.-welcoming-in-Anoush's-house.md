@@ -41,6 +41,12 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 
 -Anyway, my Shushanik was really sad and I suggested going to the mountains and collecting some flowers. And we went to the place which always brought us harmony and joy. It was the native mountains of our dear Lori. I promise you one day we'll go there together. So long story short, my happiness didn't last long, when we came back home Chalo was home and was playing ball with Garnik.
 
+-Oh wow, it's amazing,-says Carol exicted.
+
+-And I learned one thing everything in life happens in purpose,-adds Carol.
+
+-Chist xosqer,-says Garnik while laughing.
+
  
 
 
