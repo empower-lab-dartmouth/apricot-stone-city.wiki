@@ -8,7 +8,7 @@ owners: @NektarMelikyan, @monicaharutyunyan
 * Carol decides to walk.
 * She goes to find taxi.
 ## She can't find her baggage.
->Carol starts panic and goes to find police and tell everything. Then the police promises they'll find them. Carol decides to sit and wait.
+>Carol starts panic and goes to find police and tell everything. Then the police promises they'll find them. Carol decides to sit and wait and then...
 * She goes to find taxi.
 * Carol decides to walk.
 
