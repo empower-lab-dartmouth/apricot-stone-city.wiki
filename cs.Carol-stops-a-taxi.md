@@ -56,11 +56,11 @@ _**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
 
 # Carol tries to describe
 
-> Carol frantically waves her hands. She shows a cycle with her hands.
+> Carol frantically waves her hands. She shows a circle with her hands.
 
 _**Carol:**_ Umm... City!
 
-> She then points to the Center of the Cycle in the air.
+> She then points to the Center of the Circle in the air.
 
 **_Carol:_** Center!
 
