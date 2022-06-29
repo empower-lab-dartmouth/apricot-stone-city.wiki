@@ -25,6 +25,7 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 ***
 
 ## She decides to walk
+https://cdn3.vectorstock.com/i/1000x1000/85/47/woman-without-an-umbrella-is-standing-in-rain-vector-25538547.jpg
 
 > She's not sure where she's going, she's just upset. Carol is soaking wet after just a few blocks. It's pouring. She is walking and only negative thoughts are circulating in her head about why everything was so badly arranged.
 * Shelter at the Cascade.
