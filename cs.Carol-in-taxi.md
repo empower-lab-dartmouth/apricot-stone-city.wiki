@@ -24,3 +24,13 @@
 
 
 # Sorry, I only speak English
+
+**_Taxi Driver:_** Vochinch! I speak English very well! Where are we going qurs?
+
+Carol absent-mindedly looks outside the window. The rain pours even harder.
+
+**_Carol:_** Uuuuh... To the Center of the City, I guess?
+
+**_Taxi Driver:_** Where?
+
+
