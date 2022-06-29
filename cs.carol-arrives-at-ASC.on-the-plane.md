@@ -57,10 +57,10 @@ owners: @dylanedwardmoore
 * [Wait for others](#wait-on-plane)
 ## leave-quickly
 > As soon as she can, Carol rushes off the plane. She's starting to get excited about exploring this unknown city. <i>Apricot Stone City</i>... how intriguing... Once she's off the plane she pushes past the man with the two ties. He has a concentrated look on his face. 
-* Get luggage
+* [Get luggage](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag#carols-missing-bag)
 ## wait-on-plane
 > There's no rush, Carol realizes, why hurry? She's got eight hours after all for this layover. She reclines her seat again and waits until everyone else has left. Then she casually makes her way out into the airport.
-* Get luggage
+* [Get luggage](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag#carols-missing-bag)
 
 
 
