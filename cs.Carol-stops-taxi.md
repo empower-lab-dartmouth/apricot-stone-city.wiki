@@ -1,4 +1,4 @@
-# Carol wants to get a taxi
+# Carol stops a taxi
 
 > Carol is pretty soaked and she is starting to feel cold. She decides to take a taxi. She looks around and sees no taxis standing, therefore she decides to stop one. She comes closer to the edge of the sidewalk and hesitantly raises her hand. A car stops in front of her. She opens the door to get in.
 
@@ -53,5 +53,13 @@ _**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
  _**Taxi Driver:**_ OK!
 
 # Carol tries to describe
+
+> Carol frantically waves her hands. She shows a cycle with her hands.
+
+_**Carol:**_ Umm... City!
+
+> She then points to the Center of the Cycle in the air.
+
+**_Carol:_** Center!
 
 
