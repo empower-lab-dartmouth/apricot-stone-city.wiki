@@ -8,9 +8,9 @@
  **_Taxi Driver:_** Ու՞ր ենք գնում քուրս:
 * [**_Carol:_** I don't understand!](#i-dont-understand)
 * [**_Carol:_** Sorry, I only speak English. ](#sorry-i-only-speak-english)
-## I-dont-understand
+## I don't understand
 
- **_Taxi Driver:_** Why so munat qurs? 
+ **_Taxi Driver:_** Why so munat (mad) qurs (sister)? 
 
 
 > Carol gets in and angrily slams the door. 
@@ -25,9 +25,9 @@
  **_Taxi Driver:_** Oqey 
 
 
-## sorry-i-only-speak-english
+## sorry I only speak English
 
-**_Taxi Driver:_** Vochinch! I speak English very well! Where are we going qurs?
+**_Taxi Driver:_** Vochinch (it's okay)! I speak English very well! Where are we going qurs (sister)?
 
 > Carol absent-mindedly looks outside the window. The rain pours even harder.
 
@@ -40,7 +40,7 @@
 * [Carol takes her phone from her bag.](#carol-takes-off-her-phone)
 * [Carol tries to describe the place.](#carol-tries-to-describe)
 
-## carol-takes-off-her-phone
+## Carol takes off her phone
 
 > Carol opens Google maps. She zooms the map on Apricot-Stone-City to show the center. She points some places around the Opera house.
 
@@ -48,13 +48,13 @@
 
 > Taxi Driver narrows his eyes looking at the phone. Then he smiles widely and his eyes are glittering.
 
-_**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
+_**Taxi Driver:**_ Haaaaaaaaa (oh yeah)! Kentron? Eh Center?
 
 > Carol eagerly bobs her head.
 
  _**Taxi Driver:**_ Oqey!
 
-## carol-tries-to-describe
+## Carol tries to describe
 > Carol frantically waves her hands. She shows a circle with her hands.
 
 _**Carol:**_ Umm... City!
@@ -69,13 +69,13 @@ _**Taxi Driver:**_ Kentron? Eh Center?
 
  _**Taxi Driver:**_ Oqey.
 
- _**Taxi Driver:**_ So, qurs, u tink I alvays been a taxi drayver?!?!?!?!?! NOoOoO!?!?!?!?! I do it for hobi! I am internacional biznesmen! Do u even nou vat bizneses I do beq in my deyz?!? Our Prezident axpersa, my brat, my bro, femili u nou? 
+ _**Taxi Driver:**_ So, qurs, u tink I alvays been a taxi drayver?!?!?!?!?! NOoOoO!?!?!?!?! I do it for hobi! I am internacional biznesmen! Do u even nou vat bizneses I do beq in my deyz?!? Our Prezident axpersa (my brother), my brat (brother), my bro, femili u nou? 
 
 > Carol nods without a single clue of what was just said. 
 
 **_Carol:_** mhmmm...
 
- _**Taxi Driver:**_ ze veader is gut, yes? I mean, dis probkeq, ehhhhh...  TRAFIK! are qiling mi! Dey dont do aniting to chenj it! 
+ _**Taxi Driver:**_ ze veader is gut, yes? I mean, dis probkeq (traffic), ehhhhh...  TRAFIK! are qiling mi! Dey dont do aniting tu chenj it! 
 
 **_Carol:_** mhmmm...?
 
@@ -91,7 +91,7 @@ _**Taxi Driver:**_ Argentina? My anql livz der!?!!! Amsterdam? My sistr vorks de
 
 > After Long incomprehensible monologue for Carol, they finally arrive to the city center.  
 
-_**Taxi Driver:**_ Oqey, jans, ve ar hir. it iz 20 tousand apricots. Asumes, ver ar u from?
+_**Taxi Driver:**_ Oqey, jans (sweetie), ve ar hir. it iz 20 tousand apricots. Asumes (you were saying), ver ar u from?
 
 > Carol pays the driver and as she gets out, she answers,
 
@@ -100,7 +100,7 @@ _**Taxi Driver:**_ Oqey, jans, ve ar hir. it iz 20 tousand apricots. Asumes, ver
 > And slams the door shut. 
 > The taxi driver screams out of the driver's seat,
 
-_**Taxi Driver:**_ GOMI DUR CHI!!!!!!!!!! 
+_**Taxi Driver:**_ GOMI DUR CHI!!!!!!!!!! (The car door isn't a farm door for you to slam)
 
 > And drives away.
 
