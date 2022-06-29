@@ -33,4 +33,10 @@ Carol absent-mindedly looks outside the window. The rain pours even harder.
 
 **_Taxi Driver:_** Where?
 
+Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
+
+* 
+
+# Carol takes off her phone
+
 
