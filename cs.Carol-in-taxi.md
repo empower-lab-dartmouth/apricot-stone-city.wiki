@@ -11,7 +11,7 @@
 > **_Taxi Driver:_** Why so munat qurs? 
 
 
-> Carol angrily slams the door. 
+> Carol gets in and angrily slams the door. 
 
 
 > **_Carol:_** Drive me to the Center of the City! 
