@@ -8,7 +8,7 @@ Carol responds: I'm sorry, what? I don't speak armenian.
 ## The woman knows English 
 > She says: Oh, I can take you by car if you want. Otherwise you'll catch cold.
   * [She refuses](#She-refuses)
-  * [She accepts the ride](She-accepts-the-ride)
+  * [She accepts the ride](#She-accepts-the-ride)
 ## She refuses
 >Carol replies: I already had enough, I don't need your help, I am strong and independent, okay?!
 The woman is frightened and rides away.
