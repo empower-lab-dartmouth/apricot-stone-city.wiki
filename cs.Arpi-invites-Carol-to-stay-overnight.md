@@ -10,5 +10,5 @@ Both Carol and Arpi are very happy. Carol thanks Arpi and starts to explain how 
 Her mood gets worse and worse she gets depressed and doesn't know what to do and how to find her luggage and passport. Bad thoughts make her feel more uncomfortable and because of the rain she is freezing. She remembers that all the money she had was left in her luggage and she has not enough money to pay for hotel. Seeing no other choice she decides to accept the invitation.
 * [accept the invitation](#Carol-accepts-the-invitation)
 ## Asks-a-question
-
+> They ask Carol if she wants to 
 
