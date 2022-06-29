@@ -50,7 +50,7 @@ _**Taxi Driver:**_Haaaaaaaaa! Kentron? Eh Center?
 
 > Carol eagerly bobs her head.
 
- _**Taxi Driver:**_OK!
+ _**Taxi Driver:**_ OK!
 
 # Carol tries to describe
 
