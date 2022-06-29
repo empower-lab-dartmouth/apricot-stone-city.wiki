@@ -19,11 +19,23 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 ## She-asks-about-music
 > Garnik tells about the singer, Aram Asatryan and shows his gradpas collection of tapes of Aram Asatryan's best hits. Carol feels a lot better and excited she wants to listen more from that artist. They play some of the cassettes and she recognizes [one of them ](https://www.youtube.com/watch?v=XGzpU15nkLU). it was playing in the taxi earlier today. She tries to sing along and they both burst out laughing as she can't pronounce most of the words correctly and just makes some funny sounds.
 * [they hear a voice from downstairs](#Arpi-calls-them-downstairs)
+
 ## She-enters-the-opened-door
 > when she enters the door, she sees a room full of old stuff. Radios, TVs, a rusty bike with deflated wheels. Every item there looked like if it could speak it would tell so many interesting stories about the past of this family. 
 * [they hear a voice from downstairs](#Arpi-calls-them-downstairs)
+
 ## Arpi-calls-them-downstairs
-> Carol walks in to the guest-room. Her eyes go wide from the view of a huge table with more than 15 plates on it. Arpi realizes that Carol looks amazed from the variety of food. They sit and have dinner while listening to Aram Asatryan's best hits
+> Carol walks in to the guest-room. Her eyes go wide from the view of a huge table with more than 15 plates on it. Arpi realizes that Carol looks amazed from the variety of food. They sit and have dinner while listening to Aram Asatryan's best hits. 
+> Around the dinner table Carol and the other members of Anoush's family start to tell stories. 
+> Hayk tells about her granddaughter Shushanik, who is currently studying in the USA. He also tells about the likes of Shushanik when she was little. The thing that brought her joy the most was collecting flowers and catching fish with her grandpa.
+> Anoush says: "Pap ba hishum es vor mer shuny korel er, Shushans el shat er neghvum"
+> Hayk replies: "Ha hishum em, vonc chem hishum."
+> Carol says: "Whaaaaat?"
+> Anoush says: "Uremn Carol jan, once our dog was missing. Everyone was sad about it except one person. It was her dear grandfather.
+> Hayk says: "To be honest Carol jan I hated that dog and I was happy when dog was missing."
+
+ 
+
 
 
 
