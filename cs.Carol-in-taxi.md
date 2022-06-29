@@ -46,7 +46,7 @@
 
 > Taxi Driver narrows his eyes looking at the phone. Then he smiles widely and his eyes are glittering.
 
-_**Taxi Driver:**_Haaaaaaaaa! Kentron? Eh Center?
+_**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
 
 > Carol eagerly bobs her head.
 
