@@ -4,7 +4,7 @@ owners: @Lusine77777 @AniDashyan7
 The woman says: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
 Carol respond: I'm sorry, what? I don't speak armenian.
 * [The woman knows English](#The-woman-knows-English)
-* [The woman doesn't know English](#The-woman-doesn't-know-English)
+* [The woman doesn't know English](#The-woman-does-not-know-English)
 ## The woman knows English 
 > She and says: Oh, I can take you by car if you want.Otherwise you'll catch cold.
   * She refuses
@@ -16,7 +16,7 @@ The woman introduces herself saying that her name is Anoush.
 Anoush calls her mom Arpi and confirms that she is on her way to Cascade.
 Anoush and Carol go to Cascade and pick up Arpi.
 
-## The woman doesn't know English
+## The woman does not know English
   * Knowing that Carol only speaks English she rides away.
   * She tries to explain what she wants to say by hand gestures.
     * Carol understands and accepts.
