@@ -4,4 +4,4 @@
 * [[Carol]: I don't understand!](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#i-dont-understand)
 
 # I don't understand
-# Sorry, I only speak English.
+# Sorry, I only speak English
