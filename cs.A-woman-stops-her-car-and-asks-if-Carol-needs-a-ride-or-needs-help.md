@@ -65,7 +65,7 @@ Carol: Um... Carol. My name is Carol.
 
 Carol: Sorry... Um... To whom were you talking to?
 
-Anoush: Oh! It was my mother! Arpi! She actually works in a museum nearby.
+Anoush: Oh! it was my mother! Arpi! She actually works in a museum nearby.
 
 > The car starts to move again. Carol panics more.
 
@@ -78,9 +78,9 @@ Anoush: Don't worry dear. We are going to pick up my mother from Cascade. Then I
 
 ## The woman does not know English
 
-> The woman mumbles something in her native tongue. She then takes of her phone and starts to type something. Carol confusingly looks at her. The woman then shows her phone. Carol sees that it was the google translate page. The woman typed something in Armenian which the app translated as:
+> The woman mumbles something in her native tongue. She then takes of her phone and starts to type something. Carol confusingly looks at her. The woman then shows her her phone. Carol sees that it was the google translate page. The woman typed something in Armenian which the app translated as:
 
-Google Translate: Hello. Why are you out here under the rain? You will catch a cold. Where are you staying? I can take you there if you want.
+Google Translate: Hello. Why are you out here under the rain. You will catch cold. Where are you staying. I can take you there if you want.
 
   * [She refuses](#Carol-refuses)
   * [She accepts the ride](#Carol-accepts)
@@ -95,11 +95,11 @@ Google Translate: Hello. Why are you out here under the rain? You will catch a c
 
 Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you going to take me?
 
-> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate because she knows from her own experience with Spanish-English translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
+> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
 
-Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see you later.
+Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
-> Carol is confused about who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
+> Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
 * [They start driving](#they-start-driving)
 
 ## They start driving
@@ -125,12 +125,40 @@ Carol sees Anoush nod and is completely baffled, but she makes out the word **_A
 
 "Nice to meet you! I'm Artak! Anoush's friend. Welcome to Apricot City! Are you American? What city are you from?" Artak tells Carol. 
 
-"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback when Artak takes her hand and kisses it.
+"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback, when Artak takes her hand and kisses it.
 
 "So, Carol, are you a believer in God?" Artak asks her.
 
-"Not really. I was raised in a religious 
+"Not really. I was raised in a religious household, but never really believed in God." Carol answers.
 
+"Do you mind if I tell you my story about finding God?" Artak asks her again. 
 
+"Not at all!" she answers. 
 
+> Carol listens as Artak tells her his story. 
+
+He starts talking about the time he served in the military during the recent war between Armenia and Azerbaijan. He served right in the center of action and happenings and he was serving with his friends. He tells first about one specific night patrol and how the person he was with, offered him a Coca-Cola. He made a sip and fainted.
+
+ "I had asked God to send me sign and to make it continuous. I asked for it before my military service, when I went to church."
+
+ The next couple of weeks, he continued fainting, but everytime the doctors checked his vitals and everything, they couldn't find the issue. 
+"They said I was perfectly healthy! They ran a bunch of tests, but my health was as good as a bull's." 
+
+So what was the reason of his malady? It surely remained a mystery to the doctors. Although he felt as if he was receiving a sign. Finally, he got pneumonia. He was held in a hospital, even though he tried "escaping" many times.
+
+ "Escaping is a little a exaggerated, but my doctor surely felt me trying to get away. I was always saying, like 'hey doc, I'm going back to my friends today, aren't I?' but he always said 'not today, pal'." 
+
+As the days went by, he went to the church again, praying and enjoying the morning service.
+
+ "After the service I felt drawn to pick up a book from the altar, even though I didn't know what the book was. The name wasn't visible. I grabbed it and felt God call my name and I immediately felt myself think 'this is how I win.' And I don't just mean war. I meant life. I meant I would win the great battle of life if I remained loyal to 'this'. When I picked it up, surely it was the Bible. I opened the book and a note fell from the book. 'This is how you win' it said. Words written from God's breath. In Armenian the word Bible means "God's Breath" or something written by God's breath. Therefore, the Bible, belief and religion is how I believed I'd win."
+
+ One day, at the hospital, the doctor almost gave in and let him go, but decided at the last moment not to.
+
+ "I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there," he says with a sad smile. "I was grieving my friends but grateful to God for sparing my life."
+
+ He says he found God and never let go ever since. He is guided by belief, hope and kindness.
+
+ "I received my signs and found God. Those signs showed me how to achieve my victory in life. I will always win if I stick to what I believe in. I don't mean that I'd win by doing something selfish or evil. I would win on the side of 'the good' and hopefully save someone during my journey. I will be on the side of good and kindness."
  
+
+
