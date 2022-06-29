@@ -2,7 +2,7 @@ owners: @NektarMelikyan, @monicaharutyunyan
 ![Airport](http://arka.am/upload/iblock/1f6/1f6dd38777cd7bd503a4158706aa92a5.jpg)
 ## carol's-missing-bag
 >At first Carol check out and then she goes to take her baggage. She is at the line, trying to find her baggage. Carol has bad feeling and restless standing at the line. Someone hit her shoulder and go away. Carol feels unconfident in Apricot Stone City.
-* [She takes someone else's baggage which look likes her baggage.](#she-takes-someone-elses-baggage)
+* [She takes someone else's baggage which look likes her baggage.](#she-takes-someone-elses-baggage-which-look-likes-her-baggage)
 * [She can't find her baggage.](#she-cant-find-her-baggage)
 
 
