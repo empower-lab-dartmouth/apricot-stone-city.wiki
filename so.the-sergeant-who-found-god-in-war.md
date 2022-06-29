@@ -1,4 +1,7 @@
 owners: @alyayooo
+## Used by:
+* [A woman stops her car and asks if Carol needs a ride or needs help](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.A-woman-stops-her-car-and-asks-if-Carol-needs-a-ride-or-needs-help)
+
 # [Story Ore] The Sergeant Who Found God in War
 ## Metadata
 * Date of interview: June 27, 2022 2:50PM 
