@@ -1,9 +1,9 @@
 owners: @Lusine77777 @AniDashyan7
 ## Introduction
-> It's raining heavily. Carol is wet and frustrated. She doesn't know where she is. A car stops and the driver is a woman who asks if she wants a ride.
+> It's raining heavily. Carol is wet and frustrated. She doesn't know where she is. A car stops and the driver is an old-looking woman looks out of the window.
 
 
-The woman: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
+The woman: Աղջիկ ջան, կմրսես արի նստի, կտանեմ անվճար, հո չեմ թողի ստեղ մնաս սառես:
 
 
 Carol: I'm sorry, what? I don't speak Armenian.
@@ -64,17 +64,26 @@ Carol: Sorry... Um... To whom were you talking to?
 
 Anoush: Oh! it was my daughter! Arpi! She actually works in a museum nearby.
 
-> The car started to move again. Carol panicked more.
+> The car starts to move again. Carol panics more.
 
 Carol: Hey! Where are we going?!
 
 Anoush: Don't worry dear. We are going to pick up my daughter from Cascade. Then I am gonna take you to our house, since you lost your bag you can't go to any hotel and I can't just let you stay under the rain. 
 
 
->The car stops. Carol looks out of the window and sees a big statue of some man. The man was standing behind what appeared to be a table. He put both of his hands on the table and appeared to be thinking.
+>The car stops. Carol looks out of the window and sees a big grey statue of some man. The man is standing behind what appeared to be a table. He put both of his hands on the table and appeared to be thinking.
 
 ## The woman does not know English
-  * Knowing that Carol only speaks English she rides away.
-  * She tries to explain what she wants to say by hand gestures.
-    * Carol understands and accepts.
-    *She doesn't understand and escapes.
+
+> The woman mumbles something in her native tongue. She then takes of her phone and starts to type something. Carol confusingly looks at her. The woman then shows her her phone. Carol sees that it was the google translate page. The woman typed something in Armenian which the app translated as:
+
+Google Translate: Hello. Why are you out here under the rain. You will catch cold. Where are you staying. I can take you there if you want.
+
+  * [She refuses](#Carol-refuses)
+  * [She accepts the ride](#Carol-accepts)
+
+## Carol refuses 
+
+> Carol waves her hands as no. She moves her head from side to side to make sure the woman understands she doesn't want a ride. The 
+
+## Carol accepts
