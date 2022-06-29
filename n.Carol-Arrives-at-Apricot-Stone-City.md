@@ -3,7 +3,7 @@ owners: @dylanedwardmoore
 ![plane landing](https://user-images.githubusercontent.com/5395091/176378240-65a699fe-6094-4528-a2ea-9a364cf31fc8.jpeg)
 
 ## Linked story ore pages
-
+> * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane)
 ## Linked learning missions pages
 
 ## Neighborhood Plan with links to convo scripts
