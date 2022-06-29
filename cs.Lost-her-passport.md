@@ -22,6 +22,8 @@ Carol try's to get shelter she stumbles upon the bus stations which are spread t
 
 * She decides to walk
 
+***
+
 ## She decides to walk
 
 She's not sure where she's going, she's just upset.
