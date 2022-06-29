@@ -1,4 +1,4 @@
-owners: @gagasik
+owners: @gagasik & @alyayooo
 ## walk-under-the-rain
 > It is raining cats and dogs, she's frustrated and angry. She makes a decision to walk, despite the weather and her wet, soggy shoes. 
 
