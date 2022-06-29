@@ -62,13 +62,13 @@ Carol: Um... Carol. My name is Carol.
 
 Carol: Sorry... Um... To whom were you talking to?
 
-Anoush: Oh! it was my daughter! Arpi! She actually works in a museum nearby.
+Anoush: Oh! it was my mother! Arpi! She actually works in a museum nearby.
 
 > The car starts to move again. Carol panics more.
 
 Carol: Hey! Where are we going?!
 
-Anoush: Don't worry dear. We are going to pick up my daughter from Cascade. Then I am gonna take you to our house, since you lost your bag you can't go to any hotel and I can't just let you stay under the rain. 
+Anoush: Don't worry dear. We are going to pick up my mother from Cascade. Then I am gonna take you to our house, since you lost your bag you can't go to any hotel and I can't just let you stay under the rain. 
 
 
 >The car stops. Carol looks out of the window and sees a big grey statue of some man. The man is standing behind what appeared to be a table. He put both of his hands on the table and appeared to be thinking.
@@ -94,6 +94,6 @@ Carol in google translate: I am sorry, who are you. Who were you talking to just
 
 > The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
 
-Google Translate: My name is Anoush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
+Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
 > Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
