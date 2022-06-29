@@ -9,11 +9,11 @@ owners: @NektarMelikyan, @monicaharutyunyan
 ![](https://media.istockphoto.com/vectors/two-travel-suitcases-with-tags-and-stickers-vector-id539684330?k=20&m=539684330&s=612x612&w=0&h=AiDEJhCmOY8djz7qxt8kNPCKNeuNV-kZyDEjLE6457A=)
 
 ## She take someone else's baggage.
->Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think that is my baggage with you, if you don't mind can we check it?". Carol agrees. They find out that the baggage do not belong to Carol. Carol's bags are missing.
-* [Carol decides to walk.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Lost-her-passport#she-decides-to-walk)
+>Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think that is my baggage with you, if you don't mind can we check it?". Carol agrees. They find out that the baggage do not belong to Carol. Carol's bags were with the person who called, their bags looked identical.
+* Carol decides to walk.
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 ## She can't find her baggage.
->Carol starts panicking and goes to find the police and tells everything. Then the police promises they'll find them. Carol decides to sit and wait and then...
+>Carol starts panicking and goes to find the police and tells everything. Then the police promises they'll find them. Carol decides to sit and wait and then someone approaches her and says "I think we got our bags wrong, I think those are mine", Carol says "Oh my God, yes, probably, because these aren't mine and I can't find my bags". Carol gets her bags back.
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
-* [Carol decides to walk.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Lost-her-passport#she-decides-to-walk)
+* Carol decides to walk.
 
