@@ -9,7 +9,7 @@ owners: @NektarMelikyan, @monicaharutyunyan
 ![](https://media.istockphoto.com/vectors/two-travel-suitcases-with-tags-and-stickers-vector-id539684330?k=20&m=539684330&s=612x612&w=0&h=AiDEJhCmOY8djz7qxt8kNPCKNeuNV-kZyDEjLE6457A=)
 
 ## She take someone else's bags.
->Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think those are my bags with you, can we check it please?". Carol agrees. They find out that the bags do not belong to Carol. Carol's bags were with the person who called, their bags looked identical.
+>Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think those are my bags with you, can we check it please?". Carol is calm now, she takes a deep breath.They meet and find out that the bags do not belong to Carol. Carol's bags were with the person who called, their bags looked identical. They get their bags back. Carol is happy.
 * Carol decides to walk.
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 ## She can't find her baggage.
