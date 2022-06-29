@@ -6,7 +6,8 @@ owners: @Lusine77777 @AniDashyan7
 > A car stops and the driver is a woman who asks if she wants a ride.
 The woman says: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
 Carol respond: I'm sorry, what? I don't speak armenian.
-* The woman knows English and says: Oh, I can take you by car if you want.Otherwise you'll catch cold.
+## The woman knows English 
+> She and says: Oh, I can take you by car if you want.Otherwise you'll catch cold.
   * She refuses
 Carol replies: I already had enough, I don't need your help, I am strong and independent, okay?!
 The woman is frightened and rides away.
