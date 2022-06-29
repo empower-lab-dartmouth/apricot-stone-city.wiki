@@ -1,19 +1,18 @@
 owners: @dylanedwardmoore
-# [neighborhood] Welcome wagon
-![Localogy-Insights-Newsletter-HEADLINE-STORY-GRAPHIC-33](https://user-images.githubusercontent.com/108260573/175900147-989ac677-dc4b-4150-8329-7ed5cfc45226.png)
+# [neighborhood] Carol arrives at Apricot Stone City
+![plane landing](https://user-images.githubusercontent.com/5395091/176378240-65a699fe-6094-4528-a2ea-9a364cf31fc8.jpeg)
 
 ## Linked story ore pages
-none
+
 ## Linked learning missions pages
-[TODO](@dylanedwardmoore): (create learning missions for how to use the game)
 
 ## Neighborhood Plan with links to convo scripts
-### Objective: 
-This is the first neighborhood that explorers see, it's essentially our onboarding. It should be delightful, engaging, and introduce users to some key guides and skills for the game.
+### Summary: 
+This is the first convo our explorers see. It introduces Carol, our first narrator. Through the eyes of Carol, who's lost her passport and belongings and is kind of stranded, we get a tour of the city. This neighborhood ends with Carol sleeping with the very welcoming Armenian family that adopts her.
+### Start game time: day 0 plane arrives
+### End game time: day 0 night
+### Possible state variables changed: 
+
 
 ### Convo scripts
-* [opening, setting the scene](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.welcome-wagon.welcome-to-the-neighborhood)
-> Narrator sets the scene: you are a traveller coming to Apricot Stone City
-* Ruby welcomes you:
-> Ruby rides in a on a wagon and offers you gifts and tells you about places you should check out in the city.
- 
+
