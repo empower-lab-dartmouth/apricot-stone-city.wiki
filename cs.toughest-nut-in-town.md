@@ -23,7 +23,7 @@ owners: @gagasik & @alyayooo
 
 ## turn-around 
 
-> As soon as she turns back, a blue car stops by 
+> As soon as she turns back, a blue car stops by...
 
 
 ## go-check-the-cat
