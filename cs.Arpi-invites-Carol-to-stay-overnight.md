@@ -1,6 +1,7 @@
 owners @gridavid @SevakDavtyan
 ## At-the-Cascade
-Suddenly Arpi's phone rings. Arpi picks it up. The conversation goes for about 2 minutes, but Carol doesn't understand a word because they talk Armenian. Arpi says: that it was her daughter, Anoush. she's coming to pick her up, but she can't let Carol stay here while it's raining and invites her to stay overnight   
+Suddenly Arpi's phone rings. Arpi picks it up. The conversation with someone goes for about 2 minutes, unfortunantly Carol doesn't understand it, because they are talking in Armenian. 
+* Arpi: that it was her daughter, Anoush. she's coming to pick her up, but she can't let Carol stay here while it's raining and invites her to stay overnight   
 * [accept the invitation](#Carol-accepts-the-invitation)
 * [hesitate](#Carol-hesitates)
 
