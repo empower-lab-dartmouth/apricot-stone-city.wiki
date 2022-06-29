@@ -11,8 +11,9 @@ Carol responds: I'm sorry, what? I don't speak armenian.
 ## She refuses
 >Carol replies: I already had enough, I don't need your help, I am strong and independent, okay?!
 The woman is frightened and rides away.
-  * She accepts the ride
-Carol thanks the lady and gets into the car.
+  * [She accepts the ride](She-accepts-the-ride)
+## She accepts the ride
+> Carol thanks the lady and gets into the car.
 The woman introduces herself saying that her name is Anoush. 
 Anoush calls her mom Arpi and confirms that she is on her way to Cascade.
 Anoush and Carol go to Cascade and pick up Arpi.
