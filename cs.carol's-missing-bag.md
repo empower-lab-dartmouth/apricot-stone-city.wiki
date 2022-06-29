@@ -10,10 +10,10 @@ owners: @NektarMelikyan, @monicaharutyunyan
 
 ## She take someone else's bags.
 >Carol wants to go out and take a taxi, someone calls her and says: "Excuse me, Can you wait a minute. I think those are my bags with you, can we check it please?". Carol agrees. They find out that the bags do not belong to Carol. Carol's bags were with the person who called, their bags looked identical.
-* Carol decides to walk.
+* [Carol decides to walk.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Lost-her-passport#she-decides-to-walk)
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 ## She can't find her baggage.
 >Carol starts panicking and goes to find the police and tells everything. Then the police promises they'll find them. Carol decides to sit and wait, she is very nervous, but then someone approaches her and says panicked "I think we got our bags wrong, I think those are mine", Carol jumps up, says "Oh my God, yes, probably, because these aren't mine and I can't find my bags". Carol gets her bags back.
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
-* Carol decides to walk.
+* [Carol decides to walk.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Lost-her-passport#she-decides-to-walk)
 
