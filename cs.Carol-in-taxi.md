@@ -5,6 +5,9 @@
 * [[Carol]: Sorry, I only speak English. ](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#sorry-i-only-speak-english)
 # I don't understand
 > [Taxi Driver]: Why so munat qurs?
+
+***
+
 > Carol angrily slams the door.
 > [Carol]: Drive me to the Center of the City.
 > Taxi driver rolls his eyes.
