@@ -1,7 +1,7 @@
 owners: @10Arman10 @ArsenDarbiny
 
 ## Lost her Passport
-> She gets dropped off and realizes her bag is open. She looks in, her passport is missing.It was in that first pocket,it must have fallen out.She's devastated. She has no way to contact the taxi.Her phone doesn't work here and her email isn't written on the passport. 
+> She gets dropped off and realizes her bag is open. She looks in, her passport is missing.It was in that first pocket, it must have fallen out.She's devastated. She has no way to contact the taxi.Her phone doesn't work here and her email isn't written on the passport. 
 How would anyone even contact her if they did find the passport?
 She realizes she'll definitely be missing her planned might well be stuck in Armenia for a while.
 
@@ -10,7 +10,7 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 
 ## Grab a drink
 
-**Carol arrives at the cafe** with the intensions of getting her head clear of all the stress she encountered today And also at the same time she can try to communicate with the locals , _she try's to kill two birds with one stone_. At the cafe she sees locals and **Carol try's to communicate with them** but she is unsuccessful because the locals don't speak her language. Through the pressure she gets angry and frustrated and decides to leave the cafe.
+**Carol arrives at the cafe** with the intensions of getting her head clear of all the stress she encountered today And also at the same time she can try to communicate with the locals , _she try's to kill two birds with one stone_. At the cafe she sees locals and **Carol tries to communicate with them** but she is unsuccessful because the locals don't speak her language. Through the pressure she gets angry and frustrated and decides to leave the cafe.
 
 * She decides to walk
 
