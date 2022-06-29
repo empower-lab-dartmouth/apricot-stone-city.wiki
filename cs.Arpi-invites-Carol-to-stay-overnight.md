@@ -15,7 +15,7 @@ Both Carol and Arpi are very happy. Carol thanks Arpi and starts to explain how 
 ## They-get-Carol-to-hotel
 > Anoush gives Carol her phone number and asks to call her if she needs help. Carol realizes that she has no money after their departure.
 * [She calls Anoush](#She-calls-Anoush)
-* [Carol tries to stay at hotel](#Carol tries to stay at hotel)
+* [Carol tries to stay at hotel](#Carol-tries-to-stay-at-hotel)
 ## She calls Anoush
 > Anoush returs back and picks Carol up. They go to their home to stay overnight.
 ## Carol tries to stay at hotel
