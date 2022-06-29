@@ -22,7 +22,7 @@
 > Taxi driver rolls his eyes. 
 
 
- **_Taxi Driver:_** OK. 
+ **_Taxi Driver:_** Oqey 
 
 
 ## sorry-i-only-speak-english
@@ -52,7 +52,7 @@ _**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
 
 > Carol eagerly bobs her head.
 
- _**Taxi Driver:**_ OK!
+ _**Taxi Driver:**_ Oqey!
 
 ## carol-tries-to-describe
 > Carol frantically waves her hands. She shows a circle with her hands.
@@ -67,7 +67,7 @@ _**Taxi Driver:**_ Kentron? Eh Center?
 
 > Carol smiled. She calmed down a little bit.
 
- _**Taxi Driver:**_ OK.
+ _**Taxi Driver:**_ Oqey.
 
  _**Taxi Driver:**_ So, qurs, u tink I alvays been a taxi drayver?!?!?!?!?! NOoOoO!?!?!?!?! I do it for hobi! I am internacional biznesmen! Do u even nou vat bizneses I do beq in my deyz?!? Our Prezident axpersa, my brat, my bro, femili u nou? 
 
