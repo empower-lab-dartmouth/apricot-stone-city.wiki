@@ -20,8 +20,8 @@ owners: @dylanedwardmoore
 * [nod and gaze at clouds](#gaze-at-clouds)
 ## ask-old-woman-about-her-story
 > "Oh, interesting, why is it called 'Apricot Stone City?'" Carol asks. The woman nods, "well, it's hard to know for sure... it could be the pink color of the <i>actual stone</i> that's used to make many of the original buildings here... it's this volcanic rock that just looks that way when it oxidizes: like a very ripe apricot. You see it everywhere in the city, my mother would tell me, but it's unique to this region.
-* nod
-## carol-nods
+* [nod](#carol-nods-regarding-pink-rock)
+## carol-nods-regarding-pink-rock
 > Carol nods and the woman continues: "however, that's not how I think the city got its name... did you know that you can eat the seed inside an Apricot?"
 * [yep](#carol-says-yes-to-eating-apricot-nut)
 * [of course](#carol-says-yes-to-eating-apricot-nut)
@@ -35,16 +35,17 @@ owners: @dylanedwardmoore
 > Carol shakes her head, "I'm not sure I follow you..."\n
 "Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says.
 ## carol-nods
-> The old woman settled back into her seat. On the speaker the captain's voice came on: "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices."
+> The old woman settled back into her seat. On the speaker the captain's voice came on: "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." On Carol's other side, a sleeping man wakes up and rummages about in his bag with a serious expression on his face, then lays back and falls asleep again. Carol has a funny feeling about the man, but she can't pin it down.
 * [fasten seat belt](#fasten-seat-belt)
 ## carol-says-no-to-eating-apricot-nut
 > "No," Carol says, "like the hard seed? I'm pretty sure you can't eat that. It would break your teeth." The woman chuckled, "my dear, she said, "an Apricot stone, also called a seed, has a delicious nut inside of it if you break it open. I like to think that's how the city got its name. From those little nuts: the hidden treat inside a sweet fruit. Do you know what I mean?" 
 * [shake head, "no"](#carol-doesnt-get-it)
 * [nod, "yes"](#carol-nods)
 ## comment-on-earrings
-> 
+> Carol points at the earrings, "those are lovely." The old woman brightens, "these were a gift to me from my mother, and a gift to her from her mother. I was told they go way back in our family history... at some point they once belonged to a princess. But you know, stories like that." she chucked, "who can say. Anyways, they're very dear to me. I've planned for a long time that I would wear them when I finally touch down in Armenia. I feel as if my mother is close by when I wear these." She drifts off into thought. Carol isn't sure what to say.
+* [look out the window](#gaze-at-clouds)
 ## gaze-at-clouds
-> Carol gazes out the window. It's midday, below her the approaching city comes into view: toy cars, toy buildings. Carol smiles, it might just be coincidence, she thinks, but the pink color of the buildings does remind her of Apricots.  In the distance she sees large snow capped mountains and gathering storm clouds. On the speaker the pilot announces, "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." \n Her neighbor wakes up at the sound of the pilot's voice. reaches into his bag. He pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks. The plane goes into descent.
+> Carol gazes out the window. It's midday, below her the approaching city comes into view: toy cars, toy buildings. Carol smiles, it might just be coincidence, she thinks, but the pink color of the buildings does remind her of Apricots.  In the distance she sees large snow capped mountains and gathering storm clouds. On the speaker the pilot announces, "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." \n Her neighboring passenger, a man who's been asleep the whole flight, wakes up at the sound of the pilot's voice. He reaches into his bag and pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks. The plane goes into descent.
 * [fasten seat belt](#fasten-seat-belt)
 ## order-a-drink
 > It's been a long flight, Carol thinks, I deserve a drink. She pushes the "flight assistant" button to order a drink. Her movement disturbs her neighbor who wakes up with a grunt. He checks his watch and then reaches into his bag. He pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks.  A flight assistant comes over towards her, "we'll be landing soon," she says, "I'm sorry but it's too late to order a drink, sorry, ma'am." On the speaker, the pilot's voice comes on. "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." 
