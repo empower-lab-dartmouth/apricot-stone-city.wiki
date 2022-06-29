@@ -31,7 +31,7 @@ She says her name is Anoush.
 
 ## go-check-the-cat
 
->She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is mimic. Mimic eats her and then she appeared in the taxi.
+>She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is mimic. Mimic eats her and then she appeared in the blue car.
  
 
 
