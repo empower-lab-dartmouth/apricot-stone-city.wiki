@@ -19,7 +19,12 @@ owners: @gagasik
 
 ## turn-around 
 
-> As soon as she turns back, a blue car stops by...
+> As soon as she turns back, a blue car stops by 
+>A woman stops her car and asks if
+Carol needs a ride or needs help.
+It's pouring, the woman says,
+ and she'll catch a cold walking like this.
+She says her name is Anoush.
 
 ## go-check-the-cat
 
