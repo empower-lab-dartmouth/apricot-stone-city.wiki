@@ -23,4 +23,4 @@ owners: @gagasik
 
 ## go-check-the-cat
 
->
+> 
