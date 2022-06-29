@@ -16,7 +16,7 @@ The woman introduces herself saying that her name is Anoush.
 Anoush calls her mom Arpi and confirms that she is on her way to Cascade.
 Anoush and Carol go to Cascade and pick up Arpi.
 
-* The woman doesn't know English
+## The woman doesn't know English
   * Knowing that Carol only speaks English she rides away.
   * She tries to explain what she wants to say by hand gestures.
     * Carol understands and accepts.
