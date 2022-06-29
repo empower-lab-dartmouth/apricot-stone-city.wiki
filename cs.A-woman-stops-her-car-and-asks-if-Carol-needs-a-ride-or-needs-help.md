@@ -92,7 +92,7 @@ Google Translate: Hello. Why are you out here under the rain. You will catch col
 
 Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you taking me?
 
-> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, two she types the answer.
+> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
 
 Google Translate: My name is Anoush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
