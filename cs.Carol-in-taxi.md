@@ -36,8 +36,21 @@ Carol absent-mindedly looks outside the window. The rain pours even harder.
 Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
 
 * [Carol takes her phone from her bag.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-takes-off-her-phone)
+* [Carol tries to describe the place.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-tries-to-describe)
 
 # Carol takes off her phone
+
+> Carol opens Google maps. She zooms the map on Apricot-Stone-City to show the center. She points some places around the Opera house.
+
+**_Carol:_** Here... I think...
+
+> Taxi Driver narrows his eyes looking at the phone. Then he smiles widely and his eyes are glittering.
+
+_**Taxi Driver:**_Haaaaaaaaa! Kentron? Eh Center?
+
+Carol eagerly bobs her head.
+
+_**Taxi Driver:**_OK!
 
 # Carol tries to describe
 
