@@ -14,7 +14,24 @@ Carol: I'm sorry, what? I don't speak Armenian.
 
 
 ## The woman knows English 
-> The woman: Oh, I can take you by car if you want. Otherwise you'll catch cold.
+
+
+The woman: Oh, I can speak English if you want, although not so well so bear with me. Why are you out here alone? You should go back to your hotel.
+
+
+Carol: I... I just arrived... And I left my bag in a taxi...
+
+
+> Carol feels as if she would cry in any moment. 
+
+
+Carol: I don't have anyone here. I can't call anyone! I lost my money, I lost my belongings! What am I gonna do?!!
+
+
+> Carol hiccups. The woman looks into her eyes. Carol thinks she looks concerned. 
+
+
+The woman: Maybe I can help you? I can take you somewhere for tonight, if you want, till you figure something out.
 
 
   * [She refuses](#She-refuses)
@@ -24,10 +41,11 @@ Carol: I'm sorry, what? I don't speak Armenian.
 ## She refuses
 
 
->Carol: I already had enough, I don't need your help, I am strong and independent, okay?!
+>Carol: I... I don't need your help! I can solve my problems myself! Thank you very much! 
 
 
-The woman is frightened and rides away.
+Carol angrily marches away. She looks back and sees the car is gone.
+
   
 ## She accepts the ride
 
