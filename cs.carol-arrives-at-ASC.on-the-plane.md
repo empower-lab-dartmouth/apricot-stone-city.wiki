@@ -1,4 +1,6 @@
 owners: @dylanedwardmoore
+# Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
+
 ## opening
 > Welcome to Apricot Stone City, an interactive storytelling game.
 * [start the game](#setting-the-scene)
@@ -7,12 +9,17 @@ owners: @dylanedwardmoore
 > Carol is on a two week vacation to Vienna, she has a layover in Apricot Stone City, Armenia. She's never been to Armenia before. Let's zoom in and see what's happening...</b>
 * [Carol's story](#carols-story)
 ## carols-story
-> It's been a long flight and Carol is asleep. She's roused suddenly by the feeling that someone is breathing on her. "It's beautiful..." she hears an old woman's voice say. Now, suddenly very awake, she takes note of her surroundings. The passenger beside her, a woman in her 80s or 90s, is gazing down at the landscape. The woman, who is deep in though, doesn't appear to be talking to her.
+> It's been a long flight and Carol is asleep. She's roused suddenly by the feeling that someone is breathing on her. "It's beautiful..." she hears an old woman's voice say. Now, suddenly very awake, she takes note of her surroundings. The passenger beside her, a woman in her 80s or 90s, is gazing down at the landscape. The woman, who is deep in though, doesn't appear to be talking to Carol, just speaking aloud.
 * [respond to the woman](#respond-to-woman)
 * [gaze out at the clouds](#gaze-at-clouds)
 * [order a drink](#order-a-drink)
 ## respond-to-woman
-> "It is beautiful," Carol says, not knowing what else to reply, "have you been to Apricot Stone City before?"\n The old woman smiles, her expression multiplying the wrinkles on her already creased face, "No, 
+> "It is beautiful," Carol says, not knowing what else to reply, "have you been to Apricot Stone City before?"\n The old woman smiles, her expression multiplying the wrinkles on her already creased face, "No... but I've meaning to make this pilgrimage all my life. My mother was born in Armenia, our family lived for many, many generations in Apricot Stone City. But a long time ago, my grandparents fled the country to the United States, so I've never seen these old streets with my two eyes. I'm thankful that I'm making this trip before I die." She touched her silver tear shaped earrings, "My mother used to tell me that the city is truly like its name, which, by the way, is a favorite fruit of Armenia." 
+* [Ask why](#ask-old-woman-about-her-story)
+* [Comment on the earrings](#comment-on-earrings)
+* [nod and gaze at clouds](#gaze-at-clouds)
+## ask-old-woman-about-her-story
+## comment-on-earrings
 ## gaze-at-clouds
 > Carol gazes out the window. It's midday, below her the approaching city comes into view: toy cars, toy buildings. Carol smiles, it might just be coincidence, she thinks, but the pink color of the buildings does remind her of Apricots.  In the distance she sees large snow capped mountains and gathering storm clouds. On the speaker the pilot announces, "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." \n Her neighbor wakes up at the sound of the pilot's voice. reaches into his bag. He pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks. The plane goes into descent.
 
