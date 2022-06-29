@@ -6,9 +6,9 @@ owners: @NektarMelikyan, @monicaharutyunyan
 ## She take someone else's baggage.
 >Carol wants to go out and take a taxi, someone calls her and said: "Sorry, girl. Can you wait a minute. I think that is my baggage, if you do not mind can we check it?". Carol agree. They find out that the baggage do not belong Carols. Carol's bags are missing.
 * Carol decides to walk.
-* She goes to find taxi.
+* She goes to find a taxi.
 ## She can't find her baggage.
 >Carol starts panic and goes to find police and tell everything. Then the police promises they'll find them. Carol decides to sit and wait and then...
-* She goes to find taxi.
+* She goes to find a taxi.
 * Carol decides to walk.
 
