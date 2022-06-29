@@ -22,10 +22,10 @@ The woman: Oh, I can speak English if you want, although not so well so bear wit
 Carol: I... I just arrived... And I left my bag in a taxi...
 
 
-> Carol feels as if she would cry in any moment. 
+> Carol's heart starts beating faster. She feels as if she would cry in any moment. 
 
 
-Carol: I don't have anyone here. I can't call anyone! I lost my money, I lost my belongings! What am I gonna do?!!
+Carol: I... I don't have anyone here. I can't call anyone and I lost my money and I lost my belongings!!! What am I gonna do?!!
 
 
 > Carol hiccups. The woman looks into her eyes. Carol thinks she looks concerned. 
@@ -94,6 +94,6 @@ Carol in google translate: I am sorry, who are you. Who were you talking to just
 
 > The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, two she types the answer.
 
-Google translate: My name is Anush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
+Google Translate: My name is Anoush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
 > Carol is confused who is this Arpi, or whether Arpi is a she or he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
