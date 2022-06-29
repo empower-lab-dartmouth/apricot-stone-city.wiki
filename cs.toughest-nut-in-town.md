@@ -24,11 +24,14 @@ owners: @gagasik
 >A woman appears and asks if Carol needs a ride or needs help. It's pouring, the woman says, and she'll catch a cold walking like this.
 She says her name is Anoush.
 
-
-
 >Carol says she's  
+
+* [Keep Walking](#keep-walking)
+* [go check on the cat](#go-check-the-cat)
 
 ## go-check-the-cat
 
 > She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. But then she hears a car honk. As soon as she hears the car horn she turn her back back, a blue car stops by A woman appears and asks if Carol needs a ride or needs help. It's pouring, the woman says, and she'll catch a cold walking like this.
 She says her name is Anoush.
+
+## keep-walking
