@@ -7,3 +7,4 @@ At first Carol check out and then she went to take her baggage. She was at the l
 * She can't find her baggage.
 ## She took someone else's baggage.
 >Carol wanted to go out and take a taxi, someone called her and said: "Sorry, girl. Can you wait a minute. I think that is my baggage, if you do not mind can we check it?". Carol agreed. They find out that the baggage did not belong Carols. Carol started panic and go to find police and told everything. Then the police promises they'll find them, but they were put on a different plane.
+Carol decided to sit and wait. 
