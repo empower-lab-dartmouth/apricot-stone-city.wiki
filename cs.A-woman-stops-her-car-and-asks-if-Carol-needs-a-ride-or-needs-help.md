@@ -65,7 +65,7 @@ Carol: Um... Carol. My name is Carol.
 
 Carol: Sorry... Um... To whom were you talking to?
 
-Anoush: Oh! it was my mother! Arpi! She actually works in a museum nearby.
+Anoush: Oh! It was my mother! Arpi! She actually works in a museum nearby.
 
 > The car starts to move again. Carol panics more.
 
@@ -78,9 +78,9 @@ Anoush: Don't worry dear. We are going to pick up my mother from Cascade. Then I
 
 ## The woman does not know English
 
-> The woman mumbles something in her native tongue. She then takes of her phone and starts to type something. Carol confusingly looks at her. The woman then shows her her phone. Carol sees that it was the google translate page. The woman typed something in Armenian which the app translated as:
+> The woman mumbles something in her native tongue. She then takes of her phone and starts to type something. Carol confusingly looks at her. The woman then shows her phone. Carol sees that it was the google translate page. The woman typed something in Armenian which the app translated as:
 
-Google Translate: Hello. Why are you out here under the rain. You will catch cold. Where are you staying. I can take you there if you want.
+Google Translate: Hello. Why are you out here under the rain? You will catch a cold. Where are you staying? I can take you there if you want.
 
   * [She refuses](#Carol-refuses)
   * [She accepts the ride](#Carol-accepts)
@@ -95,11 +95,11 @@ Google Translate: Hello. Why are you out here under the rain. You will catch col
 
 Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you going to take me?
 
-> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
+> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate because she knows from her own experience with Spanish-English translations that it usually is not. The woman appears to be confused. After a moment or, so she types the answer.
 
-Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
+Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see you later.
 
-> Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
+> Carol is confused about who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
 * [They start driving](#they-start-driving)
 
 ## They start driving
@@ -125,7 +125,7 @@ Carol sees Anoush nod and is completely baffled, but she makes out the word **_A
 
 "Nice to meet you! I'm Artak! Anoush's friend. Welcome to Apricot City! Are you American? What city are you from?" Artak tells Carol. 
 
-"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback, when Artak takes her hand and kisses it.
+"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback when Artak takes her hand and kisses it.
 
 "So, Carol, are you a believer in God?" Artak asks her.
 
