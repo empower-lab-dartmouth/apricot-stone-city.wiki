@@ -37,10 +37,10 @@
 
 > Carol realizes that she has to talk as simply as possible. She nervously licks her lips trying to think of a way to describe the place.
 
-* [Carol takes her phone from her bag.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-takes-off-her-phone)
-* [Carol tries to describe the place.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#carol-tries-to-describe)
+* [Carol takes her phone from her bag.](#carol-takes-off-her-phone)
+* [Carol tries to describe the place.](#carol-tries-to-describe)
 
-# Carol takes off her phone
+## carol-takes-off-her-phone
 
 > Carol opens Google maps. She zooms the map on Apricot-Stone-City to show the center. She points some places around the Opera house.
 
@@ -54,8 +54,7 @@ _**Taxi Driver:**_ Haaaaaaaaa! Kentron? Eh Center?
 
  _**Taxi Driver:**_ OK!
 
-# Carol tries to describe
-
+## carol-tries-to-describe
 > Carol frantically waves her hands. She shows a circle with her hands.
 
 _**Carol:**_ Umm... City!
