@@ -6,9 +6,9 @@
 
 
  **_Taxi Driver:_** Ու՞ր ենք գնում քուրս:
-* [**_Carol:_** I don't understand!](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#i-dont-understand)
-* [**_Carol:_** Sorry, I only speak English. ](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi#sorry-i-only-speak-english)
-# I don't understand
+* [**_Carol:_** I don't understand!](#i-dont-understand)
+* [**_Carol:_** Sorry, I only speak English. ](#sorry-i-only-speak-english)
+## I-dont-understand
 
  **_Taxi Driver:_** Why so munat qurs? 
 
@@ -25,7 +25,8 @@
  **_Taxi Driver:_** OK. 
 
 
-# Sorry, I only speak English
+##
+ sorry-i-only-speak-english
 
 **_Taxi Driver:_** Vochinch! I speak English very well! Where are we going qurs?
 
