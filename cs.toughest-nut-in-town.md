@@ -1,4 +1,4 @@
-owners: @gagasik & @alyayooo
+owners: @gagasik
 ## walk-under-the-rain
 > It is raining cats and dogs, she's frustrated and angry. She makes a decision to walk, despite the weather and her wet, soggy shoes. 
 
@@ -31,8 +31,9 @@ She says her name is Anoush.
 
 ## go-check-the-cat
 
-> She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. But then she hears a car honk. As soon as she hears the car horn she turn her back back, a blue car stops by A woman appears and asks if Carol needs a ride or needs help. It's pouring, the woman says, and she'll catch a cold walking like this.
-She says her name is Anoush.
+>She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is mimic. Mimic eats her and then she appeared in the taxi.
+ 
+
 
 ## keep-walking
 
