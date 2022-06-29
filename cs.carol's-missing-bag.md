@@ -6,4 +6,4 @@ At first Carol check out and then she went to take her baggage. She was at the l
 * [She took someone else's baggage.](#she-took-someone-elses-baggage).
 * She can't find her baggage.
 ## She took someone else's baggage.
->
+>She wanted to go out and take a taxi, someone called her and said: "Sorry, girl. Can you wait a minute. I think that is my baggage, if you do not mind can we check it?". Carol agreed. They find out that baggage did not belong Carols.
