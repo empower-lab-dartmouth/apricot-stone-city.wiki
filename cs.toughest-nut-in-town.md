@@ -35,3 +35,5 @@ She says her name is Anoush.
 She says her name is Anoush.
 
 ## keep-walking
+
+>After she decided to keep the journey she saw a tall buff gym-freak who reminded her of the all mighty thanos. She stopped the man and asked him for directions but the man ignored her because he was in a hurry to find his cat who had his stone the man was smilling and giggling like a anime girl "hehehehehe". 
