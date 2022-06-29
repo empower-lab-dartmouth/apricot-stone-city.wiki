@@ -9,7 +9,7 @@ owners: @NaneYeng
 
 ## [Raw Data](https://drive.google.com/file/d/1VMJup_OkqMgEUsM5yF-Dm2yH7R79AMv_/view?usp=sharing)
 ## Field Notes Summary
-_The story is inspired by the interview with this anonymous person._
+_The story is inspired by the interview with this anonymous person. All names are imaginary_
 
 Nare was cleaning her room, when suddenly she found an old dusty journal in the shells above her desk. It was small but heavy of joyful memories. 
 ![journal](https://user-images.githubusercontent.com/44678642/176141992-bcc56702-e807-423b-814a-7cf5a2b09e61.jpg)
