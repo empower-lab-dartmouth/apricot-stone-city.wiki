@@ -27,7 +27,6 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 ## She decides to walk
 
 > She's not sure where she's going, she's just upset. Carol is soaking wet after just a few blocks. It's pouring.
-* Shelter at the Cascade. 
-![image](https://user-images.githubusercontent.com/108261881/176415212-6535f5dd-439f-42ba-8377-5d311605f61d.png)
+* Shelter at the Cascade.
 
 * [She doesn't know where, she just goes.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
