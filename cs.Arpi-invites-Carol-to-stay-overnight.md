@@ -24,9 +24,9 @@ Both Carol and Arpi are very happy. Carol thanks Arpi and starts to explain how 
 ## Carol-tries-to-stay-at-hotel
 > She asks if she can stay there without money, instead she could do some work to offset by. But she gets rejected.
 * [She calls Anoush](#She-calls-Anoush)
+
 ## Carol-hesitates
 Her mood gets worse and worse she gets depressed and doesn't know what to do and how to find her luggage and passport. Bad thoughts make her feel more uncomfortable and because of the rain she is freezing. She remembers that all the money she had was left in her luggage and she has not enough money to pay for hotel. Seeing no other choice she decides to accept the invitation.
 * [accept the invitation](#Carol-accepts-the-invitation)
-## Asks-a-question
 
 
