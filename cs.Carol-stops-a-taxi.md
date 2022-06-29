@@ -55,6 +55,7 @@ _**Taxi Driver:**_ Haaaaaaaaa (oh yeah)! Kentron? Eh Center?
 
  _**Taxi Driver:**_ Oqey!
 
+* [They start driving](#During-the-taxi-ride) 
 ## Carol tries to describe
 > Carol frantically waves her hands. She shows a circle with her hands.
 
@@ -69,6 +70,7 @@ _**Taxi Driver:**_ Kentron? Eh Center?
 > Carol smiled. She calmed down a little bit.
 
  _**Taxi Driver:**_ Oqey.
+* [They start driving](#During-the-taxi-ride) 
 
 ## During the taxi ride
 
