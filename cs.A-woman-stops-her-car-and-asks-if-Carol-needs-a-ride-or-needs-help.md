@@ -84,6 +84,16 @@ Google Translate: Hello. Why are you out here under the rain. You will catch col
 
 ## Carol refuses 
 
-> Carol waves her hands as no. She moves her head from side to side to make sure the woman understands she doesn't want a ride. The 
+> Carol waves her hands as no. She moves her head from side to side to make sure the woman understands she doesn't want a ride. The woman looks sad. Carol slowly walks away.
 
 ## Carol accepts
+
+> Carol stops to think for a moment. She realizes that she has no other options left. She hesitantly opens the door of the car and gets in. The woman looks pleased. The woman takes out her phone and starts to call someone. She then talks to somebody in her native language. Carol is confused and a little bit scared, because she doesn't understand. The woman stops talking. Carol takes out her own phone and types the following in Google translate.
+
+Carol in google translate: I am sorry, who are you. Who were you talking to just now? Where are you taking me?
+
+> The woman scans the translation. Carol hopes that the translation is at least a little bit accurate, because she knows from her own experience from spanish-english translations that it usually is not. The woman appears to be confused. After a moment or, two she types the answer.
+
+Google translate: My name is Anush. I was talking to my daughter Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
+
+> Carol is confused who is this Arpi, or whether Arpi is a she or he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
