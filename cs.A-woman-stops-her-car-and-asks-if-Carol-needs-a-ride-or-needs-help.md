@@ -4,7 +4,7 @@ owners: @Lusine77777 @AniDashyan7
 The woman says: Աղջիկ ջան, կմրսես արի նստի, կտանեմ:
 Carol respond: I'm sorry, what? I don't speak armenian.
 * [The woman knows English](#The-woman-knows-English)
-* The-woman-knows-English
+* [The woman doesn't know English](#The-woman-doesn't-know-English)
 ## The woman knows English 
 > She and says: Oh, I can take you by car if you want.Otherwise you'll catch cold.
   * She refuses
