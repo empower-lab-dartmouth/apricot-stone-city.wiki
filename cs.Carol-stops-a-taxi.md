@@ -69,4 +69,40 @@ _**Taxi Driver:**_ Kentron? Eh Center?
 
  _**Taxi Driver:**_ OK.
 
+ _**Taxi Driver:**_ So, qurs, u tink I alvays been a taxi drayver?!?!?!?!?! NOoOoO!?!?!?!?! I do it for hobi! I am internacional biznesmen! Do u even nou vat bizneses I do beq in my deyz?!? Our Prezident axpersa, my brat, my bro, femili u nou? 
+
+> Carol nods without a single clue of what was just said. 
+
+**_Carol:_** mhmmm...
+
+ _**Taxi Driver:**_ ze veader is gut, yes? I mean, dis probkeq, ehhhhh...  TRAFIK! are qiling mi! Dey dont do aniting to chenj it! 
+
+**_Carol:_** mhmmm...?
+
+_**Taxi Driver:**_ ver ar u from, agen? 
+
+> Carol opens her mouth to respond, but she is interrupted by the driver.
+
+_**Taxi Driver:**_ Amerika? Galivud? Golden city? Glendel? My dotr in Glendel live! 
+
+**_Carol:_** A- 
+
+_**Taxi Driver:**_ Argentina? My anql livz der!?!!! Amsterdam? My sistr vorks der! She iz a denser.
+
+> After Long incomprehensible monologue for Carol, they finally arrive to the city center.  
+
+_**Taxi Driver:**_ Oqey, jans, ve ar hir. it iz 20 tousand apricots. Asumes, ver ar u from?
+
+> Carol pays the driver and as she gets out, she answers,
+
+**_Carol:_** Big Apple City.
+
+> And slams the door shut. 
+> The taxi driver screams out of the driver's seat,
+
+_**Taxi Driver:**_ GOMI DUR CHI!!!!!!!!!! 
+
+> And drives away.
+
+
 
