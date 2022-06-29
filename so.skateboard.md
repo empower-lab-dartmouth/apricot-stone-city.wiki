@@ -1,6 +1,7 @@
 owners: @NektarMelikyan
 # [Story Ore] Skateboard
-[Used by](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
+## Used by:
+* [Toughest Nut In Town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
 ## Metadata
 * Date of interview: June 24, 2022 3:01PM 
 * Name of interviewee: Anna(This is fake name)
