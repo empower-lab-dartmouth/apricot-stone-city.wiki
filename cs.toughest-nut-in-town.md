@@ -25,20 +25,8 @@ owners: @gagasik & @alyayooo
 
 > As soon as she turns back, a blue car stops by 
 
->A woman appears and asks if Carol needs a ride or needs help. It's pouring, the woman says, and she'll catch a cold walking like this.
-She says her name is Anoush.
-
->Carol says she's  
-
-* [Keep Walking](#keep-walking)
-* [go check on the cat](#go-check-the-cat)
 
 ## go-check-the-cat
 
 >She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is mimic. Mimic eats her and then she appeared in the blue car.
  
-
-
-## keep-walking
-
->After she decided to keep the journey she saw a tall buff gym-freak who reminded her of the all mighty thanos. She stopped the man and asked him for directions but the man ignored her because he was in a hurry to find his cat who had his stone the man was smilling and giggling like a anime girl "hehehehehe". 
