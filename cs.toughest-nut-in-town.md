@@ -1,4 +1,8 @@
-owners: @gagasik
+owners: @gagasik & @alyayooo
+
+## Used by:
+* [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
+
 ## walk-under-the-rain
 > It is raining cats and dogs, she's frustrated and angry. She makes a decision to walk, despite the weather and her wet, soggy shoes. 
 
