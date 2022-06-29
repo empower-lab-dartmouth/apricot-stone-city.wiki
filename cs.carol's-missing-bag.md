@@ -17,4 +17,4 @@ owners: @NektarMelikyan, @monicaharutyunyan
 * [She goes to find a taxi.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 * Carol decides to walk.
 
-![](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse)
+*(https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse)
