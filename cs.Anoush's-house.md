@@ -9,6 +9,6 @@ Hosts offer Carol to eat Armenian food. At first, she refuses, because she felt 
 
 ## Carol-eats-Tolma
 > Carol falls in love with tolma and eats whole plate of tolma. Anoush also offers her to add more, but she already felt full.
-## Carol-eats-Khorocats
+## Carol-eats-Khorovats
 > Carol eats a big piece of Khorovats and likes it so much.
 
