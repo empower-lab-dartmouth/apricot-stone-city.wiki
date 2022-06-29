@@ -77,7 +77,7 @@ Arpi: I want you to know that I am still inviting you to our house. You may stil
 
 * [Accept the invitation](#Carol-accepts-the-offer)
 
-## Carol accepts the invitation
+## Carol accepts the offer
 
 > Arpi looks happy. Carol gets into the car and they drive to their house.
 
