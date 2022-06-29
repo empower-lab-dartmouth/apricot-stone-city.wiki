@@ -1,5 +1,5 @@
 owners @gridavid @SevakDavtyan
-## At-the-Cascade
+## At the Cascade
 > Suddenly Arpi's phone rings. Arpi picks it up. The conversation with someone goes on for about 2 minutes, unfortunately, Carol doesn't understand it, because they are talking in Armenian. When Arpi stops talking she notices the confused look Carol is giving her and smiles at her warmly.
 
 
@@ -11,7 +11,7 @@ Arpi: I know! Why don't you come over and stay at our house tonight? We love hav
 * [Decline the invitation](#Carol-declines-the-offer)
 * [Hesitate](#Carol-hesitates)
 
-## Carol-hesitates 
+## Carol hesitates 
 > Carol looks confused.  
 
 Carol's thoughts: Are all the people in this strange city friendly enough to throw invitations to strangers on the streets? 
