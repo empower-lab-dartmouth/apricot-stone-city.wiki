@@ -2,7 +2,7 @@ owners: @dylanedwardmoore
 # Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 
 ## opening
-> Welcome to Apricot Stone City, an interactive storytelling game.
+> <b>Welcome to Apricot Stone City, an interactive storytelling game.</b>
 * [start the game](#setting-the-scene)
 ## setting-the-scene
 > <b> Our story begins ten thousand feet in the air, on a Boeing 737 passenger Jet. Here, in seat 31B (the middle seat), we meet Carol.
