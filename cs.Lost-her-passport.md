@@ -18,6 +18,8 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 
 Carol try's to get shelter she stumbles upon the bus stations which are spread throughout out the city. Carol is amazed at the bus stations at the **Apricot Stone City** she feels like she went back in time because of the buildings and how they are architected. Carol hides under a bus station where she is covered from the rain. She spots some locals who are waiting for the bus and Carol decides to try and speak to the locals , but she is unable because the locals do not speak her native language. Out of frustration she decides to just walk under the heavy rain.
 
+![Bus station Image (կանգառ)](https://gorgeghamian.files.wordpress.com/2011/08/photo1239.jpg)
+
 * She decides to walk
 
 ## She decides to walk
