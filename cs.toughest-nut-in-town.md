@@ -23,4 +23,4 @@ owners: @gagasik
 
 ## go-check-the-cat
 
-> 
+> She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. But then she hears a car honk...
