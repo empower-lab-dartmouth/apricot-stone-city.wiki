@@ -1,5 +1,5 @@
 owner: Lusine77777
-# [Story Ore] Shushanik
+# [Story Ore] Lost dog
 ## Metadata
 * Date of interview: June 27, 2:26pm
 * Name of interviewee: Shushanik
