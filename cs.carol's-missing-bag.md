@@ -1,14 +1,14 @@
 owners: @NektarMelikyan, @monicaharutyunyan
 ## carol's-missing-bag
 >At first Carol check out and then she goes to take her baggage. She is at the line, trying to find her baggage. Carol has bad feeling and restless standing at the line. Someone hit her shoulder and go away. Carol feels unconfident in Apricot Stone City.
-* [She takes someone else's baggage.](#she-takes-someone-elses-baggage).
-* [She can't find her baggage.](#she-cant-find-her-baggage).
+* [She takes someone else's baggage.](#she-takes-someone-elses-baggage)
+* [She can't find her baggage.](#she-cant-find-her-baggage)
 ## She take someone else's baggage.
 >Carol wants to go out and take a taxi, someone calls her and said: "Sorry, girl. Can you wait a minute. I think that is my baggage, if you do not mind can we check it?". Carol agree. They find out that the baggage do not belong Carols. Carol's bags are missing.
 * Carol decides to walk.
-* She goes to find a taxi.
+* [She goes to find a taxi.](#carol-wants-to-get-a-taxi)
 ## She can't find her baggage.
 >Carol starts panic and goes to find police and tell everything. Then the police promises they'll find them. Carol decides to sit and wait and then...
-* She goes to find a taxi.
+* [She goes to find a taxi.](#carol-wants-to-get-a-taxi)
 * Carol decides to walk.
 
