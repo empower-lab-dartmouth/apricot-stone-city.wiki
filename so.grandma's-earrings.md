@@ -6,6 +6,9 @@ Architect conducting interview:@sophiarrmoore
 Location where interview was conducted: Silk Road Hotel
 Age of interviewee: 90
 
+## Used by:
+* [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
+
 ## Raw Data (missing)
 
 ## Summary
