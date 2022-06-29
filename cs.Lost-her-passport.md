@@ -9,6 +9,7 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 * [Get a shelter](#get-a-shelter)
 
 ## Grab a drink
+<img src="https://cdn5.vectorstock.com/i/1000x1000/99/24/beautiful-female-hand-holding-a-bottle-sketch-vector-34509924.jpg" data-canonical-src="https://cdn5.vectorstock.com/i/1000x1000/99/24/beautiful-female-hand-holding-a-bottle-sketch-vector-34509924.jpg" width="400" height="300" />
 
 > **Carol arrives at the cafe** with the intensions of getting her head clear of all the stress she encountered today And also at the same time she can try to communicate with the locals , _she tries to kill two birds with one stone_. At the cafe she sees locals and **Carol tries to communicate with them** but she is unsuccessful because the locals don't speak her language. Through the pressure she gets angry and frustrated and decides to leave the cafe.
 
