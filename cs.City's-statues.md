@@ -5,7 +5,6 @@ owners: @NektarMelikyan, @HasmikGrigorian
 
 > Anoush knows that Carol wants to see the city, so she points out famous sites along the way. They go to...
 * [Victory Park](#victory-park)
-* [National Gallery of Armenia](#national-gallery-of-armenia)
 * [The Pond of Singing Fountains](#the-pond-of-singing-fountains)
 
 ## Victory Park
@@ -28,11 +27,6 @@ Carol said: "Yeah, I love it. Can we go inside of that statue?"
 Anoush said: "Yes, of course we can."
 They go inside, they see a lot of historical samples about World War Two. 
 
-
-## National Gallery of Armenia
-<img src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" data-canonical-src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" width="550" height="300" />
-
-> She 
 
 ## The Pond of Singing Fountains
 <img src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" data-canonical-src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" width="550" height="300" />
