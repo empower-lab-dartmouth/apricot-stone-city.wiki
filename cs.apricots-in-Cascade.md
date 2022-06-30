@@ -1,5 +1,5 @@
 owners: @Tom-SHB, @armmel 
-## Apricots?
+### Apricots?
 
 >They meet a grandma who is shouting "Tsiran, tsiran(apricot)".
 When they see she is selling apricots they approach her "How much do you say for the apricots, name your price". But the grandma is armenian and doesn't speak in English.
@@ -7,7 +7,7 @@ When they see she is selling apricots they approach her "How much do you say for
 
 ![Apricot](http://thearmenite.com/wp-content/uploads/2015/05/apricots-the-armenite-tatev-vardanyan-e1433127724838.jpg)
 [Music](https://www.youtube.com/watch?v=9lp-mwBeQSs)
-# They stop at the Cascade
+### They stop at the Cascade
 ![Cascade](https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/39/b1/b9.jpg)
 
 *The grandma doesn't understand English, Google translator of Carol doesn't helps her too, a young gentleman notices this funny situation and decides to help, Carol finally buys apricots, he also offers his jacket and asks to go for a walk. Carol accepts the offer and they walk around Cascade a little bit, Norman leaves his number is case she needs help.
