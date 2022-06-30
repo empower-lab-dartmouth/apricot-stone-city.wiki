@@ -1,6 +1,6 @@
 owners @gridavid @SevakDavtyan
 
-dev-owner: @Melanie3333
+dev-owner: @Melanie3333  @AniDashyan7
 ## At the Cascade
 > Suddenly Arpi's phone rings. Arpi picks it up. The conversation with someone goes on for about 2 minutes, unfortunately, Carol doesn't understand it, because they are talking in Armenian. When Arpi stops talking she notices the confused look Carol is giving her and smiles at her warmly.
 
