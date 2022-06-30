@@ -3,12 +3,18 @@ owners: @NektarMelikyan, @HasmikGrigorian
 ## City's-statues
 
 
-> Anoush knows that Carol wants to see the city, so she points out famous sites along the way. They go to ...
-* [Mother Armenia](#mother-armenia)
+> Anoush knows that Carol wants to see the city, so she points out famous sites along the way. They go to...
+* [Victory Park]
+* [National Gallery of Armenia]
 * [The Pond of Singing Fountains](#the-pond-of-singing-fountains)
 
-## Mother Armenia
+## Victory Park
 <img src="https://traveltoarmenia.am/wp-content/uploads/2019/03/Mother-Armenia2.jpeg" data-canonical-src="https://traveltoarmenia.am/wp-content/uploads/2019/03/Mother-Armenia2.jpeg" width="550" height="300" />
+
+> She 
+
+## National Gallery of Armenia
+<img src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" data-canonical-src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" width="550" height="300" />
 
 > She 
 
