@@ -1,4 +1,4 @@
-owners: @sophiarrmoore, @NektarMelikyan
+owners: @sophiarrmoore, @NektarMelikyan, @HasmikGrigorian
 
 ## Carol-arrives-at-the-Cascade
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" width="400" height="300" />
