@@ -1,4 +1,5 @@
 owners: @Tom-SHB, @armmel 
+dev-owners : @anri77ok @horqurigandz
 ### Apricots?
 They meet a grandma who is shouting "Tsiran, tsiran(apricot)".
 When they see she is selling apricots they approach her "How much do you say for the apricots, name your price". But the grandma is armenian and doesn't speak in English.
