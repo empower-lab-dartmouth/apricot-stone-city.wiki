@@ -58,9 +58,7 @@ Google Translate: My name is Anoush. I was talking to my mother Arpi. We are goi
 **_"So her mother is this guy? Nah, can't be. too young." Carol thinks to herself._**
 
 "This isn't my mother, but don't worry, he's harmless." the translator voices. 
-* [the man gets into the car](#the-man-gets-into-the-car)
 
-## They continue driving
 > Carol sees a man on the street, as their car pulls up next to him, she questionably looks at Anoush. 
 **_"Her mother is a guy? Nah, can't be. too young. Although, you never know these days." Carol thinks to herself._**
 
