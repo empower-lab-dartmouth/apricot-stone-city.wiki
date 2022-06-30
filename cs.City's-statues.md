@@ -4,7 +4,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 
 
 > Anoush knows that Carol wants to see the city, so she points out famous sites along the way. They go to...
-* [Victory Park]
+* [Victory Park](#victory-park)
 * [National Gallery of Armenia]
 * [The Pond of Singing Fountains](#the-pond-of-singing-fountains)
 
