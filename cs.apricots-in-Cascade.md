@@ -21,6 +21,7 @@ The grandma doesn't understand English, Google translator of Carol doesn't helps
 
 ### They stop at the Cascade
 ![Cascade](https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/39/b1/b9.jpg)
+
 Norman - they gentelman that helped Carol also offers his jacket and asks to go for a walk. Carol accepts the offer and they walk around Cascade a little bit. Carol tells him about her situation. "I see you will be in Apricot stone city for quite a long time. How about visiting my families SummerHouse?"
 
 * ["Sure, tell me more about it!"](#Accepts-the-invitation)
