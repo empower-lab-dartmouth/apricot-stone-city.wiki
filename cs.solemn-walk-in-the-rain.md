@@ -51,11 +51,14 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 
 "Ryan Reynolds??!?!?" Carol exclaims.
 
+![image](https://user-images.githubusercontent.com/108261746/176633764-b815b39d-ae3c-4f7f-817d-8def1fa19e5f.png)
+
+
 > She's shocked, she doesn't know what to think! 
 
 **_Can Ryan read minds too??_**
 
-"WHy yes, I can! Hello, Carol! Welcome to Apricot Stone City! How are you enjoying your stay so far?" she hears him say.
+"Why yes, I can! Hello, Carol! Welcome to Apricot Stone City! How are you enjoying your stay so far?" she hears him say.
 
 * [Run](#run)
 * [Answer](#answer)
