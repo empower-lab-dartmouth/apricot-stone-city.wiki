@@ -88,6 +88,9 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 > Carol starts to panic. 
 **_I don't want Ryan to hear my thoughts!_** she thinks to herself. She fishes for something in her purse to throw at the man in front of her. She gets a shovel from her mini-purse and slams it on his head. 
 
+![image](https://user-images.githubusercontent.com/108261746/176634636-91fee22c-79e8-45ad-8ae0-dbbd84b581fe.png)
+
+
 >She needs to get out of there, before someone arrests her for attacking a superhero. 
 
 She yells "TAXI!!!!" and runs to the first one that stops...
