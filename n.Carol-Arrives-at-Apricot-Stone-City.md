@@ -12,9 +12,10 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 ## Linked convo scripts with story ore and learning mission pages
 > * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
 > > * [so.Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
-> * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
 > * [Solemn walk in the rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.solemn-walk-in-the-rain)
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
+> * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
+> * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC-while-being-upset)
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
