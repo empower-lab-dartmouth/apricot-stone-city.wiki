@@ -1,4 +1,5 @@
 owners: @alyayooo & @Lusine77777
+dev-owners: @anri77ok @horqurigandz
 
 ## Used by:
 * [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
