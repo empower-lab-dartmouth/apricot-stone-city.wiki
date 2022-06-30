@@ -64,7 +64,7 @@ Google Translate: My name is Anoush. I was talking to my mother Arpi. We are goi
 
 "This isn't my mother, but don't worry, he's harmless."
 
-
+![man-under-rain](https://previews.123rf.com/images/tixti/tixti1502/tixti150201475/36865186-young-handsome-man-with-umbrella-posing-in-the-rain.jpg)
 "Barev dzez! Barev, Anoush jan. (Hello! Hello, dear Anoush) Amerikacia?" the man asks as soon as he gets into the backseat of the car. 
 
 Carol sees Anoush nod and is completely baffled, but she makes out the word **_America_** in that sentence. 
