@@ -2,7 +2,7 @@ owners: @sophiarrmoore, @NektarMelikyan
 
 ## Carol-arrives-at-the-Cascade
 > Carol arrives at the Cascade. She's tired now, no longer angry, just feeling a chill. She needs somewhere out of the rain. Maybe she should have accepted that ride the woman seemed nice after all. She decides to look for a place to huddle in the Cascade. She is hungry and tired but she decide if she would rather sit down or find something to eat. She sees a colorful shop, called Ponchikanoc, and it looks very inviting. Go to...
-* Ponchikanoc(snack)
+* [Ponchikanoc(snack)](#ponchikanoc)
 * Sits at Cascade
 
 ## Ponchikanoc
