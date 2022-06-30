@@ -9,6 +9,9 @@ owners: @alyayooo & @Lusine77777
 
 > She sees a dog patiently waiting for a green light to cross the street. 
 
+![image](https://user-images.githubusercontent.com/108261746/176634068-dafb0623-b3c8-4ddb-8242-fb68e0f54edd.png)
+
+
 "Greetings, dear tourist!" Carol hears the dog tell her. 
 
 **_A talking dog?! I guess, everything is possible in Apricot Stone City!_** she thinks to herself.
