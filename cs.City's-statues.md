@@ -9,7 +9,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 * [The Pond of Singing Fountains](#the-pond-of-singing-fountains)
 
 ## Victory Park
-<img src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" data-canonical-src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" width="550" height="300" />
+<img src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" data-canonical-src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" width="500" height="300" />
 
 > She 
 
