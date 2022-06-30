@@ -1,5 +1,7 @@
 owners: @alyayooo & @Lusine77777
 
+## Used by:
+* [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 ## Carol's first walk in Apricot Stone City
 > At first, Carol is frustrated, because her luggage is lost or on the way to another country. But then she sees the beautiful apricot trees and gardens full of other fruit trees and she feels peaceful.
 
