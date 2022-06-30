@@ -20,8 +20,13 @@ owners: @NektarMelikyan, @HasmikGrigorian
 * [Mother Armenia](#mother-armenia)
 
 ## Attraction
+> When they go attraction, Anoush discussed with Carol, and they decided to sit observation wheel. Carol likes it so much and they decide to go back again another time.
 
 ## Mother Armenia
+> Anoush said: "Look Carol, Mother Armenia a female personification of Armenia. Her most public visual rendering is a monumental statue in Victory Park overlooking the city Yerevan."
+Carol said: "Yeah, I love it. Can we go inside of that statue?"
+Anoush said: "Yes, of course we can."
+They go inside, they see a lot of historical samples about World War Two. 
 
 
 ## National Gallery of Armenia
