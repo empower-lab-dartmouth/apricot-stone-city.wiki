@@ -15,6 +15,8 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 > * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
+> * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
+> > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
 > * [Arpi invites Carol to stay overnight](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Arpi-invites-Carol-to-stay-overnight)
 > > * [so.Lost money](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Lost-money)
 
