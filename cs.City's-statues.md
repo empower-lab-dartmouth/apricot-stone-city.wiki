@@ -31,7 +31,8 @@ They go inside, they see a lot of historical samples about World War Two.
 ## The Pond of Singing Fountains
 <img src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" data-canonical-src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" width="550" height="300" />
 
-> She 
+> Anoush said that The Singing Fountains are beautiful when the night comes. Then they go and walk at North Avenue, Republic Square while the night comes. 
+When it is about 8 PM, Carol listens music. Carol has never seen that kind of fountains, she is so excited. 
 
 
 
