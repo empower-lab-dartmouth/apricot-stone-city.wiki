@@ -4,7 +4,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 
 
 > Anoush knows that Carol wants to see the city, so she points out famous sites along the way. Carol notices all the statues and water fountains and asks about these.
-* Mother Armenia
+* [Mother Armenia](#mother-armenia)
 * The Pond of Singing Fountains
 
 ## Mother Armenia
