@@ -3,7 +3,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 ## City's-statues
 
 
-> Anoush knows that Carol wants to see the city, so she points out famous sites along the way. Carol notices all the statues and water fountains and asks about these.
+> Anoush knows that Carol wants to see the city, so she points out famous sites along the way. They go to ...
 * [Mother Armenia](#mother-armenia)
 * [The Pond of Singing Fountains](#the-pond-of-singing-fountains)
 
