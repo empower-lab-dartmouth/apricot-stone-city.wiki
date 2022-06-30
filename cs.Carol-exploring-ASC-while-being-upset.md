@@ -42,5 +42,5 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 
 "Thanks" Carol says. "What are you doing in Apricot Stone city, Leo?!" she exclaims. 
 
-"Patricipating in Vardavar, of course! It's an Armenian holiday, a celebration of water, beauty and roses. It originated as a Pagan holiday, praising the Goddess Astghik. 
+"Patricipating in Vardavar, of course! It's an Armenian holiday, a celebration of water, beauty and roses. It originated as a Pagan holiday, praising the Goddess Astghik. People used to pour rose petals and water into buckets and water each other with it. It became a Christian holiday and a fun national tradition! Wanna join?" she hears him ask. 
 
