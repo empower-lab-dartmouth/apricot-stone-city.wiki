@@ -113,6 +113,12 @@ Carol: Sorry, I am currently in a bad mood. I would probably not pay attention t
 Artak: Sure!
 
 > Carol went back to staring outside the window. 
+##boring
+
+Carol: Yes the story is kind of boring for me, I am sorry
+
+Artak: It's ok. We can talk about something else.
+
 
 ## not boring
 
