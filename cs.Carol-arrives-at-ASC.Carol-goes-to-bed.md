@@ -8,11 +8,12 @@ owners: @vermitchel @sophiarrmoore
 * [look at the photobook](#look-at-the-photobook)
 ## go-to-bed
 > She puts the dolls on the crib, then she sits on the itchy bed cover. She frowns and says "Oh no, too itchy!", she puts the plush dolls back and lays on them, "much better", she's not very comfortable and it takes an hour to fall asleep. She hopes tomorrow is easier.
-* [Ask why](#ask-old-woman-about-her-story)
-* [Comment on the earrings](#comment-on-earrings)
-* [nod and gaze at clouds](#gaze-at-clouds)
-## ask-old-woman-about-her-story
-> "Oh, interesting, why is it called 'Apricot Stone City?'" Carol asks. The woman nods, "well, it's hard to know for sure... it could be the pink color of the <i>actual stone</i> that's used to make many of the original buildings here... it's this volcanic rock that just looks that way when it oxidizes: like a very ripe apricot. You see it everywhere in the city, my mother would tell me, but it's unique to this region.
+* [fall asleep]
+
+## look-at-the-photobook
+> She opens the photobook. In the first page it's Anoush as a child, her hands and mouth are covered with ice cream and she has a big smile. In the second page it's her again standing in front of a zoo cage with an elephant, and she's wearing a pink bucket hat. Next is a photo of her in front of an old armenian church, she's wearing a black skirt and a white blouse with a ribbon, she has a serious face. Carol turns the page and a photo falls out of it faced down on the ground. She reaches down to pick it up and when she turns it over she sees a photo of Anoush surrounded by entertainers wearing teletubbies costumes. 
+![image](https://user-images.githubusercontent.com/108261809/176659755-e6a86e4d-b254-4258-9811-4776c10130f8.png)
+
 * [nod](#carol-nods-regarding-pink-rock)
 ## carol-nods-regarding-pink-rock
 > Carol nods and the woman continues: "however, that's not how I think the city got its name... did you know that you can eat the seed inside an Apricot?"
