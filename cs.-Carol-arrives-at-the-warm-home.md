@@ -3,7 +3,7 @@ owners: @anri77ok @HasmikGrigorian
 ![plane landing](https://cdn-icons-png.flaticon.com/512/878/878220.png)
 ## Around the table
 >[Anoush leads Carol to the second floor of the room]
- She comes nearer to the window and notices incredible garden, then turns around and comes back to the a big family table.The atmosphere is warm and lively. First everyone starts to introduce themselves: big uncle, uncle, aunt, cousins, twins Ani and Anna. 
+ Carol turns around and sees the a big family table.The atmosphere is warm and lively. At first everyone starts to introduce themselves: big uncle, uncle, aunt, cousins, twins Ani and Anna. 
 One more name and Carol's head would spin around. Then they start enjoying delicious Armenian meal while Anoush's relatives continue to ask questions about Carol. Carol feels so welcomed and all negative emotions are gone.
 Hosts offer Carol to eat Armenian food. At first, she refuses, thinking that she will not like them, and at the same time she is feeling shy. She decides that it would be better to order Chinese food and secretly orders some, because it would be rude to do it in front of them. But the deliveryman says that he can't come because of the rain. Carol comes back and sits around the table. Anoush asks once more and she takes the offer.
 
