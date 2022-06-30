@@ -13,7 +13,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 > She 
 
 ## The Pond of Singing Fountains
-<img src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" data-canonical-src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" width="400" height="300" />
+<img src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" data-canonical-src="https://allinnet.info/wp-content/uploads/2018/08/45-7.jpg" width="550" height="300" />
 
 > She 
 
