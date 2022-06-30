@@ -44,3 +44,25 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 
 "Patricipating in Vardavar, of course! It's an Armenian holiday, a celebration of water, beauty and roses. It originated as a Pagan holiday, praising the Goddess Astghik. People used to pour rose petals and water into buckets and water each other with it. It became a Christian holiday and a fun national tradition! Wanna join?" she hears him ask. 
 
+"Wait, so if it's a water festivity, but it's raining... Isn't that defeating the whole purpose of watering each other?" Carol asks.
+
+"Actually, it's pretty dope that it's raining. It's quite symbolic! It shows the appreciation of The Goddess Astghik for holding onto traditions! So? Wanna join?" she hears him ask again.
+
+* [Join](#join)
+* [Tell him to go to hell](#tell-him-to-go-to-hell)
+
+## Join
+
+> Carol thinks for a moment. She looks at the time. She still has a lot of time on her hands, so she nods and takes the watergun from Leo's hands.
+
+"Hey! That's mine!!!!" Leo yells.
+
+"Not anymore!" she says and shoots Leo with water. 
+
+After having a lot of fun, she tells Leo that she has to go and leaves...
+
+## Tell him to go to hell
+
+"Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go to hell, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
+
+She walks along the wet pavement...
