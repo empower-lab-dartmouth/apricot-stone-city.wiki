@@ -87,7 +87,15 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 ## Throw something at him
 
 > Carol starts to panic. 
-**_I don't want Ryan to hear my thoughts!_** she thinks to herself. She fishes for something in her purse to throw at the man in front of her. She gets a shovel from her mini-purse and slams it on his head. 
+**_I don't want Ryan to hear my thoughts!_** she thinks to herself. She fishes for something in her purse to throw at the man in front of her. 
+
+* [hit him with a shovel](#hit-him-with-a-shovel)
+* [hit him with a boulder](#boulder)
+* [hit him with the purse](#purse)
+
+## Hit him with a shovel
+
+She gets a shovel from her mini-purse and slams it on his head. 
 
 ![image](https://user-images.githubusercontent.com/108261746/176634636-91fee22c-79e8-45ad-8ae0-dbbd84b581fe.png)
 
@@ -96,3 +104,24 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 
 She yells "TAXI!!!!" and runs to the first one that stops...
 
+## boulder
+
+> She tries to find something in her bag, but it's useless!!! There's nothing! 
+
+> She looks around and finds a boulder on the sidewalk. 
+
+**_Here we go,_** Carol thinks, **_first human attack ever_**
+
+She takes the boulder and throws it at him. 
+
+>She needs to get out of there, before someone arrests her for attacking a superhero. 
+
+She yells "TAXI!!!!" and runs to the first one that stops...
+
+# Purse
+
+**_Nothing useful in my purse, goddamnit! I guess I'll pull a "grandma move" and hit him with my purse instead._** 
+
+She slams it on his head and runs away. 
+
+She yells "TAXI!!!!" and runs to the first one that stops...
