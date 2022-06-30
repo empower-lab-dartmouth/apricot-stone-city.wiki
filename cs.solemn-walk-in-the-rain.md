@@ -1,0 +1,86 @@
+owners: @alyayooo & @Lusine77777
+
+## Carol's first walk in Apricot Stone City
+> At first, Carol is frustrated, because her luggage is lost or on the way to another country. But then she sees the beautiful apricot trees and gardens full of other fruit trees and she feels peaceful.
+
+**_What a wonderful city! I wonder what secrets it holds!_** Carol thinks to herself.
+
+> She sees a dog patiently waiting for a green light to cross the street. 
+
+"Greetings, dear tourist!" Carol hears the dog tell her. 
+
+**_A talking dog?! I guess, everything is possible in Apricot Stone City!_** she thinks to herself.
+
+"Why yes, dear friend! We have a lot of stuff that would surprise you!" she hears the dog answer.
+
+"You can hear my thoughts?!" Carol asks.
+
+"Indeed! Dogs possess the skill of telekinesis! Have a good day!" she hears the dog respond and he turns and crosses the road. She sees the light has turned green. 
+
+* [Follow the dog](#follow-the-dog)
+
+* [Continue her path](#continue-her-path)
+
+## Follow the dog
+
+> Carol decides to follow the dog and sprints before the light turns red. 
+
+She crosses the road, but the dog has already disappeared. She feels drops of rain on her nose and shoulders and then on her glasses.
+**_Oh what I wouldn't do for some mini windsheild wipers for my glasses!_** she thinks to herself.
+
+Carol hears someone snap their fingers and **_magically_** her glasses have wipers now!
+
+* [Turn to see who snapped their fingers](#turn-to-see-who-snapped-their-fingers)
+
+* [Continue her path](#continue-her-path)
+
+
+## Continue her path
+
+Carol keeps walking, scared that someone else will read her mind. She tries to keep verbal thoughts out of her mind and focus on walking. 
+
+She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold, so she decides to **_catch_** a cab instead. 
+
+"TAXI!" she yells...
+
+## Turn to see who snapped their fingers
+
+> Carol turns around to see who had granted her glass wipers. It is none other than-
+
+"Ryan Reynolds??!?!?" Carol exclaims.
+
+> She's shocked, she doesn't know what to think! 
+
+**_Can Ryan read minds too??_**
+
+"WHy yes, I can! Hello, Carol! Welcome to Apricot Stone City! How are you enjoying your stay so far?" she hears him say.
+
+* [Run](#run)
+* [Answer](#answer)
+* [Throw something at him](#throw-something-at-him)
+
+## Run
+
+**_Oh my god, I need to get away from here. I hate Ryan Reynolds. Gosling is my favourite._**
+
+> Carol runs away from Ryan towards the cab on the side of the road. She approaches the cab...
+
+## Answer
+
+"Great, now that I know **_you're_** here." Carol says flirtatiously. 
+
+"I have to go, but I recommend you to visit Cascade in the city center. They have a lot of interesting stuff there!" she hears Ryan say, as he gets into a Superman pose and flies away. 
+
+**_Oh well, I guess I'll catch a cab to the city center then!_** 
+
+...
+
+## Throw something at him
+
+> Carol starts to panic. 
+**_I don't want Ryan to hear my thoughts!_** she thinks to herself. She fishes for something in her purse to throw at the man in front of her. She gets a shovel from her mini-purse and slams it on his head. 
+
+>She needs to get out of there, before someone arrests her for attacking a superhero. 
+
+She yells "TAXI!!!!" and runs to the first one that stops...
+
