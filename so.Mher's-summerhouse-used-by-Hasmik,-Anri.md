@@ -8,7 +8,7 @@ owners: @NaneYeng
 * Age of interviewee: 15
 
 ## Used by:
-* [Apricots in Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.apricots-in-Cascade)
+* [Carol arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 
 ## [Raw Data](https://drive.google.com/file/d/17_Ad_Yh58vYwofi1-RKgDTAMUGHS3i73/view?usp=sharing)
 
