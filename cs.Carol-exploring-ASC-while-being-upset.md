@@ -7,6 +7,8 @@ owners: @Lusine77777 & @alyayooo
 And then she sees it...
 The goddamn squirrel!!! It is trying to pull something from the ground. 
 
+![image](https://user-images.githubusercontent.com/108261746/176658610-5cbec263-d411-4af2-ab05-02e0eeb4c64a.png)
+
 > It's a nut...
 
 "NO!!!!" Carol screams, leaping towards the squirrel. "DON'T DO IT!!!!" 
