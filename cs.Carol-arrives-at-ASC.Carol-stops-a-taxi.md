@@ -1,6 +1,6 @@
 > Owners: @MaryGasparyan & @Angelinaa2005
 
->DEV-OWNERS: @gridavid @Tom-SHB
+>DEV-OWNERS: @horqurigandz
 
 # Carol stops a taxi
 
