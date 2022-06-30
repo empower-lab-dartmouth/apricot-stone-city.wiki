@@ -14,6 +14,7 @@ owners: @NektarMelikyan, @HasmikGrigorian
 > They see an old lady who sells popcorn and big sweet cotton. Anoush buys 2 big sweet cotton, and then they started walking inside of Victory Park.
 
 <img src="https://image.shutterstock.com/image-photo/pleased-good-looking-young-asian-260nw-1990099778.jpg" data-canonical-src="https://image.shutterstock.com/image-photo/pleased-good-looking-young-asian-260nw-1990099778.jpg" width="450" height="300" />
+
 > Anoush asks: 'What will you choose, Carol, to go...'
 * Attraction 
 * Mother Armenia
