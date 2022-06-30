@@ -8,11 +8,13 @@ owners: @sophiarrmoore, @NektarMelikyan
 * [Sits at Cascade](#sits-at-cascade)
 
 ## Ponchikanoc
-<img src="https://abp-am.storage.yandexcloud.net/page/image/c94c2a9f-41e7-422a-8600-14f0bc279a54.jpg" data-canonical-src="https://abp-am.storage.yandexcloud.net/page/image/c94c2a9f-41e7-422a-8600-14f0bc279a54.jpg" width="400" height="300" />
+<img src="https://abp-am.storage.yandexcloud.net/page/image/c94c2a9f-41e7-422a-8600-14f0bc279a54.jpg" data-canonical-src="https://abp-am.storage.yandexcloud.net/page/image/c94c2a9f-41e7-422a-8600-14f0bc279a54.jpg" width="550" height="300" />
+
 > She walks in to the colorful shop. There are kids running out, there smells very sweet. There are groups of family and friends sitting there and eating. Carol sees them eating ice-cream and large circle of dough with cream inside. She wants one for herself but she realizes she does not have any money. She sees an old woman buying one of this sweets. The old woman sees that she does not have money and decides to share one of ponchiks with her. Carol very grateful. 
 
 ## Sits at Cascade
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Monument_of_Alexander_Tamanyan_%285%29.JPG" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/4/49/Monument_of_Alexander_Tamanyan_%285%29.JPG" width="400" height="300" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Monument_of_Alexander_Tamanyan_%285%29.JPG" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/4/49/Monument_of_Alexander_Tamanyan_%285%29.JPG" width="550" height="300" />
+
 > She is very tired, sits at Cascade. She is mood, she does not want to do anything. She sits there about 5 minutes and then Carol sees an interesting statue of a large man leaning over a table. Carol wants to know what statue is that. Then an old woman comes and talks about that statue, she said: 'He is Alexander Tamanyan, an Armenian architect, well known for his work in the city of Yerevan'. And then the old woman decides to share one of ponchiks with her. Carol very grateful.
 
 
