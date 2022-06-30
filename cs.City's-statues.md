@@ -11,7 +11,9 @@ owners: @NektarMelikyan, @HasmikGrigorian
 ## Victory Park
 <img src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" data-canonical-src="https://www.mywanderlust.pl/wp-content/uploads/2020/01/things-to-do-in-yerevan-armenia-41.jpg" width="500" height="300" />
 
-> She 
+> They see an old lady who sells popcorn and big sweet cotton. Anoush buys 2 big sweet cotton, and then they started walking inside of Victory Park.
+<img src="https://image.shutterstock.com/image-photo/pleased-good-looking-young-asian-260nw-1990099778.jpg" data-canonical-src="https://image.shutterstock.com/image-photo/pleased-good-looking-young-asian-260nw-1990099778.jpg" width="500" height="300" />
+Anoush asks: 'What will you choose, Carol, '
 
 ## National Gallery of Armenia
 <img src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" data-canonical-src="https://lurer.com/timthumb.php?src=disc/10-07-18/096853db41b03df23b36b4ac0cbfb970.jpg&w=780" width="550" height="300" />
