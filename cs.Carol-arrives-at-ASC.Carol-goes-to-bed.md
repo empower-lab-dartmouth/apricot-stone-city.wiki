@@ -7,7 +7,7 @@ owners: @vermitchel @sophiarrmoore
 * [go to bed](#go-to-bed)
 * [look at the photobook](#look-at-the-photobook)
 ## go-to-bed
-> She outs the dolls on the crib, then she sits on the itchy bed cover. She frowns and says "Oh no, too itchy!", she puts the plush dolls back and lays on them, "much better", she's not very comfortable and it takes an hour to fall asleep. She hopes tomorrow is easier.
+> She puts the dolls on the crib, then she sits on the itchy bed cover. She frowns and says "Oh no, too itchy!", she puts the plush dolls back and lays on them, "much better", she's not very comfortable and it takes an hour to fall asleep. She hopes tomorrow is easier.
 * [Ask why](#ask-old-woman-about-her-story)
 * [Comment on the earrings](#comment-on-earrings)
 * [nod and gaze at clouds](#gaze-at-clouds)
