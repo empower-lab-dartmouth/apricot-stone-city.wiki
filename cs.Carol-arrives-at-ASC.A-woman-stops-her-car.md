@@ -65,46 +65,93 @@ Google Translate: My name is Anoush. I was talking to my mother Arpi. We are goi
 "This isn't my mother, but don't worry, he's harmless."
 
 ![man-under-rain](https://previews.123rf.com/images/tixti/tixti1502/tixti150201475/36865186-young-handsome-man-with-umbrella-posing-in-the-rain.jpg)
-"Barev dzez! Barev, Anoush jan. (Hello! Hello, dear Anoush) Amerikacia?" the man asks as soon as he gets into the backseat of the car. 
+Man: Barev dzez! Barev, Anoush jan. Amerikacia?" 
+
+The man gets into the backseat of the car. 
 
 Carol sees Anoush nod and is completely baffled, but she makes out the word **_America_** in that sentence. 
 
-"Nice to meet you! I'm Artak! Anoush's friend. Welcome to Apricot City! Are you American? What city are you from?" Artak tells Carol. 
+Man: Nice to meet you! I'm Artak! Anoush's friend. Welcome to Apricot City! Are you American? What city are you from?
 
-"Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol!" she introduces herself and is taken aback, when Artak takes her hand and kisses it.
+  * [Answer the question](#She-answers)
+  * [Don't answer the question](#She-doesn't-answer)
 
-"So, Carol, are you a believer in God?" Artak asks her.
+## She answers
 
-"Not really. I was raised in a religious household, but never really believed in God." Carol answers.
+Carol:Yes! I'm from Big Apple City! Nice to meet you, Artak, I'm Carol! 
 
-"Do you mind if I tell you my story about finding God?" Artak asks her again. 
+Artak: So, Carol, are you a believer in God?
 
-"Not at all!" she answers. 
+Carol:Not really. I was raised in a religious household, but never really believed in God.
 
-> Carol listens as Artak tells her his story. 
+Artak:Do you mind if I tell you my story about finding God?
 
-He starts talking about the time he served in the military during the recent war between Armenia and Azerbaijan. He served right in the center of action and happenings and he was serving with his friends. He tells first about one specific night patrol and how the person he was with, offered him a Coca-Cola. He made a sip and fainted.
+  * [Yes please!](#She-listens)
+  * [No I don't want to hear it](#She-doesn't-listen)
 
- "I had asked God to send me sign and to make it continuous. I asked for it before my military service, when I went to church."
+## She doesn't answer
 
- The next couple of weeks, he continued fainting, but everytime the doctors checked his vitals and everything, they couldn't find the issue. 
-"They said I was perfectly healthy! They ran a bunch of tests, but my health was as good as a bull's." 
+Carol: I would prefer to withhold any information about myself, after all you are a stranger to me.
 
-So what was the reason of his malady? It surely remained a mystery to the doctors. Although he felt as if he was receiving a sign. Finally, he got pneumonia. He was held in a hospital, even though he tried "escaping" many times.
+Artak: Yes that makes sense. Sorry, I won't press the matter again.
 
- "Escaping is a little a exaggerated, but my doctor surely felt me trying to get away. I was always saying, like 'hey doc, I'm going back to my friends today, aren't I?' but he always said 'not today, pal'." 
+> The rest of the ride is silent.
 
-As the days went by, he went to the church again, praying and enjoying the morning service.
+## She listens
 
- "After the service I felt drawn to pick up a book from the altar, even though I didn't know what the book was. The name wasn't visible. I grabbed it and felt God call my name and I immediately felt myself think 'this is how I win.' And I don't just mean war. I meant life. I meant I would win the great battle of life if I remained loyal to 'this'. When I picked it up, surely it was the Bible. I opened the book and a note fell from the book. 'This is how you win' it said. Words written from God's breath. In Armenian the word Bible means "God's Breath" or something written by God's breath. Therefore, the Bible, belief and religion is how I believed I'd win."
+Carol: Not at all!
 
- One day, at the hospital, the doctor almost gave in and let him go, but decided at the last moment not to.
+Artak: It happened when I served in the military during the recent war between Armenia and Azerbaijan. I served right in the center of action and happenings and I had some friends there. During one specific night patrol the person I was with, offered me a Coca-Cola. I accepted, of course, made a sip and fainted. Is the story too boring for you? Should I stop talking?
 
- "I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there," he says with a sad smile. "I was grieving my friends but grateful to God for sparing my life."
+  * [Yes the story is kind of boring for me, I am sorry](#boring)
+  * [No carry on please](#not-boring)
 
- He says he found God and never let go ever since. He is guided by belief, hope and kindness.
+## She doesn't listen
 
- "I received my signs and found God. Those signs showed me how to achieve my victory in life. I will always win if I stick to what I believe in. I don't mean that I'd win by doing something selfish or evil. I would win on the side of 'the good' and hopefully save someone during my journey. I will be on the side of good and kindness."
+Carol: Sorry, I am currently in a bad mood. I would probably not pay attention to anything you are saying, maybe some other time, if we ever meet again.
+
+Artak: Sure!
+
+> Carol went back to staring outside the window. 
+
+## not boring
+
+ Carol: No, carry on please
+
+Artak: I had asked God to send me sign and to make it continuous. I asked for it before my military service, when I went to church. The next couple of weeks, I continued fainting, but every time the doctors checked my vitals and everything, they couldn't find the issue. They said I was perfectly healthy! They ran a bunch of tests, but my health was as good as a bull's. I felt as if I was receiving a sign. Finally, I got pneumonia. I was held in a hospital, even though he tried "escaping" many times.
+
+  * [Carol asks him about escaping](#escaping)
+  * [Carol remains silent](#silent)
+
+## escaping
+
+Carol: What do you mean by "escaping"?
+
+Artak: Escaping is a little exaggerated, but my doctor surely felt me trying to get away. I was always saying, like 'hey doc, I'm going back to my friends today, aren't I?' but he always said 'not today, pal'.
+
+Carol: And what happened next?
+
+Artak: As the days went by, I went to the church again, praying and enjoying the morning service. After the service I felt drawn to pick up a book from the altar, even though I didn't know what the book was. The name wasn't visible. I grabbed it and felt God call my name and I immediately felt myself think 'this is how I win.' And I don't just mean war. I meant life. I meant I would win the great battle of life if I remained loyal to 'this'. When I picked it up, surely it was the Bible. I opened the book and a note fell from the book. 'This is how you win' it said. Words written from God's breath. In Armenian the word Bible means "God's Breath" or something written by God's breath. Therefore, the Bible, belief and religion is how I believed I'd win.
+
+ One day, at the hospital, the doctor almost gave in and let me go, but decided at the last moment not to.
+
+I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there. I was grieving my friends but grateful to God for sparing my life.
+
+I found God and never let go ever since. I is guided by belief, hope and kindness.
+
+## silent
+
+> Carol decided not to comment about escaping part.
+
+Artak: As the days went by, I went to the church again, praying and enjoying the morning service. After the service I felt drawn to pick up a book from the altar, even though I didn't know what the book was. The name wasn't visible. I grabbed it and felt God call my name and I immediately felt myself think 'this is how I win.' And I don't just mean war. I meant life. I meant I would win the great battle of life if I remained loyal to 'this'. When I picked it up, surely it was the Bible. I opened the book and a note fell from the book. 'This is how you win' it said. Words written from God's breath. In Armenian the word Bible means "God's Breath" or something written by God's breath. Therefore, the Bible, belief and religion is how I believed I'd win.
+
+ One day, at the hospital, the doctor almost gave in and let me go, but decided at the last moment not to.
+
+I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there. I was grieving my friends but grateful to God for sparing my life.
+
+I found God and never let go ever since. I is guided by belief, hope and kindness.
+
+
  
 
 
