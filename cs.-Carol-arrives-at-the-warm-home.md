@@ -1,5 +1,5 @@
 owners: @anri77ok @HasmikGrigorian
-# [neighborhood] Carol arrives at the warm home 
+# [neighborhood] Carol has dinner with family of Anush
 ![plane landing](https://cdn-icons-png.flaticon.com/512/878/878220.png)
 ## Around the table
 > Anoush leads Carol to the second floor of the room, she comes nearer to the window and notices incredible garden, then turns around and comes back to the a big family table.
