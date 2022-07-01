@@ -30,7 +30,7 @@ dev-owner: @dylanedwardmoore
 * [no](#carol-says-no-to-eating-apricot-nut)
 * [Really?](#carol-says-no-to-eating-apricot-nut)
 ## carol-says-yes-to-eating-apricot-nut
-> "Yes," Carol said, "they're delicious." The old woman nodded, "they are indeed. Very nutritious too. Yes, that nut inside an apricot stone is an Armenian favorite. So, I like to think, that's how the city got its name. From those little nuts: the hidden treat inside a sweet fruit. Do you know what I mean?" 
+> "Yes," Carol says, "they're delicious." The old woman nods, "they are indeed. Very nutritious too. Yes, that nut inside an apricot stone is an Armenian favorite. So, I like to think, that's how the city got its name. From those little nuts: the hidden treat inside a sweet fruit. Do you know what I mean?" 
 * [shake head, "no"](#carol-doesnt-get-it)
 * [nod, "yes"](#carol-nods)
 ## carol-doesnt-get-it
