@@ -44,7 +44,7 @@ They starts walking and reaches the Opera House.There are many people.And Carol 
 [**_Boy_**]-It's festival, film awards ceremony.It is called "Golden Apricot". These tays many people from another countries come Yerevan.
 
 
-[**_Carol_**]-OOH!It's very interesting.I have never heard about it.
+[**_Carol_**]-OOH! It's very interesting.I have never heard about it.
 
 
 
