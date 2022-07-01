@@ -22,7 +22,12 @@ dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 * [nod and gaze at clouds](#gaze-at-clouds)
 ## ask-old-woman-about-her-story
 > "Oh, interesting, why is it called 'Apricot Stone City?'" Carol asks. The woman nods, "well, it's hard to know for sure... it could be the pink color of the <i>actual stone</i> that's used to make many of the original buildings here... it's this volcanic rock that just looks that way when it oxidizes: like a very ripe apricot. You see it everywhere in the city, my mother would tell me, but it's unique to this region.
+
 * [nod](#carol-nods-regarding-pink-rock)
+
+![image](https://user-images.githubusercontent.com/108261827/176879855-3d10c29f-94ef-4a79-8af0-88f1a973b8f5.png)
+
+
 ## carol-nods-regarding-pink-rock
 > Carol nods and the woman continues: "however, that's not how I think the city got its name... did you know that you can eat the seed inside an Apricot?"
 * [yep](#carol-says-yes-to-eating-apricot-nut)
@@ -35,7 +40,15 @@ dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 * [nod, "yes"](#carol-nods)
 ## carol-doesnt-get-it
 > Carol shakes her head, "I'm not sure I follow you..."\n
-"Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says.
+"Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." 
+* [smile](#smile)
+* [answer](#answer) 
+## smile
+> Carol smiles to the lady but doesn't seem to have interest or power to listen her. That's why she only says **_"Oh, that's beautiful"_** and gazes out of the window.
+## answer
+> "Oh really? That's cool. I wonder what interesting stories you can tell me about"
+Actually if I start telling our centuries-old history, today probably won't be enough. However, i'll tell you some of the most important historical events that affected our nation's life. Probably you know that Armenians were pagans in ancient times. In 301 they were the first in the whole world to convert to Christianity. However, it wasn't just a coincidence, it has a big reason why Trdat 3 Arshakuni made that decision. However I don't wanna bother you with that story. I promise you'll know it if you stay in Apricot Stone city for a while. The point of my story is that many old pagan customs are now converted to Christian valuable traditions. It is suRprising isn't it? Can you imagine that, for instance, that fire worship turned into an ecclesiastical sacrament and adapted Christianity.Yes, it is. One of our Pailion holidays is called Trndez, during which we jump onto fire. Our church explains that as a ... but in fact it came from Pagans because it was very difficult to make people from ancient times to give up their customs completely. So, our church started to explain the same customs in just another way.
+
 * [fasten seat belt](#fasten-seat-belt)
 ## carol-nods
 > The old woman settled back into her seat. On the speaker the captain's voice came on: "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." On Carol's other side, a sleeping man wakes up and rummages about in his bag with a serious expression on his face, then lays back and falls asleep again. Carol has a funny feeling about the man, but she can't pin it down.
