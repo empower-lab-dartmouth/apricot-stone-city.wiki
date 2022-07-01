@@ -1,5 +1,7 @@
 owners: @Lusine77777 & @alyayooo
 
+dev-owner: @gridavid
+
 ## Used by:
 * [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 ## Grumpily stomping on the wet concrete
