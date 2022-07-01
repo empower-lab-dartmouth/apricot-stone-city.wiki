@@ -25,10 +25,32 @@ dev-owner: @MaryGasparyan
 Suddenly a boy approaches to Carol.And he offers to show city.
 
 * [Carol accepts the offer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade#carol-accepts-the-offer)
-
+* [Carol doesn't accept the offer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade#carol-doesnt-accept-the-offer)
 
 
 ## Carol accepts the offer
+
+They starts walking and reaches the Opera House.There are many people.And Carol sees a poster with picture of Apricot.
+
+
+
+[**_Carol_**]-Again Apricot?!
+
+[**_Boy_**]-Yees.But this is different from other apricots.
+
+[**_Carol_**]-Uuh...What?
+
+[**_Boy_**]-It's festival, film awards ceremony.It is called "Golden Apricot". These tays many people from another countries come Yerevan.
+
+
+[**_Carol_**]-OOH!It's very interesting.I have never heard about it.
+
+
+
+
+
+
+
 
 
 ## Carol doesn't accept the offer
