@@ -24,8 +24,13 @@ dev-owner: @MaryGasparyan
 
 Suddenly a boy approaches to Carol.And he offers to show city.
 
+* [Carol accepts the offer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade#carol-accepts-the-offer)
+
 
 
 ## Carol accepts the offer
+
+
+## Carol doesn't accept the offer
 
 
