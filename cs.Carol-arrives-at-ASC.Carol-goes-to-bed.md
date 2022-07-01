@@ -1,4 +1,4 @@
-> owners: @vermitchel @sophiarrmoore
+> owners: @vermitchel @sophiarrmoore <br>
 > dev-owners: @monicaharutyunyan
 
 # Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
