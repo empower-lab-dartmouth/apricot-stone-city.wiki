@@ -14,17 +14,26 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
 > live commit: <code> 1336b00 </code>
 > > * [so.Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
-
-## Already live
 > * [Solemn walk in the rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.solemn-walk-in-the-rain)
+> live commit: <code> new </code>
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
+> live commit: <code> new </code>
 > * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
+> live commit: <code> new </code>
 > * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC-while-being-upset)
+> live commit: <code> new </code>
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
+> live commit: <code> new </code>
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
+> live commit: <code> new </code>
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
 > * [Arpi invites Carol to stay overnight](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Arpi-invites-Carol-to-stay-overnight)
+> live commit: <code> new </code>
 > > * [so.Lost money](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Lost-money)
+> live commit: <code> new </code>
+
+## Already live
+
 
 
 
