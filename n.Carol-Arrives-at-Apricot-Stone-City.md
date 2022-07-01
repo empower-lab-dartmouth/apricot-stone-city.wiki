@@ -22,39 +22,36 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [Lost her Passport](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
 > live commit: <code> new </code>
+> * [While being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
+> live commit: <code> new </code>
 > * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
 > live commit: <code> new </code>
-
-
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
+> live commit: <code> new </code>
+> * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
+> live commit: <code> new </code>
+>> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 > live commit: <code> new </code>
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
 > live commit: <code> new </code>
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
+> * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
+> live commit: <code> new </code>
+> * [Apricots in Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
+> live commit: <code> new </code>
+> * [City's Statues](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
+> live commit: <code> new </code>
 > * [Arpi invites Carol to stay overnight](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Arpi-invites-Carol-to-stay-overnight)
 > live commit: <code> new </code>
 > > * [so.Lost money](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Lost-money)
 > live commit: <code> new </code>
 > * [Carol arrives at the warm home](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Carol-arrives-at-the-warm-home)
 > live commit: <code> new </code>
-> * [Apricots in Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
-> live commit: <code> new </code>
-> * [While being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC.while-being-upset)
-> live commit: <code> new </code>
-> * [City's Statues](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
-> live commit: <code> new </code>
 > * [Dinner at Anoush's Place](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
-> live commit: <code> new </code>
-> * [Solemn Walk in the Rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
-> live commit: <code> new </code>
-> * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
-> live commit: <code> new </code>
->> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 > live commit: <code> new </code>
 > * [Carol Goes to Bed](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-goes-to-bed)
 > live commit: <code> new </code>
-> * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
-> live commit: <code> new </code>
+
 
 
 
