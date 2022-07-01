@@ -11,11 +11,11 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
-
-## No update needed
 > * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
 > live commit: <code> 1336b00 </code>
 > > * [so.Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
+
+## No update needed
 > * [Solemn walk in the rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.solemn-walk-in-the-rain)
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 > * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
