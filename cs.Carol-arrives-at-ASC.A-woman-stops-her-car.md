@@ -175,12 +175,17 @@ Artak: Of course! So, do you know that Armenia is the first country to adopt Chr
 ## Carol answers yes
 Carol: Oh yes! Such an interesting story! 
 
-* [Artak continues]
+* [Artak continues](#artak-continues)
 ## Carol answers no and asks for more info
 
 Carol: Oh, actually I didn't know about that! Can you tell me more?
 
-Artak: Of course! So, according to the Bible, Jesus had 12 apostles Peter, James, John, Andrew, Philip, Judas Iscariot, Matthew, Thomas, James the son of Alpheus, Bartholomew, Judas Thaddeus, and Simon Zelotes. Bartholomew and Thaddeus went towards Armenia, in order to teach about God. 
+Artak: Of course! 
+
+* [Artak continues](#artak-continues)
+
+## Artak continues
+So, according to the Bible, Jesus had 12 apostles Peter, James, John, Andrew, Philip, Judas Iscariot, Matthew, Thomas, James the son of Alpheus, Bartholomew, Judas Thaddeus, and Simon Zelotes. Bartholomew and Thaddeus went towards Armenia, in order to teach about God. 
 One other thing you should know is concerning Gregory the Illuminator. He was the son of Anak the Parthian. Anak was the one that killed the king of Armenia, Khosrov II, who was the father of Tiridates (Trdat) III, who was the next king of Armenia. Tiridates III was the king who announced Christianity as a national religion.
 
 Carol: Interesting!
@@ -202,7 +207,9 @@ His sister sees God in a dream and gets told that only Gregory can save her brot
 
 Carol: Oh interesting!
 
-Artak: Yeah and so then, Tiridates orders someone to get Gregory who cures Tiridates. 
+Artak: Yeah and so then, Tiridates orders someone to get Gregory who cures Tiridates. After being cured, he starts to believe in Christianity and adopts it as a national religion. Gregory the Illuminator buries all the virgin women that were murdered by Tiridates' order. Three churches were later built on their graves, one for Gayane, one for Hripsime and one for Shoghakat. The first church ever built, by the order of Gregory and Tiridates was called Mother Seat of Holy Ejmiatsin, which was and still is the chruch of the Catholicos. Gregory the Illuminator was the first catholicos of Armenia. 
+
+Carol: Oh, that's so cool!
 
 
 
