@@ -25,7 +25,7 @@ dev-owner: @MaryGasparyan
 Suddenly a boy approaches to Carol.And he offers to show city.
 
 * Carol accepts the offer
-* 
+*  Carol doesn't accept the offer
 
 
 
