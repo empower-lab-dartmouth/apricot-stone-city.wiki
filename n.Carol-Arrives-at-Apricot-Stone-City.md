@@ -39,7 +39,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [City's Statues](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
 > live commit: <code> new </code>
-> * [Dinner at Anoush's Place](chttps://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
+> * [Dinner at Anoush's Place](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
 > live commit: <code> new </code>
 > * [Solemn Walk in the Rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
 
