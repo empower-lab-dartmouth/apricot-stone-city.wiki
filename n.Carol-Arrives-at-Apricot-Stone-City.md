@@ -33,16 +33,15 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [Carol arrives at the warm home](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Carol-arrives-at-the-warm-home)
 > live commit: <code> new </code>
-> * [Apricots in Cascade] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
+> * [Apricots in Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 > live commit: <code> new </code>
-> * [While being upset] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC.while-being-upset)
+> * [While being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC.while-being-upset)
 > live commit: <code> new </code>
-> * [City's Statues] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
+> * [City's Statues](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
 > live commit: <code> new </code>
-> * [Dinner at Anoush's Place] (chttps://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
+> * [Dinner at Anoush's Place](chttps://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
 > live commit: <code> new </code>
-> * [Solemn Walk in the Rain] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
-> live commit: <code> new </code>
+> * [Solemn Walk in the Rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
 
 
 
