@@ -43,6 +43,9 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [Solemn Walk in the Rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
 > live commit: <code> new </code>
+> * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
+> live commit: <code> new </code>
+>> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 
 
 
