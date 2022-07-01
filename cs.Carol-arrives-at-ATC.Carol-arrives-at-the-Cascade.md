@@ -56,4 +56,6 @@ They starts walking and reaches the Opera House.There are many people.And Carol 
 
 ## Carol doesn't accept the offer
 
+The boy sits near Carol and few minutes later goes
+
 
