@@ -36,10 +36,12 @@ They go inside, they see a lot of historical samples about World War Two.
 > Anoush said that The Singing Fountains are beautiful when the night comes. Then they go and walk at North Avenue, Republic Square while the night comes. 
 When it is about 8 PM, Carol listens music. Carol has never seen [that kind of fountains](https://youtu.be/MF-PpFSRCaI), she is so excited. She loves it so much.
 
+
+
+
 > The next day, Anoush says: "Today we will have Yerevan Taraz Fest, will you want to come?"
 Carol says: "Yes, of course. I have no clue what does that mean, but yeah, I will come."
 Anoush: "I will explain everything, come on."
-
 About two hours later, they are going to Shirak province. 
 Anoush: "The Armenian national cloth is called Armenian Taraz. Having a centuries-old history Armenian Taraz used to be one of the most prominent measures of expressing and maintaining Armenian cultural identity. Many festivals and national holidays are held in spring and summer in Armenia, and one of the brightest events is the Armenian Taraz Festival. Festival ‘Yerevan Taraz Fest’ is divided into two parts. The trade fair takes place in the first part of the event, and in the second part – show of the designer’s collections of the Armenian national clothes."
 <img src="https://armenia.travel/filemanager/getimage?id=2295&w=&h" data-canonical-src="https://armenia.travel/filemanager/getimage?id=2295&w=&h" width="500" height="300" />
