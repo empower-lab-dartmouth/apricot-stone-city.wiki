@@ -1,4 +1,4 @@
-owners: @Lusine77777 @AniDashyan7
+owners: @Lusine77777 @AniDashyan7 @alyayooo
 
 
 dev-owner: @MaryGasparyan
