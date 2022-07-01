@@ -18,7 +18,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [Carol in taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-in-taxi)
 > live commit: <code> new </code>
-> * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol's-missing-bag)
+> * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.carol's-missing-bag)
 > live commit: <code> new </code>
 > * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC-while-being-upset)
 > live commit: <code> new </code>
@@ -27,10 +27,24 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
 > live commit: <code> new </code>
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
-> * [Arpi invites Carol to stay overnight](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Arpi-invites-Carol-to-stay-overnight)
+> * [Arpi invites Carol to stay overnight](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Arpi-invites-Carol-to-stay-overnight)
 > live commit: <code> new </code>
 > > * [so.Lost money](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Lost-money)
 > live commit: <code> new </code>
+> * [Carol arrives at the warm home](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Carol-arrives-at-the-warm-home)
+> live commit: <code> new </code>
+> * [Apricots in Cascade] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
+> live commit: <code> new </code>
+> * [While being upset] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-exploring-ASC.while-being-upset)
+> live commit: <code> new </code>
+> * [City's Statues] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
+> live commit: <code> new </code>
+> * [Dinner at Anoush's Place] (chttps://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
+> live commit: <code> new </code>
+> * [Solemn Walk in the Rain] (https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.solemn-walk-in-the-rain)
+> live commit: <code> new </code>
+
+
 
 ## Already live
 
