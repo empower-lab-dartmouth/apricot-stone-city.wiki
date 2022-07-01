@@ -3,7 +3,7 @@ owners: @sophiarrmoore, @NektarMelikyan, @HasmikGrigorian
 dev-owner: @MaryGasparyan
 
 ## Carol-arrives-at-the-Cascade
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" width="400" height="300" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" data-canonical-src="https://upload.wikimedia.org/wikipedia/commons/2/20/Cascade_Yerevan.jpg" width="400" height="300"/>
 
 > Carol arrives at the Cascade. She's tired now, no longer angry, just feeling a chill. She needs somewhere out of the rain. Maybe she should have accepted that ride the woman seemed nice after all. She decides to look for a place to huddle in the Cascade. She is hungry and tired but she decide if she would rather sit down or find something to eat. She sees a colorful shop, called Ponchikanoc, and it looks very inviting. Go to...
 * [Ponchikanoc(snack)](#ponchikanoc)
@@ -31,6 +31,7 @@ Suddenly a boy approaches to Carol.And he offers to show city.
 ## Carol accepts the offer
 
 They starts walking and reaches the Opera House.There are many people.And Carol sees a poster with picture of Apricot.
+<img src="http://armedia.am/static/news/b/2020/04/82544.jpg" data-canonical-src="http://armedia.am/static/news/b/2020/04/82544.jpg" width="400" height="300" />
 
 
 
