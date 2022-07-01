@@ -1,4 +1,4 @@
-owners: @sophiarrmoore, @NektarMelikyan, @HasmikGrigorian
+owners: @sophiarrmoore, @NektarMelikyan, @HasmikGrigorian @Angelinaa2005
 
 dev-owner: @MaryGasparyan
 
