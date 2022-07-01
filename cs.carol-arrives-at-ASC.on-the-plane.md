@@ -1,6 +1,6 @@
 owners: @dylanedwardmoore
 <br/>
-dev-owner: @dylanedwardmoore
+dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 # Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 
 ## opening
