@@ -45,6 +45,7 @@ Anoush: "I will explain everything, come on."
 About two hours later, they are going to Shirak province. 
 Anoush: "The Armenian national cloth is called Armenian Taraz. Having a centuries-old history Armenian Taraz used to be one of the most prominent measures of expressing and maintaining Armenian cultural identity. Many festivals and national holidays are held in spring and summer in Armenia, and one of the brightest events is the Armenian Taraz Festival. Festival ‘Yerevan Taraz Fest’ is divided into two parts. The trade fair takes place in the first part of the event, and in the second part – show of the designer’s collections of the Armenian national clothes."
 <img src="https://armenia.travel/filemanager/getimage?id=2295&w=&h" data-canonical-src="https://armenia.travel/filemanager/getimage?id=2295&w=&h" width="500" height="300" />
+When they arrive at Shirak province, Carol shocked. She has never seen that kind of clothes, dances. She loves it so much. 
 
 
 
