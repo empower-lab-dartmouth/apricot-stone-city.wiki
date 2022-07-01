@@ -52,22 +52,18 @@ Carol in google translate: I am sorry, who are you. Who were you talking to just
 
 Google Translate: My name is Anoush. I was talking to my mother Arpi. We are going to pick him up. Then I will take you to our house. Stay with us today, we'll see later.
 
-> Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She bobs her head in agreement.
+> Carol is confused who is this Arpi, or whether Arpi is a she or a he. Carol assumes it's just Google translate messing up with the translation. She nods in agreement.
 
 > Carol sees a man on the street, as their car pulls up next to him, she questionably looks at Anoush. 
 **_"So her mother is this guy? Nah, can't be. too young." Carol thinks to herself._**
 
 "This isn't my mother, but don't worry, he's harmless." the translator voices. 
 
-> Carol sees a man on the street, as their car pulls up next to him, she questionably looks at Anoush. 
-**_"Her mother is a guy? Nah, can't be. too young. Although, you never know these days." Carol thinks to herself._**
-
-"This isn't my mother, but don't worry, he's harmless."
-
 ![man-under-rain](https://previews.123rf.com/images/tixti/tixti1502/tixti150201475/36865186-young-handsome-man-with-umbrella-posing-in-the-rain.jpg)
-Man: Barev dzez! Barev, Anoush jan. Amerikacia?" 
 
-The man gets into the backseat of the car. 
+> The man gets into the backseat of the car and folds his umbrella, putting it into his bag. 
+
+Man: Barev dzez! Barev, Anoush jan. Amerikacia?" 
 
 Carol sees Anoush nod and is completely baffled, but she makes out the word **_America_** in that sentence. 
 
@@ -116,7 +112,7 @@ Artak: Sure!
 
 ## boring
 
-Carol: Yes the story is kind of boring for me, I am sorry
+Carol: Yes the story is kind of boring for me, I'm sorry
 
 Artak: It's ok. We can talk about something else.
 
@@ -158,7 +154,55 @@ I almost got into the car assigned for the soldiers to go in, for their mission.
 
 I found God and never let go ever since. I am guided by belief, hope and kindness.
 
+Carol: That is so beautiful! 
 
- 
+Artak: Thank you. 
+
+*[Ask Artak for more information about the Armenian church](#ask-Artak-for-more-information-about-the-Armenian-church) 
+
+*[sit in silence](#sit-in-silence)
+
+## Ask Artak for more information about the Armenian church
+
+Carol: So, can you tell me more about the Armenian church? It sounds very interesting!
+
+Artak: Of course! So, do you know that Armenia is the first country to adopt Christianity as a national religion?
+
+* [answer "Yes, I know"](#Carol-answers-yes)
+
+* [answer "No, tell me about it more!](#Carol-answers-no-and-asks-for-more-info)
+
+## Carol answers yes
+Carol: Oh yes! Such an interesting story! 
+
+* [Artak continues]
+## Carol answers no and asks for more info
+
+Carol: Oh, actually I didn't know about that! Can you tell me more?
+
+Artak: Of course! So, according to the Bible, Jesus had 12 apostles Peter, James, John, Andrew, Philip, Judas Iscariot, Matthew, Thomas, James the son of Alpheus, Bartholomew, Judas Thaddeus, and Simon Zelotes. Bartholomew and Thaddeus went towards Armenia, in order to teach about God. 
+One other thing you should know is concerning Gregory the Illuminator. He was the son of Anak the Parthian. Anak was the one that killed the king of Armenia, Khosrov II, who was the father of Tiridates (Trdat) III, who was the next king of Armenia. Tiridates III was the king who announced Christianity as a national religion.
+
+Carol: Interesting!
+
+Artak: Basically, after Bartholomew and Thaddeus were educating people about God, Gregory was one of the main educators about Christianity. He was the biggest supporter, which caught Tiridates' eye. The main religion at that moment was Paganism, therefore Christianity was considered frown upon. This and the roots of Gregory, as a son of the king's assassin, prompted Tiridates to imprison Gregory in Khor Virap. He stays there for 7 years and wouldn't have survived, if it wasn't for a woman who always brought him bread and water.
+
+Carol: uh-huh
+
+Then, 37 virgin women, Hripsime as their head, sought shelter in Armenia from the Roman Empire, to escape the punishment of Diocletian for persuing Christianity and Hripsipe rejecting Diocletian. They headed to Armenia and lived there, educating people about Christianity. 
+
+Carol: Fascinating! But wasn't it illegal to do that then?
+
+Artak: Just listen, Car. So, Tiridates receives a letter from Diocletian, which is a request for the 37 women to be immediately returned to Rome, but Tiridates can keep Hripsime as a spouse, if wanted. Tiridates is fascinated, allured by Hripsime's beauty. After asking her hand in marriage and getting rejected, Tiridates tortures Hripsime in a grotesque way. The other women are sentenced to death penalty. 
+
+Carol: Oh wow...
+
+Artak: I mean, every history has its dark moments, so I'm not gonna bore you with barbaric details. Basically, after ordering these women's deaths, Tiridates feels horrible. He suffers through mental issues, thinking God punished him for these women, by turning him into a boar. 
+His sister sees God in a dream and gets told that only Gregory can save her brother. 
+
+Carol: Oh interesting!
+
+Artak: Yeah and so then, Tiridates orders someone to get Gregory who cures Tiridates. 
+
 
 
