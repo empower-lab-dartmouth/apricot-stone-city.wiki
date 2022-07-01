@@ -156,7 +156,7 @@ Artak: As the days went by, I went to the church again, praying and enjoying the
 
 I almost got into the car assigned for the soldiers to go in, for their mission. The next day I found out that the car I almost went into got blown up. my friends all died then and there. I was grieving my friends but grateful to God for sparing my life.
 
-I found God and never let go ever since. I is guided by belief, hope and kindness.
+I found God and never let go ever since. I am guided by belief, hope and kindness.
 
 
  
