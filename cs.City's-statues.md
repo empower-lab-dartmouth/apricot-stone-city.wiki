@@ -1,5 +1,7 @@
 owners: @NektarMelikyan, @HasmikGrigorian
 
+dev-owner:@AniDashyan7
+
 ## City's-statues
 
 
