@@ -47,6 +47,14 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 >> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 > live commit: <code> new </code>
+> * [Carol Goes to Bed](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-goes-to-bed)
+> live commit: <code> new </code>
+> * [Carol Stops a Taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
+> live commit: <code> new </code>
+> * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
+> live commit: <code> new </code>
+> * [Lost her Passport](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
+> live commit: <code> new </code>
 
 
 
