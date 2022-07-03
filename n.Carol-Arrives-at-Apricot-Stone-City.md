@@ -12,8 +12,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
 
-> * [Lost her Passport](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
-> live commit: <code> new </code>
+
 > * [While being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
 > live commit: <code> new </code>
 > * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
@@ -58,7 +57,8 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> 58cc6e2 </code>
 > * [Solemn walk in the rain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.solemn-walk-in-the-rain)
 > live commit: <code> 77ff224 </code>
-
+> * [Lost her Passport](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
+> live commit: <code> 19dd4de </code>
 
 
 
