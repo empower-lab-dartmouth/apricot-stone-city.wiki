@@ -16,7 +16,8 @@ dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 * [gaze out at the clouds](#gaze-at-clouds)
 * [order a drink](#order-a-drink)
 ## respond-to-woman
-> "It is beautiful," Carol says, not knowing what else to reply, "have you been to Apricot Stone City before?"\n The old woman smiles, her expression multiplying the wrinkles on her already creased face, "No... but I've meaning to make this pilgrimage all my life. My mother was born in Armenia, our family lived for many, many generations in Apricot Stone City. But a long time ago, my grandparents fled the country to the United States, so I've never seen these old streets with my two eyes. I'm thankful that I'm making this trip before I die." She touched her silver tear shaped earrings, "My mother used to tell me that the city is truly like its name, which, by the way, is a favorite fruit of Armenia." 
+> "It is beautiful," Carol says, not knowing what else to reply, "have you been to Apricot Stone City before?"
+The old woman smiles, her expression multiplying the wrinkles on her already creased face, "No... but I've meaning to make this pilgrimage all my life. My mother was born in Armenia, our family lived for many, many generations in Apricot Stone City. But a long time ago, my grandparents fled the country to the United States, so I've never seen these old streets with my two eyes. I'm thankful that I'm making this trip before I die." She touched her silver tear shaped earrings, "My mother used to tell me that the city is truly like its name, which, by the way, is a favorite fruit of Armenia." 
 * [Ask why](#ask-old-woman-about-her-story)
 * [Comment on the earrings](#comment-on-earrings)
 * [nod and gaze at clouds](#gaze-at-clouds)
@@ -39,7 +40,7 @@ dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 * [shake head, "no"](#carol-doesnt-get-it)
 * [nod, "yes"](#carol-nods)
 ## carol-doesnt-get-it
-> Carol shakes her head, "I'm not sure I follow you..."\n
+> Carol shakes her head, "I'm not sure I follow you..."
 "Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says. 
 * [fasten seat belt](#fasten-seat-belt)
 ## carol-nods
@@ -53,13 +54,15 @@ dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 > Carol points at the earrings, "those are lovely." The old woman brightens, "these were a gift to me from my mother, and a gift to her from her mother. I was told they go way back in our family history... at some point they once belonged to a princess. But you know, stories like that." she chucked, "who can say. Anyways, they're very dear to me. I've planned for a long time that I would wear them when I finally touch down in Armenia. I feel as if my mother is close by when I wear these." She drifts off into thought. Carol isn't sure what to say.
 * [look out the window](#gaze-at-clouds)
 ## gaze-at-clouds
-> Carol gazes out the window. It's midday, below her the approaching city comes into view: toy cars, toy buildings. Carol smiles, it might just be coincidence, she thinks, but the pink color of the buildings does remind her of Apricots.  In the distance she sees large snow capped mountains and gathering storm clouds. On the speaker the pilot announces, "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." \n Her neighboring passenger, a man who's been asleep the whole flight, wakes up at the sound of the pilot's voice. He reaches into his bag and pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks. The plane goes into descent.
+> Carol gazes out the window. It's midday, below her the approaching city comes into view: toy cars, toy buildings. Carol smiles, it might just be coincidence, she thinks, but the pink color of the buildings does remind her of Apricots.  In the distance she sees large snow capped mountains and gathering storm clouds. On the speaker the pilot announces, "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." 
+Her neighboring passenger, a man who's been asleep the whole flight, wakes up at the sound of the pilot's voice. He reaches into his bag and pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks. The plane goes into descent.
 * [fasten seat belt](#fasten-seat-belt)
 ## order-a-drink
 > It's been a long flight, Carol thinks, I deserve a drink. She pushes the "flight assistant" button to order a drink. Her movement disturbs her neighbor who wakes up with a grunt. He checks his watch and then reaches into his bag. He pulls out two ties, one yellow and one red, and puts them around his neck. "How strange," Carol thinks.  A flight assistant comes over towards her, "we'll be landing soon," she says, "I'm sorry but it's too late to order a drink, sorry, ma'am." On the speaker, the pilot's voice comes on. "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." 
 * [fasten seat belt](#fasten-seat-belt)
 ## fasten-seat-belt
-> Carol fastens her seat belt and closes her eyes. "I have an eight hour layover," she thinks to herself, "that's so much time. I don't know a thing about Armenia, why don't I go out and see the city. I can see a few things, get a good meal (what is Armenian food like? I wonder?) and then be back here with time to spare."\n She's roused from her musings by the screaming of the plane's wheels on the landing strip. Her body tenses... plane landings always always scares her. And then it's over. The plane comes to a halt and pulls up to a terminal. Her neighbor hurriedly closes his bag and stands in the isle, "he in a rush..." Carol thinks, "what a strange man." 
+> Carol fastens her seat belt and closes her eyes. "I have an eight hour layover," she thinks to herself, "that's so much time. I don't know a thing about Armenia, why don't I go out and see the city. I can see a few things, get a good meal (what is Armenian food like? I wonder?) and then be back here with time to spare."
+She's roused from her musings by the screaming of the plane's wheels on the landing strip. Her body tenses... plane landings always always scares her. And then it's over. The plane comes to a halt and pulls up to a terminal. Her neighbor hurriedly closes his bag and stands in the isle, "he in a rush..." Carol thinks, "what a strange man." 
 * [Leave quickly](#leave-quickly)
 * [Wait for others](#wait-on-plane)
 ## leave-quickly
