@@ -11,9 +11,6 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
-> * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
-> live commit: <code> 1336b00 </code>
-> > * [so.Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
 > * [Carol's Missing Bag](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.carol's-missing-bag)
 > live commit: <code> new </code>
 > * [Carol Stops a Taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
@@ -57,7 +54,9 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 
 
 ## Already live
-
+> * [on the plane](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-at-ASC.on-the-plane) [NEIGHBORHOOD START]
+> live commit: <code> 0de8d32 </code>
+> > * [so.Grandma's Earings](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.grandma's-earrings)
 
 
 
