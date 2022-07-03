@@ -41,8 +41,7 @@ The old woman smiles, her expression multiplying the wrinkles on her already cre
 * [nod, "yes"](#carol-nods)
 ## carol-doesnt-get-it
 > Carol shakes her head, "I'm not sure I follow you..."
-
-"Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says. 
+>"Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says. 
 * [fasten seat belt](#fasten-seat-belt)
 ## carol-nods
 > The old woman settled back into her seat. On the speaker the captain's voice came on: "we'll be landing in Apricot Stone City in 25 minutes. Please put away all large electronic devices." On Carol's other side, a sleeping man wakes up and rummages about in his bag with a serious expression on his face, then lays back and falls asleep again. Carol has a funny feeling about the man, but she can't pin it down.
