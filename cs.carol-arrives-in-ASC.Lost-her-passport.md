@@ -18,10 +18,11 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 * [She decides to walk](#she-decides-to-walk)
 
 ## Get a shelter
+<img src="https://gorgeghamian.files.wordpress.com/2011/08/photo1239.jpg" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="400" height="300" />
 
 > Carol tries to get shelter she stumbles upon the bus stations which are spread throughout out the city. Carol is amazed at the bus stations at the **Apricot Stone City** she feels like she went back in time because of the buildings and how they are architected. Carol hides under a bus station where she is covered from the rain. She spots some locals who are waiting for the bus and Carol decides to try and speak to the locals , but she is unable because the locals do not speak her native language. Out of frustration she decides to just walk under the heavy rain.
 
-<img src="https://gorgeghamian.files.wordpress.com/2011/08/photo1239.jpg" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="400" height="300" />
+
 
 * [She decides to walk](#she-decides-to-walk)
 
@@ -32,4 +33,4 @@ She realizes she'll definitely be missing her planned might well be stuck in Arm
 <img src="https://cdn3.vectorstock.com/i/1000x1000/85/47/woman-without-an-umbrella-is-standing-in-rain-vector-25538547.jpg" data-canonical-src="https://cdn3.vectorstock.com/i/1000x1000/85/47/woman-without-an-umbrella-is-standing-in-rain-vector-25538547.jpg" width="400" height="300" />
 
 > She's not sure where she's going, she's just upset. Carol is soaking wet after just a few blocks. It's pouring. She is walking and only negative thoughts are circulating in her head about why everything was so badly arranged.
-* [She doesn't know where, she just goes.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.toughest-nut-in-town)
+* [Continue walking.](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
