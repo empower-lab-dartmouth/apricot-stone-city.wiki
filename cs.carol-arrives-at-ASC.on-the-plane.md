@@ -41,6 +41,7 @@ The old woman smiles, her expression multiplying the wrinkles on her already cre
 * [nod, "yes"](#carol-nods)
 ## carol-doesnt-get-it
 > Carol shakes her head, "I'm not sure I follow you..."
+
 "Let me try and explain better," The woman says, "Like the secret treat inside an apricot, this city is full of hidden stories. And each story has the potential to make your world a little better. Just like the nutrients in that little nut." Carol smiles, "that's beautiful," she says. 
 * [fasten seat belt](#fasten-seat-belt)
 ## carol-nods
