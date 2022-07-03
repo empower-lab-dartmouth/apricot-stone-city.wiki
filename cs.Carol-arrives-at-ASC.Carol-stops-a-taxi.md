@@ -27,6 +27,7 @@
  **_Taxi Driver:_** Oqey 
 
 > They drive in silence
+* [Just go](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
 
 ## sorry I only speak English
 
@@ -110,6 +111,6 @@ _**Taxi Driver:**_ Oqey, jans (sweetie), ve ar hir. it iz 20 tousand apricots. A
 _**Taxi Driver:**_ GOMI DUR CHI!!!!!!!!!! (The car door isn't a farm door for you to slam)
 
 > And drives away.
-
+* [Just Go](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
 
 
