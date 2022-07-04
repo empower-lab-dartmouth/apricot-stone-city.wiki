@@ -1,0 +1,27 @@
+owners: @gagasik @alyayooo
+
+# [neighborhood] Leonardo DiCaprio and Merlin talking in the pub
+
+![image](https://user-images.githubusercontent.com/108261746/177124910-65dfc5a1-cde7-4c5d-91eb-f17b80084000.png)
+
+## [Neighborhood graph]()
+
+## Summary: 
+
+Norman is sitting in the pub and waiting for his friend. 
+
+Leo DiCaprio and Merlin talking in the pub.
+
+Leo tells Merlin about a new tourist in town named Carol, who arrived yesterday. 
+
+Merlin is telling Leo about his method of taming dragons. 
+
+They drink butterbeer from Apricot City's "Three Broomsticks" cafe. 
+
+### Start game time: day 1 midday
+### End game time: day 1 2pm
+
+# Linked convo scripts with story ore and learning mission pages
+
+
+
