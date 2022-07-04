@@ -8,5 +8,5 @@ owners: @SevakDavtyan & @NaneYeng
 * ["Thanks, that is very nice of you."](#Morgana-teaches-him)
 
 ### Decides-to-learn-alone
-
+Norman walks out
 ### Morgana-teaches-him
