@@ -1,6 +1,6 @@
 owners: @SevakDavtyan, @NaneYeng
 
-#Norman learns about gradient descent
+# Norman learns about gradient descent
 
 ![](https://miro.medium.com/max/1838/1*fWc_cUNDEn4LpS6aissyXA.jpeg)
 
