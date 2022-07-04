@@ -1,1 +1,1 @@
-oweners: @SevakDavtyan & @NaneYeng
+owners: @SevakDavtyan & @NaneYeng
