@@ -4,5 +4,5 @@ owners: @SevakDavtyan & @NaneYeng
 
 > "It is called Gradient Descent. Want me to teach more about it?" - Morgana replies.
 
-* "Thank you, but I think I need time to discover it myself. If I have questions I will contact you."
-* "Thanks, that is very nice of you."
+* ["Thank you, but I think I need time to discover it myself. If I have questions I will contact you."](#)
+* ["Thanks, that is very nice of you."](#)
