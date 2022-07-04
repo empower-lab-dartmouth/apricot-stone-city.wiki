@@ -1,1 +1,3 @@
 owners: @SevakDavtyan & @NaneYeng
+
+In the dark secret room Norman starts to feel overwhelmed. He starts to wonder how his live became so complicated in one day. He came to ASC with expectations of bright memories, but now he is stuck with some strangers talking about some ridiculous stuff about AI. Feeling confused, Norman at first thinks of taking some break, but his curiosity wins over him. He was quite excited to learn more about the world he lives in. Norman walks around 
