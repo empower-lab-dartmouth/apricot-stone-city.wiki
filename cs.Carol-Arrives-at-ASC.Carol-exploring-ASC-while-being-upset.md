@@ -36,6 +36,7 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 **_I need nobody's help, I am very capable of handling myself!_** 
 
 > She continues her path in the rain...
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 
 ## Look up to the person speaking
 
@@ -66,9 +67,11 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 "Not anymore!" she says and shoots Leo with water. 
 
 After having a lot of fun, she tells Leo that she has to go and leaves...
+* [Leave](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 
 ## Tell him to go to hell
 
 "Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go to hell, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
 
 She walks along the wet pavement...
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
