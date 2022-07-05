@@ -16,6 +16,17 @@ dev-owner - @MaryGasparyan
 
 > "Why did this guy stop all of a sudden anyway? What a lunatic," thinks Norman as he tries to move past him. He is stopped in his track by as someone grabbed his wrist. 
 
+The man: Stop where you are.
+
+> Norman turns around and realizes it is the same guy who was in front of him a moment ago. Moreover, some other similarly dressed guys stood behind the man.
+
+![those-other-guys](https://i.pinimg.com/564x/c7/e4/27/c7e42735a824b094be58d75aa387cd57.jpg)
+
+> Norman is confused. 
+
+Norman: Are you mad?! 
 ## tell-him
 
 Norman: Sir can you please stand elsewhere, people are in a hurry and you are getting in a way.
+
+
