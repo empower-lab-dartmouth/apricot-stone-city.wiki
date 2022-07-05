@@ -24,7 +24,12 @@ The man: Stop where you are.
 
 > Norman is confused. 
 
-Norman: Are you mad?! 
+Norman: Are you mad?! Let go of me!
+
+The man: We are called "Self-aware" and you are coming with us.
+
+Those other men rapidly approached him, too, grabbed him, and started to drag him somewhere.
+
 ## tell-him
 
 Norman: Sir can you please stand elsewhere, people are in a hurry and you are getting in a way.
