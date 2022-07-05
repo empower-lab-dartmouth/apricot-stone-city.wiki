@@ -34,4 +34,15 @@ Those other men rapidly approached him, too, grabbed him, and started to drag hi
 
 Norman: Sir can you please stand elsewhere, people are in a hurry and you are getting in a way.
 
+The man: I am not going anywhere and neither are you.
+
+Norman: Excuse me?
+
+> Norman notices similarly dressed people surrounding him.
+
+![surround](https://i.pinimg.com/564x/bf/6c/35/bf6c35ab7539ee9af89a0004dcaff924.jpg) 
+
+The man: We are called "Self-aware" and you are coming with us.
+
+Those other men rapidly approached him, too, grabbed him, and started to drag him somewhere.
 
