@@ -11,12 +11,6 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
-
-
-> * [While being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
-> live commit: <code> new </code>
-> * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
-> live commit: <code> new </code>
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 > live commit: <code> new </code>
 > * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
@@ -59,6 +53,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> 77ff224 </code>
 > * [Lost her Passport](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
 > live commit: <code> 19dd4de </code>
-
+> * [Carol exploring ASC while being upset](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-Arrives-at-ASC.Carol-exploring-ASC-while-being-upset)
+> live commit: <code> 0241086 </code>
 
 
