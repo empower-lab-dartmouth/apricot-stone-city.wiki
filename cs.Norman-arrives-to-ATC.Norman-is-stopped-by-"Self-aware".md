@@ -8,10 +8,14 @@ dev-owner - @MaryGasparyan
 
 ![man-in-suit](https://i.pinimg.com/564x/33/c3/18/33c3188bfa1cc130e21eb792389349ce.jpg)
 
-* [Just ignore and move past him](move-past-him)
+* [Just ignore and move past him](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-to-ATC.Norman-is-stopped-by-%22Self-aware%22#move-past-him)
 
-* [Tell him to get out of the way](tell-him)
+* [Tell him to get out of the way](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-to-ATC.Norman-is-stopped-by-%22Self-aware%22/_edit#tell-him)
 
 ## move-past-him
 
+> "Why did this guy stop all of a sudden anyway? What a lunatic," thinks Norman as he tries to move past him. He is stopped in his track by as someone grabbed his wrist. 
+
 ## tell-him
+
+Norman: Sir can you please stand elsewhere, people are in a hurry and you are getting in a way.
