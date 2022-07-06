@@ -12,8 +12,31 @@ Merlin: That's true... But I never said anything about not getting any informati
 
 Norman: OK, fair enough. Then can you give me the list of items based on...
 
+
 * [Weight](Weight)
 
 * [Volume](Volume)
 
 ## Weight
+
+<img width="246" alt="Screen Shot 2022-07-06 at 11 53 35 AM" src="https://user-images.githubusercontent.com/68229446/177499341-3ac83b65-ec98-416c-a187-efbd9aab08e9.png">
+
+
+Norman: OK. Firstly, let's put them in an ascending order. 
+
+<img width="241" alt="Screen Shot 2022-07-06 at 11 59 47 AM" src="https://user-images.githubusercontent.com/68229446/177500597-ba70fb65-dde0-41e4-960c-861a2a93e819.png">
+
+Norman: And now let's divide them into four groups.
+
+<img width="238" alt="Screen Shot 2022-07-06 at 11 59 02 AM" src="https://user-images.githubusercontent.com/68229446/177500746-d0807ec8-a018-4b32-8bed-b232ba80e2c7.png">
+
+Norman: This should work fine I think.
+
+> Merlin smirked.
+
+Merlin: Do you want to see the final result?
+
+Norman: Yes definitely!
+
+<img width="253" alt="Screen Shot 2022-07-06 at 12 03 02 PM" src="https://user-images.githubusercontent.com/68229446/177501061-e3d82a4d-cb0e-4dca-96ae-8453a14caeba.png">
+
