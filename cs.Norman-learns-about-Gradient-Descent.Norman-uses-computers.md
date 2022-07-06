@@ -31,6 +31,7 @@ He sees some interesting options (Wikipedia, towardsscience, Khanacademy etc.) T
 * [Wikipedia](https://en.wikipedia.org/wiki/Gradient_descent)
 * [Towardssience](https://towardsdatascience.com/gradient-descent-algorithm-a-deep-dive-cf04e8115f21)
 * [Khanacademy](https://www.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives/optimizing-multivariable-functions/a/what-is-gradient-descent)
+* [Machine Learning for kids](https://machinelearningforkids.co.uk/)
 
 ## bored
 He doesn't feel like studying he feels super tired and sick of everything the room is very dark and he feels how his eyelashes start to close
