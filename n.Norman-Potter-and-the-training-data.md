@@ -16,6 +16,9 @@ In this convo Norman, who was introduced to you earlier, enters a magical world,
 > live commit: <code> new </code>
 > * [In the library](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.in-the-library)
 > live commit: <code> new </code>
+> * [training field](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.Training-field)
+> live commit: <code> new </code>
 > * [conclusion](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 > live commit: <code> new </code>
+
 
