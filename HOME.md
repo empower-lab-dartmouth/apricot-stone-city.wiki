@@ -10,6 +10,7 @@ _Welcome to the Apricot Stone City Dev Platform!_
 * Neighborhoods
 > * [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City) [GAME START]
 > * [Norman learns about training data at "Three Broomsticks" at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-learns-about-training-data-at-%22Three-Broomsticks%22-at-ASC)
+> * [Unsupervised learning](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.unsupervised-learning)
 ## TODOs
 * [page name] what's changed, i.e. since commit
 ## Overview
