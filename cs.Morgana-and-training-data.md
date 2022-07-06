@@ -6,6 +6,9 @@ owners: @gagasik
 
 [Leo] Oh, by the way i heard that there is a new curriculum in the dragon school of yours.
 
+![image](https://user-images.githubusercontent.com/108261746/177596114-2c088182-4960-4b1d-91d0-575413f5b544.png)
+
+
 [Morgana] Yeah thats right, how did you know about it?
 
 [Leo] You know, being a world known actor has its advantages.
