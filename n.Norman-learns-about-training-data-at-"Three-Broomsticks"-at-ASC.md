@@ -39,4 +39,13 @@ Merlin is telling Leo about his method of taming dragons.
 
 ## Already live
 
+- [Norman arrives at Three Broomsticks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-at-Three-Broomsticks-to-wait-for-his-friend) <code>2c9e97d</code>
+
+- [Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky) <code>26394d4</code>
+
+- [Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer) <code>c32cae4</code>
+
+- [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend) <code>f898f9a</code>
+
+
 
