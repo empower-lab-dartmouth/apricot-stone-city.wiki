@@ -112,3 +112,7 @@ Merlin: Now Let's put 4 random points into our graphs. These points will later b
 <img width="704" alt="Screen Shot 2022-07-06 at 12 41 45 PM" src="https://user-images.githubusercontent.com/68229446/177508829-8acee68a-ab77-42b0-8053-d631d2f743c1.png">
 
 Merlin: Now the distance from the first point to each of the cluster centroids is measured. The point is then assigned to the cluster that is closest to it. This is now repeated for all further points. The final result should look something like this.
+
+<img width="697" alt="Screen Shot 2022-07-06 at 12 51 10 PM" src="https://user-images.githubusercontent.com/68229446/177510775-73a683d1-06a3-4420-81f0-837bbe8c1081.png">
+
+Merlin: Then we calculate the center of each cluster. These centers are the new Centroids of the clusters. So the cluster centroids are moved to the cluster centers.
