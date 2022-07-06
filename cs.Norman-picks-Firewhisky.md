@@ -1,4 +1,6 @@
 owners: @alyayooo & @vermitchel
+
+dev-owner: @MaryGasparyan
 ## Norman picks Firewhisky
 
 "I'll have Firewhisky, please. Here's my ID!" Norman says and passes his ID to the waiter. 
