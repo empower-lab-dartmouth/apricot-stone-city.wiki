@@ -18,7 +18,7 @@ owners: @gagasik
 
 > Then he looks at the kitchen where sees self-cleaning dishes and self-cooking meals. He notices that the only person working here is the bartender, attracting and entertaining the audience. He hears a familiar voice coming from behind... 
 
-> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar)
 
 ## apologizing
 
