@@ -8,4 +8,4 @@ This neighborhood contains convos related to learning missions about unsupervise
 
 ## Already live
 
-- [CS.Unsupervised learning overview](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.k-means) <code>new</code>
+- [CS.Unsupervised learning overview](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.k-means) <code>9193310</code>
