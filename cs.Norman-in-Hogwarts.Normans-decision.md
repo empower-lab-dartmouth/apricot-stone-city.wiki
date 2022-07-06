@@ -19,6 +19,6 @@ Saying this, Snape turns around and leaves.
 
 > most probably other professors won't help me either. I should do something by myself
 
-* [Go to library](#research-in-the-library)
-* [Try it by yourself](#Tries-to-create-it-by-himself)
+* [Go to library](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.In-the-library)
+* [Try it by yourself](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Training-field)
 
