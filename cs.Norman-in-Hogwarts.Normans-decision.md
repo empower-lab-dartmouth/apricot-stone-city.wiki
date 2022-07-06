@@ -20,8 +20,3 @@ Saying this, Snape turns around and leaves.
 * [Go to library](#research-in-the-library)
 * [Try it by yourself](#Tries-to-create-it-by-himself)
 
-//     ## In-the-library
-
-//     He goes to the library. Now, time to pick up a spell book and research the spells in it. But it's not an easy task. After all, Hogwarts'
-
- //     library is 2nd biggest library in the world. Walking through 
