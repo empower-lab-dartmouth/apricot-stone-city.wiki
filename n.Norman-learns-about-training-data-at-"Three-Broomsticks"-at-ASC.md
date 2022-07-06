@@ -1,4 +1,4 @@
-owners: @gagasik @alyayooo
+owners: @gagasik @alyayooo @vermitchel
 
 # [neighborhood] Norman learns about training data at "Three Broomsticks" at ASC
 
