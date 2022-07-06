@@ -4,7 +4,7 @@ owners: @gagasik @alyayooo
 
 ![image](https://user-images.githubusercontent.com/108261746/177124910-65dfc5a1-cde7-4c5d-91eb-f17b80084000.png)
 
-## [Neighborhood graph]()
+## [Neighborhood graph](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
 
 ## Summary: 
 
