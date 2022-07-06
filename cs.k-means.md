@@ -80,3 +80,15 @@ Merlin: I can suggest another solution, do you want to listen?
 Norman: Yes!
 
 * [Solution](Solution)
+
+Merlin: I suggest to separate items into groups using k-means.
+
+Norman: What's k-means?
+
+Merlin: It's a brunch of unsupervised learning. But wait! Everything in order! I'll need the list of items with weight AND volume to help me to explain this solution and this new concept.
+
+<img width="348" alt="Screen Shot 2022-07-06 at 12 19 53 PM" src="https://user-images.githubusercontent.com/68229446/177504434-222508e6-ddec-45de-87b8-2597f59393f5.png">
+
+Merlin: Now let's build a scatter chart based on this data.
+
+<img width="713" alt="Screen Shot 2022-07-06 at 12 15 09 PM" src="https://user-images.githubusercontent.com/68229446/177504738-0f464935-bcd0-4c5e-96ad-0aac381577f5.png">
