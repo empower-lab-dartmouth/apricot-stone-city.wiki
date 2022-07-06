@@ -5,7 +5,7 @@ owners:@gridavid @Tom-SHB
 
 He goes to the training field 
 
-> Okay.I am ready to make new spell
+> Okay.I am ready to make a new spell
 
 * [Tacoeum makeium](#Tacoeum-makeium) 
 * [Cucumberium creatium](#Cucumberium-creatium)
