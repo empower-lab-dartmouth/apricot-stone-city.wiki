@@ -22,8 +22,8 @@ Tacomonster  persuades Norman. Norman try attack monster
 > Expecto patronum
 
 but the monster dodges the attack and eats Norman
-![RIP-Rest-in-peace](https://user-images.githubusercontent.com/101460264/177527599-9b510e44-133b-4e9d-a23e-2e7eaf851d16.JPG)
-* [Norman die](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
+
+* [Norman die](#RIP)
 
 # Cucumberium-creatium
 
@@ -35,10 +35,10 @@ The 5000 cucumbers are spawned in front of him
 
 And the cucumbers get guns and run towards Norman
 Norman tried to fight back but couldn't.
-
+* [Norman die](#RIP)
+## RIP
 ![RIP-Rest-in-peace](https://user-images.githubusercontent.com/101460264/177527599-9b510e44-133b-4e9d-a23e-2e7eaf851d16.JPG)
-
-* [Norman die](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
+* [conclusion](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 
 
 
