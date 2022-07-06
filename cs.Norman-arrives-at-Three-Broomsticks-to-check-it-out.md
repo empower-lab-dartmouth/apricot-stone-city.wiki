@@ -1,5 +1,6 @@
-## Norman arrives at Three Broomsticks to check it out
 owners: @alyayooo & @vermitchel
+## Norman arrives at Three Broomsticks to check it out
+
 > After walking around Apricot Stone city for a little while, he hears someone talk about a pub called "Three Broomsticks"and decides to check it out. 
 
 He types the name of the pub into Google Maps and walks toward the location.
