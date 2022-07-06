@@ -17,7 +17,7 @@ Tacomonster attack Norman
 
 > Oh my god.What is this
 
-Tacomoster  run behind Norman.Norman try attack monster but the monster 
+Tacomonster  run behind Norman.Norman try attack monster but the monster 
 
 > Expecto patronum
 
