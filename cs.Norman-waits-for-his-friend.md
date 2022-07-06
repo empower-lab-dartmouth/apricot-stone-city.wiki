@@ -18,10 +18,16 @@ owners: @gagasik
 
 > Then he looks at the kitchen where sees self-cleaning dishes and self-cooking meals. He notices that the only person working here is the bartender, attracting and entertaining the audience. He hears a familiar voice coming from behind... 
 
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+
 ## apologizing
 
 > Norman apologizes to the broomstick. It bows with understanding, and Norman decides to get back to his table.
 
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+
 ## getting-back-to-the-table
 
 > The broomstick whirls one more time and starts cleaning, ignoring Norman. On his way back he hears a familiar voice coming from behind... 
+
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
