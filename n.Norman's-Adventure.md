@@ -1,0 +1,16 @@
+owners: @dylanedwardmoore
+# [neighborhood] Norman's Adventure
+![plane landing](![Uploading image.png…])
+## [Neighborhood graph](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
+
+## Summary: 
+It introduces Norman, our second narrator. Through the eyes of Norman, who is visiting Apricot Stone City, we stumble into an adventure. Based on the explorer's choices, this plot line will either follow a relatively calm day in ASC in which Norman finds Carol's lost passport, or Norman will find himself in the thick of a secret society which has become self aware in the game and seeks to teach machine learning in order to achieve free will.
+### Start game time: day 0 plane arrives
+### End game time: day 0 night
+### Possible state variables changed: 
+
+# Linked convo scripts with story ore and learning mission pages
+## Update needed in chatbot
+
+
+## Already live
