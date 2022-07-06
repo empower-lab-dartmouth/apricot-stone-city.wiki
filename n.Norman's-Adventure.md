@@ -11,6 +11,7 @@ It introduces Norman, our second narrator. Through the eyes of Norman, who is vi
 
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
-
+>[cs.Norman's-Adventure.Norman-on-the-Plane]https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.Norman-on-the-Plane
+> live commit: <code> new </code>
 
 ## Already live
