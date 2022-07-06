@@ -81,6 +81,8 @@ Norman: Yes!
 
 * [Solution](Solution)
 
+## Solution
+
 Merlin: I suggest to separate items into groups using k-means.
 
 Norman: What's k-means?
