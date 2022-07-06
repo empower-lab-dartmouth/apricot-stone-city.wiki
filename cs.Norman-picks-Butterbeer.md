@@ -58,6 +58,6 @@ owners: @alyayooo & @vermitchel
 
 ## Waiter writes it down 
 
-"Good. I will bring your drink in a minute." the waiter says, while pushing a button on their shirt and disappearing. 
+"Good. I will bring your drink in a minute." the waiter says while pushing a button on their shirt and disappearing. 
 
-After the waiter reappears with Norman's drink in hand, they pass it to Norman and vanish again. 
+After the waiter reappears with Norman's drink in hand, they pass it to Norman and vanish again. He starts looking around the room, looking for his friend and listening to different conversations.
