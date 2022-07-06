@@ -13,6 +13,10 @@ Norman get's really excited. He puts on VR headset, but he sees nothing. Suddenl
 > "That might spark an idea for how we could minimize the function: start at a random input, and as many times as we can, take a small step in the direction of the negative gradient to move downhill."
 <img width="517" alt="Screen Shot 2022-07-06 at 2 58 02 PM" src="https://user-images.githubusercontent.com/44678642/177535398-78173c75-4077-48f2-ad19-73ddfa799a52.png">
 
+Turns out they were right. Though it was hard to walk eyes closed, but Norman used the same strategy to get to the lowest part of the room. He tried to minimise the distance between him and the minimum point just like the Gradient descent algorithm works.
+
+Norman walks out of the room, really excited to learn more about it later.
+
 _Credits for information: KhanAcademy_
 
 _Credits for information: Builtin_
