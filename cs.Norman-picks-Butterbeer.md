@@ -61,3 +61,7 @@ owners: @alyayooo & @vermitchel
 "Good. I will bring your drink in a minute." the waiter says while pushing a button on their shirt and disappearing. 
 
 After the waiter reappears with Norman's drink in hand, they pass it to Norman and vanish again. He starts looking around the room, looking for his friend and listening to different conversations.
+
+Sipping the syrup-y mixture slowly and appreciatively, Norman looks around the bar, looking for his friend. 
+
+* [look for the friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend)
