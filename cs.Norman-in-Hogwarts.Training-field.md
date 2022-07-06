@@ -36,7 +36,7 @@ Norman tried to fight back but couldn't.
 
 ![RIP-Rest-in-peace](https://user-images.githubusercontent.com/101460264/177527599-9b510e44-133b-4e9d-a23e-2e7eaf851d16.JPG)
 
-* [Norman die](#https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
+* [Norman die](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 
 
 
