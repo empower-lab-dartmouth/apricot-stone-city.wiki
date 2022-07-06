@@ -30,6 +30,7 @@ One of the students.
   1) Exclusive
   2) Probabilistic 
   3) Overlapping. (assistant)
+<br />
 -Start with Exclusive one. (user)
 -Exclusive type organizes the information by specific patterns based on its own experience. (assistant 2)
 -Give an example, please.(user)
