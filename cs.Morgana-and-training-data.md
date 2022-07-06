@@ -18,9 +18,9 @@ owners: @gagasik
 
 [Morgana] It is the data you use to train a dragon or machine learning model to predict the outcome you design them to predict. Did you understand?
 
-*[Norman] Absolutely!
+* [Norman] Absolutely!
 
-*[Norman] No... I still need some more explanation.
+* [Norman] No... I still need some more explanation.
 
 ## more-explanation
 
