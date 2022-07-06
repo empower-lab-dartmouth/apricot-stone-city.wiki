@@ -1,4 +1,5 @@
 owners:@gridavid @Tom-SHB
+dev-owner:@AniDashyan7
 # Used by:
 [n.Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
 ## Norman goes to the training field
