@@ -33,6 +33,8 @@ Merlin is telling Leo about his method of taming dragons.
 
 - [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend) <code>new</code>
 
+- [Norman hears Morgana and Leo talking near the bar](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar)
+
 - [Morgana and training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data) <code>new</code>
 
 ## Already live
