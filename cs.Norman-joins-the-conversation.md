@@ -15,7 +15,7 @@ After contemplating for a long time, Norman finally gets the courage to come up 
 
 He sees Morgana smile and hears her say "welcome to Apricot Stone city! Join us! We'd love to chat!" 
 
-*[pull up a chair and join them](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+* [pull up a chair and join them](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
 
 ## Fangirl
 
@@ -23,4 +23,4 @@ He sees Morgana smile and hears her say "welcome to Apricot Stone city! Join us!
 
 He sees Morgana smile and hears her say "welcome to Apricot Stone city! Join us! We'd love to chat!"
  
-*[pull up a chair and join them](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+* [pull up a chair and join them](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
