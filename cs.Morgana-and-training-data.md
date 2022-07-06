@@ -1,6 +1,6 @@
 owners: @gagasik
 
-## morganas story
+## morganas-story
 
 > Norman sits closer as their conversation goes on.
 
