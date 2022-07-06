@@ -24,3 +24,4 @@ If we imagine our function linear - counting the distance of different points fr
 
 > ["Great job. So lets continue with more complex functions"](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-why-they-use-it-and-what-is-gradient)
 
+_Credits for information: KhanAcademy_
