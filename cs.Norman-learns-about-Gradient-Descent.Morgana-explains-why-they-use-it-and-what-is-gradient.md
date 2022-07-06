@@ -10,7 +10,7 @@ owners: @SevakDavtyan, @NaneYeng
 <img width="292" alt="Screen Shot 2022-07-06 at 3 22 53 PM" src="https://user-images.githubusercontent.com/44678642/177539269-d4eddd1c-a596-4ef7-a16d-35081e7cecf7.png">
 
 
-> "Ok, but how is that connected with gradient?"- one of the members of the secret society asks.
+"Ok, but how is that connected with gradient?"- one of the members of the secret society asks.
 * [I know it, let's ignore his question.](#Skip-the-question)
 * ["I am confused too, can you tell more about it?"](#Morgana-answers-the-question)
 
