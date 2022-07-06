@@ -2,9 +2,12 @@ owners: @SevakDavtyan, @NaneYeng
 
 # Norman uses VR to understand
 
-> "Imagine a blindfolded man who wants to hike down to the bottom of a valley with the fewest steps along the way as possible. The valley is not a single curve: it consists of multiple curves, so it would be hard to calculate the deepest part of it. The blindfolded man might start hiking the valley by taking really big steps in the steepest direction, which he can do as long as he is not close to the bottom. As he comes closer to the bottom, however, his steps will get smaller and smaller to avoid passing the lowest point. This process can be described mathematically using the gradient"
+> Lily leades everyone to another room filled with blue light. Just like in a movie - a room filled with high technological equipments. "This is our Simulation room. Take this VR glasses and let's enter a new world!" 
+Norman get's really excited. He puts on VR headset, but he sees nothing. Suddenly the floor under him starts to move. "Whoa!"- Norman cries out.
 
-> "So, We've learned that the gradient evaluated at any point represents the direction of steepest ascent up this hilly terrain." -Morgana turns to the other slide of ppt.
+"Imagine you are a blindfolded man who wants to hike down to the bottom of a valley with the fewest steps along the way as possible. The valley is not a single curve: it consists of multiple curves, so it would be hard to calculate the deepest part of it. You might start hiking the valley by taking really big steps in the steepest direction, which you can do as long as he is not close to the bottom. As you come closer to the bottom, however, your steps will get smaller and smaller to avoid passing the lowest point. This process can be described mathematically using the gradient"- Lily says.
+
+> "So, We've learned that the gradient evaluated at any point represents the direction of steepest ascent up this hilly terrain." - Morgana continues Lily.
 
 ![mountain-hill-walking](https://user-images.githubusercontent.com/44678642/177536024-8fb6adf6-0730-46e2-9046-a41ced43c03e.jpeg)
 
