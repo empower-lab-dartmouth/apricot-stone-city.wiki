@@ -32,6 +32,24 @@ Norman turns around to the person saying "bless you" in order to inform them he 
 
 "Yeah, honey, you a fan?" Tony asks with a smirk.
 
+![image](https://user-images.githubusercontent.com/108261746/177534093-fd1623f2-a99c-4759-b5bd-0647d57fe55e.png)
+
+
 "After this moment, hell yeah I am!" Norman says.
 
-He turns back around
+He turns back around, shocked at his courage and continues nursing his drink. 
+
+> He starts feeling a bit lonely, so he starts looking around the room, listening in to different conversations. One particular dialogue catches his ear. He sees Morgana Pendragon and Leonardo DiCaprio talking about a new tourist in town.
+
+* [Listen to their conversation]()
+
+## Say "thank you"
+
+Norman says "Thank you" without turning around and takes another sip. 
+
+**_No amount of firewhisky can cure my social anxiety._** he thinks to himself. 
+
+> He starts looking around the room, listening in to different conversations. One particular dialogue catches his ear. He sees Morgana Pendragon and Leonardo DiCaprio talking about a new tourist in town.
+
+* [Listen to their conversation]()
+
