@@ -23,7 +23,7 @@ owners: @gagasik
 
 * [Norman] Absolutely!
 
-* [Norman] No... I still need some more explanation.
+* [[Norman] No... I still need some more explanation.](#more-explanation)
 
 ## more-explanation
 
