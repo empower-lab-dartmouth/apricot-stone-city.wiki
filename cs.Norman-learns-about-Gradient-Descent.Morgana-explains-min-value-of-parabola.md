@@ -12,6 +12,7 @@ Gradient descent is best used when the parameters cannot be calculated analytica
 ## yes
 > Norman quickly solves the equation and comes up with a X min value of 2.
 <img width="454" alt="Screen Shot 2022-07-06 at 2 24 12 PM" src="https://user-images.githubusercontent.com/44678642/177529563-2bfd72c8-5c61-4278-a63f-57e4fe3916da.png">
+
 > ["Great job. I can see you're good at Math! So lets continue with more complex functions"](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-why-they-use-it-and-what-is-gradient)
 
 
