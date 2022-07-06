@@ -1,6 +1,6 @@
 owners: @gagasik @alyayooo
 
-# [neighborhood] Leonardo DiCaprio and Merlin talking in the pub
+# [neighborhood] Norman learns about training data at "Three Broomsticks" at ASC
 
 ![image](https://user-images.githubusercontent.com/108261746/177124910-65dfc5a1-cde7-4c5d-91eb-f17b80084000.png)
 
