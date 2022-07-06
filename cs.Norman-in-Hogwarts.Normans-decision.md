@@ -11,7 +11,7 @@ Suddenly, he sees professor Snape walking in corridor
 ![Severus-Snape](https://user-images.githubusercontent.com/51162620/177508541-057ea1a6-66d0-4186-b0b6-e4eea688246c.png)
 > Professor Snape, I've been learning magic for 4 years now, and I think I'm ready to learn how to create new spells. Please, teach me
 
-> Potter, this is out of study program and I'm not going to waste time on a lazy and irresponsible student like you. Now don't bother me, I'm busy
+> This is out of study program, mr Potter, and I'm not going to waste time on a lazy and irresponsible student like you. Now don't bother me, I'm busy
 
 Saying this, Snape turns around and leaves.
 
