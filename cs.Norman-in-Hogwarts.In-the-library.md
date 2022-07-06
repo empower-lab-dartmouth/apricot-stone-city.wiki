@@ -34,7 +34,7 @@ Suddenly, he feels something soft on his face. He runs to the bathroom, looks in
 
 a beautiful beard was on his childish face. Norman is very happy
 
-* [conlusion](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
+* [conclusion](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 
 
 
