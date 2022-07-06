@@ -4,7 +4,7 @@ owners: @alyayooo & @vermitchel
 
 "I'll have a Butterbeer, please!" Norman says.
 
-"Cold or hot?" they ask. 
+"Cold or hot?" the waiter asks. 
 
 * [Cold](#cold)
 * [Hot](#hot)
