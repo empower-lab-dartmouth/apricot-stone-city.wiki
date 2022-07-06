@@ -19,4 +19,3 @@ In this convo Norman, who was introduced to you earlier, enters a magical world,
 > * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 > live commit: <code> new </code>
 
-cs.Norman-in-Hogwarts.conclusion
