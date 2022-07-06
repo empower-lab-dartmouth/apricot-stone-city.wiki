@@ -6,6 +6,9 @@ As Norman turns, after hearing a familiar voice, he sees none other than Morgana
 
 She is talking to Leo DiCaprio, listening to him speak about a new tourist in town named Carol.
 
+![image](https://user-images.githubusercontent.com/108261746/177595886-28104d7f-a631-493f-94f9-590b80e087e2.png)
+
+
 "Oh yeah, she's a blast! Definitely a refreshment after that damn squirrel, Scrat moved back to the city. We had to had all of those nuts and he still found some and started wrecking stuff. Beautiful creature though! Love all animals!" Norman hears Leo say.
 
 "I hear there might be another one of those Americans from Big Apple City! They're always so fun to watch, examining our city like there's something extraordinary about it!" Morgana laughs.
