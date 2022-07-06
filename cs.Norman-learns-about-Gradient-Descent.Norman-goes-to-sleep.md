@@ -1,0 +1,74 @@
+owners: @SevakDavtyan, @NaneYeng
+
+# Norman goes to sleep
+
+He could't resist the sleepiness and goes to sleep. Not so much time later a strange flying character appears in front of him
+![](https://dnm.nflximg.net/api/v6/BvVbc2Wxr2w6QuoANoSpJKEIWjQ/AAAAQfFVg5vw9g1wjJ2u41YaoISa1OmSXkWwJrAF4zrpdsIl-jxZ-S6DitvudKFktZXOc_qPWODw5hdJAEqGK0FNFrLKYomRnQ53_H1lPjf7fqZ5ch4W2yq1jJ_lx2gTQA-FVysb_X3f2SzzEQrjQVoWs_LHWbw.jpg?r=92e)
+
+> Hi my name is Vacho, your imaginary friend. Im only awaken when you don't feel studying but you really need to 
+So tell me what is it that bothers you?
+
+* [Gradient Descent :( ](#Gradient-descent)
+* [nothing, bruh](#nothing)
+
+## Gradient-descent
+
+rigghhht, So no worries im an expert in machine learning and optimization. I'll help you understand everything 
+
+* [Oh thankss, lets get to it](#getting-started)
+* [Im not sure](#getting-started)
+
+## nothing 
+
+Lol, do you think i don't know XD im in your head dummy i know everything you think about , i was just being polite....
+
+* [alright tell me](#getting-started)
+
+## getting-started
+
+Alright, look
+
+![](https://cdn.vox-cdn.com/thumbor/w576EcbrcBLG7ULK7iaUDoTINNo=/0x0:1920x960/fit-in/1200x600/cdn.vox-cdn.com/uploads/chorus_asset/file/23577221/ROB_9986_R.jpg)
+
+Gradient Descent is an optimization algorithm for finding a local minimum of a differentiable function. Gradient descent is simply used in machine learning to find the values of a function's parameters (coefficients) that minimize a cost function as far as possible.
+
+are you onboard???
+
+* [absolutely](#onboard)
+* [sure](#onboard)
+
+
+## Onboard
+So what is a Gradient
+> "A gradient measures how much the output of a function changes if you change the inputs a little bit." — Lex Fridman (MIT)
+
+A gradient simply measures the change in all weights with regard to the change in error. You can also think of a gradient as the slope of a function. The higher the gradient, the steeper the slope and the faster a model can learn. But if the slope is zero, the model stops learning. In mathematical terms, a gradient is a partial derivative with respect to its inputs.
+
+* [got it](#continue)
+
+
+## continue 
+
+Imagine a blindfolded man who wants to climb to the top of a hill with the fewest steps along the way as possible. He might start climbing the hill by taking really big steps in the steepest direction, which he can do as long as he is not close to the top. As he comes closer to the top, however, his steps will get smaller and smaller to avoid overshooting it. This process can be described mathematically using the gradient.
+
+Imagine the image below illustrates our hill from a top-down view and the red arrows are the steps of our climber. Think of a gradient in this context as a vector that contains the direction of the steepest step the blindfolded man can take and also how long that step should be.
+![](https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/gradient-descent-range.png)
+
+* [Ok, got it now how does Gradient descent work](#how-does-it-work)
+
+## how-does-it-work
+
+Instead of climbing up a hill, think of gradient descent as hiking down to the bottom of a valley. This is a better analogy because it is a minimization algorithm that minimizes a given function.
+
+The equation below describes what gradient descent does: b is the next position of our climber, while a represents his current position. The minus sign refers to the minimization part of gradient descent. The gamma in the middle is a waiting factor and the gradient term ( Δf(a) ) is simply the direction of the steepest descent.
+
+![](https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/gradient-descent-equation.png)
+
+So this formula basically tells us the next position we need to go, which is the direction of the steepest descent. Let's look at another example to really drive the concept home. 
+
+Imagine you have a machine learning problem and want to train your algorithm with gradient descent to minimize your cost-function J(w, b) and reach its local minimum by tweaking its parameters (w and b). The image below shows the horizontal axes represent the parameters (w and b), while the cost function J(w, b) is represented on the vertical axes. Gradient descent is a convex function.
+
+![](https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/gradient-descent-convex-function.png)
+
+We know we want to find the values of w and b that correspond to the minimum of the cost function (marked with the red arrow). To start finding the right values we initialize w and b with some random numbers. Gradient descent then starts at that point (somewhere around the top of our illustration), and it takes one step after another in the steepest downside direction (i.e., from the top to the bottom of the illustration) until it reaches the point where the [cost function](https://builtin.com/data-science/regression-machine-learning) is as small as possible.
+
