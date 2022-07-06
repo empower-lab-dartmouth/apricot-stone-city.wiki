@@ -24,5 +24,8 @@ owners: @gagasik
 
 ## more-explanation
 
-[Leo] Let me try. Look, I think what Morgana wants to say is that, last time dragons werent trained to 
+[Leo] Let me try. Look, I think what Morgana wants to say is that, last time dragons were not able to see the difference between their people and people attacking them.
+[Morgana] Just how did you... Nevermind.
+[Leo] By using Training Data we will be able to teach dragons identifying enemies. 
+
 
