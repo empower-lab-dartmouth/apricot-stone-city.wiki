@@ -36,7 +36,7 @@ He sees some interesting options (Wikipedia, towardsscience, Khanacademy etc.) T
 ## bored
 He doesn't feel like studying he feels super tired and sick of everything the room is very dark and he feels how his eyelashes start to close
 
-* [sleep]()
+* [sleep](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-goes-to-sleep)
 * [force himself to study](#Study)
 
 
