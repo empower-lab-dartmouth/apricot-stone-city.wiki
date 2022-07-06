@@ -1,5 +1,7 @@
 owners: @gridavid @Tom-SHB
 
+# Used by:
+[n.Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
 ## Norman goes to the library
 
 He goes to the library. Now, time to pick up a spell book and research the spells in it. But it's not an easy task. After all, Hogwarts' library is 2nd biggest library in the world.
