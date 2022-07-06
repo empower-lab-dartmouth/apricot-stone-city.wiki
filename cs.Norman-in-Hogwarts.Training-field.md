@@ -1,5 +1,4 @@
 owners:@gridavid @Tom-SHB
-dev-owner:@AniDashyan7
 # Used by:
 [n.Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
 ## Norman goes to the training field
@@ -18,11 +17,13 @@ Tacomonster attack Norman
 
 > Oh my god.What is this
 
-Tacomonster  run behind Norman.Norman try attack monster but the monster 
+Tacomonster  persuades Norman. Norman try attack monster 
 
 > Expecto patronum
 
-* [Norman die](#RIP)
+but the monster dodges the attack and eats Norman
+
+* [Norman die](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 
 # Cucumberium-creatium
 
@@ -32,7 +33,7 @@ The 5000 cucumbers are spawned in front of him
 
 > Oh my god.How cute is that.
 
-And the cucumbers get guns and run to Norman
+And the cucumbers get guns and run towards Norman
 Norman tried to fight back but couldn't.
 
 ![RIP-Rest-in-peace](https://user-images.githubusercontent.com/101460264/177527599-9b510e44-133b-4e9d-a23e-2e7eaf851d16.JPG)
