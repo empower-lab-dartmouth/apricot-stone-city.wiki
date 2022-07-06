@@ -39,9 +39,9 @@ Norman turns around to the person saying "bless you" in order to inform them he 
 
 He turns back around, shocked at his courage and continues nursing his drink. 
 
-> He starts feeling a bit lonely, so he starts looking around the room, listening in to different conversations. 
+> He starts feeling a bit lonely, since his friend is late, so he starts looking around the room, listening in to different conversations. 
 
-* [Listen to conversations]()
+* [Listen to conversations](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend#touching-the-broomstick)
 
 ## Say "thank you"
 
@@ -49,6 +49,6 @@ Norman says "Thank you" without turning around and takes another sip.
 
 **_No amount of firewhisky can cure my social anxiety._** he thinks to himself. 
 
-> He starts looking around the room, listening in to different conversations.
-* [Listen to conversations]()
+> He starts looking around the room, looking for his friend and listening in to different conversations.
+* [Listen to conversations](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend#touching-the-broomstick)
 
