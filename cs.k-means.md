@@ -119,3 +119,9 @@ Merlin: Now the distance from the first point to each of the cluster centroids i
 Merlin: Then we calculate the center of each cluster. These centers are the new Centroids of the clusters. So the cluster centroids are moved to the cluster centers.
 
 <img width="692" alt="Screen Shot 2022-07-06 at 12 54 30 PM" src="https://user-images.githubusercontent.com/68229446/177511435-77925b07-a4cd-439a-b4ce-73ad2bcc96f8.png">
+
+Merlin: Now we repeat our previous two steps until the cluster distribution does not change anymore. If the clusters do not change in one iteration, the procedure is over. In our own example the final clusters look like this.
+
+<img width="837" alt="Screen Shot 2022-07-06 at 12 15 31 PM" src="https://user-images.githubusercontent.com/68229446/177512075-bf335f44-050b-4a9e-b69f-614bcbf8c1ac.png">
+
+Merlin: You know our way of clustering is surprisingly similar to the actual fruit groups. Just check this out!
