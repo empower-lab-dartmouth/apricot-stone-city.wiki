@@ -4,12 +4,12 @@ owner: @10Arman10, @mMelanie3333
 [Graph of the story](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
 
 Norman wanders the streets, not knowing where the road leads. Norman accidentally bumps into a university professor who is running home. The professor sees him and stops him. 
--Hello, Norman! 
--How do you know me? (user)
--i'll tell you later. My request will seem strange, but can you give the lecture instead of me? Because I do need to get home. Please!!!!
--Okay, but how will I conduct the lecture? I don't have materials.(user)
--Don't worry about that, I'll give you the lectures, and you will just read them in class. You will have assistants too. Then I'll explain the concepts to them, don't worry. 
--Okay, I'll conduct that lecture. However, i am not sure it will work. (user)
+- Hello, Norman! 
+- How do you know me? (user)
+- i'll tell you later. My request will seem strange, but can you give the lecture instead of me? Because I do need to get home. Please!!!!
+- Okay, but how will I conduct the lecture? I don't have materials.(user)
+- Don't worry about that, I'll give you the lectures, and you will just read them in class. You will have assistants too. Then I'll explain the concepts to them, don't worry. 
+- Okay, I'll conduct that lecture. However, i am not sure it will work. (user)
 
 After 10 minutes, Norman entered the classroom. Students were shocked. 
 -Hello, guys. Today I'm going to conduct the lecture. The topic of the lecture is Artificial Intelligence (AI) and its methods of teaching - supervised and Unsupervised learning. (user)
