@@ -1,4 +1,7 @@
 owners: @alyayooo & @vermitchel
+
+dev-owner: @MaryGasparyan
+
 ## Norman arrives at Three Broomsticks to wait for his friend
 
 > After walking around Apricot Stone city for a little while, he hears someone talk about a pub called "Three Broomsticks"and decides to check it out with his friend. 
