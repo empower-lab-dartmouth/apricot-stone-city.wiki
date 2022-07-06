@@ -22,5 +22,4 @@ owners: @SevakDavtyan, @NaneYeng
 
 _Credits for information: KhanAcademy_
 
-
 _Credits for information: Builtin_
