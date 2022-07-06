@@ -20,14 +20,19 @@ Merlin is telling Leo about his method of taming dragons.
 ### End game time: day 1 2pm
 
 # Linked convo scripts with story ore and learning mission pages
-[Norman arrives at Three Broomsticks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-at-Three-Broomsticks-to-wait-for-his-friend)
 
-[Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky)
+## Needs to be added to code
 
-[Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer)
+- [Norman arrives at Three Broomsticks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-at-Three-Broomsticks-to-wait-for-his-friend) <code>new</code>
 
-[Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend)
+- [Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky) <code>new</code>
 
-[Morgana and training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+- [Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer) <code>new</code>
+
+- [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend) <code>new</code>
+
+- [Morgana and training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data) <code>new</code>
+
+## Already live
 
 
