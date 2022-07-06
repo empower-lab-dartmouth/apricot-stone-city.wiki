@@ -125,3 +125,6 @@ Merlin: Now we repeat our previous two steps until the cluster distribution does
 <img width="837" alt="Screen Shot 2022-07-06 at 12 15 31 PM" src="https://user-images.githubusercontent.com/68229446/177512075-bf335f44-050b-4a9e-b69f-614bcbf8c1ac.png">
 
 Merlin: You know our way of clustering is surprisingly similar to the actual fruit groups. Just check this out!
+
+<img width="810" alt="Screen Shot 2022-07-06 at 12 14 50 PM" src="https://user-images.githubusercontent.com/68229446/177513026-799b6d6a-04a4-4b1c-aa03-234d687b883c.png">
+
