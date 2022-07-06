@@ -8,15 +8,13 @@ owners: @gagasik @alyayooo
 
 ## Summary: 
 
-Norman is sitting in the pub and waiting for his friend. 
+Norman hears about the famous Apricot City's "Three Broomsticks" cafe and wants to try it out.
 
-Leo DiCaprio and Merlin talking in the pub.
+While getting his order, he hears Leo DiCaprio and Morgana talking in the pub.
 
-Leo tells Merlin about a new tourist in town named Carol, who arrived yesterday. 
+Leo tells Morgana about a new tourist in town named Carol, who arrived yesterday. 
 
 Merlin is telling Leo about his method of taming dragons. 
-
-They drink butterbeer from Apricot City's "Three Broomsticks" cafe. 
 
 ### Start game time: day 1 midday
 ### End game time: day 1 2pm
