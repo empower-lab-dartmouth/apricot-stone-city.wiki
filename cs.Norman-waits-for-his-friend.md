@@ -24,10 +24,10 @@ owners: @gagasik
 
 > Norman apologizes to the broomstick. It bows with understanding, and Norman decides to get back to his table.
 
-> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar)
 
 ## getting-back-to-the-table
 
 > The broomstick whirls one more time and starts cleaning, ignoring Norman. On his way back he hears a familiar voice coming from behind... 
 
-> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data)
+> [Morgana?](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar)
