@@ -115,4 +115,7 @@ Merlin: Now the distance from the first point to each of the cluster centroids i
 
 <img width="697" alt="Screen Shot 2022-07-06 at 12 51 10 PM" src="https://user-images.githubusercontent.com/68229446/177510775-73a683d1-06a3-4420-81f0-837bbe8c1081.png">
 
+
 Merlin: Then we calculate the center of each cluster. These centers are the new Centroids of the clusters. So the cluster centroids are moved to the cluster centers.
+
+<img width="692" alt="Screen Shot 2022-07-06 at 12 54 30 PM" src="https://user-images.githubusercontent.com/68229446/177511435-77925b07-a4cd-439a-b4ce-73ad2bcc96f8.png">
