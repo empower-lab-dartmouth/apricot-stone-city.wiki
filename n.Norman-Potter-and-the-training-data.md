@@ -14,8 +14,8 @@ In this convo Norman, who was introduced to you earlier, enters a magical world,
 ## Update needed in chatbot
 > * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.Normans-decision)
 > live commit: <code> new </code>
-> * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.in-the-library)
+> * [In the library](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.in-the-library)
 > live commit: <code> new </code>
-> * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
+> * [conclusion](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-in-Hogwarts.conclusion)
 > live commit: <code> new </code>
 
