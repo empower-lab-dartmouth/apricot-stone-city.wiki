@@ -27,7 +27,7 @@ He decides to nurse it instead. One sip at a time, he finishes it, continues eav
 After hearing some more stuff, he gets the urge to join the conversation, but he's not sure he can master enough audacity to do it. 
 
 * [Join the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-joins-the-conversation)
-* [Continue listening]()
+* [Continue listening](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-continues-listening)
 
 ## Drink it all in one gulp
 
@@ -36,4 +36,4 @@ After hearing some more stuff, he gets the urge to join the conversation, but he
 After hearing some more stuff, he gets the urge to join the conversation, but he's not sure he can master enough audacity to do it. 
 
 * [Join the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-joins-the-conversation)
-* [Continue listening]()
+* [Continue listening](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-continues-listening)
