@@ -5,10 +5,10 @@ owners: @SevakDavtyan, @NaneYeng
 > "Imagine a blindfolded man who wants to climb to the top of a hill with the fewest steps along the way as possible. He might start climbing the hill by taking really big steps in the steepest direction, which he can do as long as he is not close to the top. As he comes closer to the top, however, his steps will get smaller and smaller to avoid overshooting it. This process can be described mathematically using the gradient"
 
 > "Ok, but how is that connected with gradient?"- one of the members of the secret society asks.
-* I know it, let's ignore his question.
-* "I am confused too, can you tell more about it?"
+* [I know it, let's ignore his question.](#Skip-the-question)
+* ["I am confused too, can you tell more about it?"](#Morgana-answers-the-question)
 
-## skip-the-question
+## Skip-the-question
 >
 ## Morgana-answers-the-question
 >
