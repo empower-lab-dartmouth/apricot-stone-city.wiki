@@ -40,3 +40,43 @@ Norman: Yes definitely!
 
 <img width="253" alt="Screen Shot 2022-07-06 at 12 03 02 PM" src="https://user-images.githubusercontent.com/68229446/177501061-e3d82a4d-cb0e-4dca-96ae-8453a14caeba.png">
 
+Norman: There are far too many errors! I was NOT expecting this.
+
+Merlin: I can suggest another solution, do you want to listen?
+
+Norman: Yes!
+
+* [Solution](Solution)
+
+## Volume
+
+<img width="240" alt="Screen Shot 2022-07-06 at 12 07 58 PM" src="https://user-images.githubusercontent.com/68229446/177502267-402749a8-2640-4828-9adb-eb92c3b93469.png">
+
+Norman: OK. Firstly, let's put them in an ascending order. 
+
+<img width="247" alt="Screen Shot 2022-07-06 at 12 09 09 PM" src="https://user-images.githubusercontent.com/68229446/177502354-3ad0c58f-18bb-4486-b426-89b82f0055b9.png">
+
+
+Norman: And now let's divide them into four groups.
+
+<img width="235" alt="Screen Shot 2022-07-06 at 12 09 16 PM" src="https://user-images.githubusercontent.com/68229446/177502426-4ed4e3ff-4539-4404-9237-223a3960df19.png">
+
+
+Norman: This should work fine I think.
+
+> Merlin smirked.
+
+Merlin: Do you want to see the final result?
+
+Norman: Yes definitely!
+
+<img width="236" alt="Screen Shot 2022-07-06 at 12 09 21 PM" src="https://user-images.githubusercontent.com/68229446/177502449-2ad5683d-d3a8-4c40-9439-c873f95c885f.png">
+
+
+Norman: There are far too many errors! I was NOT expecting this.
+
+Merlin: I can suggest another solution, do you want to listen?
+
+Norman: Yes!
+
+* [Solution](Solution)
