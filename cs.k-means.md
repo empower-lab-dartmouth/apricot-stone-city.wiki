@@ -108,3 +108,6 @@ Merlin: We begin with defining the number of clusters. Keep in mind that the acc
 Norman: I get it.
 
 Merlin: Now Let's put 4 random points into our graphs. These points will later become the centroids of our clusters.
+
+<img width="704" alt="Screen Shot 2022-07-06 at 12 41 45 PM" src="https://user-images.githubusercontent.com/68229446/177508829-8acee68a-ab77-42b0-8053-d631d2f743c1.png">
+
