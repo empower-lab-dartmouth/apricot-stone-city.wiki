@@ -2,15 +2,15 @@
 
 > After getting his drink, Norman starts looking around, cause apparently his friend is late. He notices a broomstick cleaning the place.He is amazed, it is his first time seeing magic.
 
-* [touch the broomstick]
-* [continue looking around]
+* [touch the broomstick](#touching-the-broomstick)
+* [continue looking around](#looking-around)
 
 ## touching the broomstick
 
 > Norman comes near the broomstick, which is trying to clean the corner but has problems reaching the farthest point. Norman grabs the broomstick to help, but it starts whirling crazy, getting out of Normans hand. The broomstick was offended.
 
-* [apologize]
-* [get back to the table]
+* [apologize](#apologizing)
+* [get back to the table](#getting-back-to-the-table)
 
 ## looking around
 
