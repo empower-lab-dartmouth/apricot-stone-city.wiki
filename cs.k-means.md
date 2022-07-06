@@ -94,3 +94,17 @@ Merlin: It's a brunch of unsupervised learning. But wait! Everything in order! I
 Merlin: Now let's build a scatter chart based on this data.
 
 <img width="713" alt="Screen Shot 2022-07-06 at 12 15 09 PM" src="https://user-images.githubusercontent.com/68229446/177504738-0f464935-bcd0-4c5e-96ad-0aac381577f5.png">
+
+Merlin: For starters a little bit about unsupervised learning. Unsupervised learning, also known as unsupervised machine learning, uses machine learning algorithms to analyze and cluster unlabeled datasets. These algorithms discover hidden patterns or data groupings without the need for human intervention. Its ability to discover similarities and differences in information make it the ideal solution for exploratory data analysis, cross-selling strategies, customer segmentation, and image recognition. Is all of these clear?
+
+Norman: Yes.
+
+Merlin: Ok. Now about k-means. K-means clustering is a very famous and powerful unsupervised machine learning algorithm. It is used to solve many complex unsupervised machine learning problems. A K-means clustering algorithm tries to group similar items in the form of clusters. The number of groups is represented by K. Now on the example of our data set I will try to explain how the k-means clustering algorithm works.
+
+Norman: Go on.
+
+Merlin: We begin with defining the number of clusters. Keep in mind that the accuracy of our clustering largely depends on whether we picked the most optimal number of clusters. In our example things are more simple because we know that we have 4 types of fruit, therefore the correct number of clusters is 4.
+
+Norman: I get it.
+
+Merlin: Now Let's put 4 random points into our graphs. These points will later become the centroids of our clusters.
