@@ -26,7 +26,7 @@ He sees the sparkle in Morgana's eyes. He sees that she has passion for this sub
 
 He walks in a room full of books, computers and learning materials. It reminds him of a library. He goes deeper into the room and wants to figure out what the best way would be to learn the Gradient Descent.He sees an open computer on the table
 
-* [use the computer]()
+* [use the computer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-computers#Study)
 * [use books]()
 
 ## walk-back
