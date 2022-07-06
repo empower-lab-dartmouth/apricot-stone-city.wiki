@@ -1,3 +1,5 @@
+owners: @gagasik
+
 ## is this magic?
 
 > After getting his drink, Norman starts looking around, cause apparently his friend is late. He notices a broomstick cleaning the place.He is amazed, it is his first time seeing magic.
