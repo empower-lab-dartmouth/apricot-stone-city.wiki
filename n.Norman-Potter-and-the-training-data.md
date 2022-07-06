@@ -12,5 +12,5 @@ In this convo Norman, who was introduced to you earlier, enters a magical world,
 
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
-> * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Normans-decision)
+> * [Norman's decision](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman in Hogwarts.Normans decision)
 > live commit: <code> new </code>
