@@ -51,6 +51,6 @@ Hogwarts' house elves' personal favourite. Not enough to affect a human, but hou
 "Firewhisky is a much stronger drink. I have to ask for Wizarding ID and verify you're not flying a broomstick afterwards. Make sure to have a safe ride, like your Hippogriff, dragon or someone to pick you up, because firewhisky is not for amateurs! It is a hard, cinnamon flavoured drink that fills you with courage and bravery. It is Remus Lupin and Sirius Black's personal favourite. Although Remus prefers a chocolate bar on the side. Although too many glasses cause hangover." The waiter responds.  
 
 
-* [Pick Firewhisky]()
+* [Pick Firewhisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky)
 
 * [Pick Butterbeer]() 
