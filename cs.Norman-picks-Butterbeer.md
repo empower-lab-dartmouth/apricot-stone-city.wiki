@@ -1,5 +1,7 @@
 owners: @alyayooo & @vermitchel
 
+dev-owner: @MaryGasparyan
+
 ## Norman picks Butterbeer
 
 "I'll have a Butterbeer, please!" Norman says.
