@@ -1,6 +1,6 @@
 owners: @dylanedwardmoore
 # [neighborhood] Norman's Adventure
-![plane landing](![Uploading image.png…])
+![secret society](https://user-images.githubusercontent.com/108260573/177521307-4d728f72-47eb-443b-8e9f-41ac544680bc.png))
 ## [Neighborhood graph](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
 
 ## Summary: 
