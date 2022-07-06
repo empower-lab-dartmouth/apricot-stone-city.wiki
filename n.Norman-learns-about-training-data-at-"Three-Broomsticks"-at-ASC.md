@@ -21,6 +21,7 @@ Merlin is telling Leo about his method of taming dragons.
 
 # Linked convo scripts with story ore and learning mission pages
 [Norman arrives at Three Broomsticks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-at-Three-Broomsticks-to-wait-for-his-friend)
+[Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky)
 
 [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend)
 
