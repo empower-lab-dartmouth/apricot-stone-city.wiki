@@ -1,5 +1,7 @@
 owners: @gridavid @Tom-SHB
 
+#Used by:
+[n.Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
 ## Norman-wants-to-create-a-new-spell
 After studying at Hogwarts for a while, Norman gets interested in how spells are created. Have they always existed or did someone make them? And if so, how to create new ones? So many questions.
 
