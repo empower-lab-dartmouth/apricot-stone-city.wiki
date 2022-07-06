@@ -128,3 +128,4 @@ Merlin: You know our way of clustering is surprisingly similar to the actual fru
 
 <img width="810" alt="Screen Shot 2022-07-06 at 12 14 50 PM" src="https://user-images.githubusercontent.com/68229446/177513026-799b6d6a-04a4-4b1c-aa03-234d687b883c.png">
 
+Merlin: This is the actual groups of fruit. Notice how little errors we made in our groups without seeing the items.
