@@ -1,5 +1,25 @@
+owners: @gagasik
+
 ## morganas story
 
 > Norman sits closer as their conversation goes on.
 
 [Leo] Oh, by the way i heard that there is a new curriculum in the dragon school of yours.
+
+[Morgana] Yeah thats right, how did you know about it?
+
+[Leo] You know, being a world known actor has its advantages.
+
+* [Norman] A new dragon school curriculum?
+
+[Morgana] We had some accidents during the last tower defense... Anyway the new one is based on Machine Learning, more specifically Training Data.
+
+* [Norman] Training Data, huh...
+
+[Morgana] It is the data you use to train a dragon or machine learning model to predict the outcome you design them to predict. Did you understand?
+
+*[Norman] Absolutely!
+*[Norman] No... I still need some more explanation.
+
+[Leo] Ok, let me try.
+
