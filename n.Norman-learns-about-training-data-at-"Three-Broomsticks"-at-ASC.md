@@ -24,7 +24,7 @@ Merlin is telling Leo about his method of taming dragons.
 
 [Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky)
 
-[Norman picks Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer)
+[Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer)
 
 [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend)
 
