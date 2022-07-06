@@ -5,14 +5,14 @@
 * [touch the broomstick](#touching-the-broomstick)
 * [continue looking around](#looking-around)
 
-## touching the broomstick
+## touching-the-broomstick
 
 > Norman comes near the broomstick, which is trying to clean the corner but has problems reaching the farthest point. Norman grabs the broomstick to help, but it starts whirling crazy, getting out of Normans hand. The broomstick was offended.
 
 * [apologize](#apologizing)
 * [get back to the table](#getting-back-to-the-table)
 
-## looking around
+## looking-around
 
 > Then he looks at the kitchen where sees self-cleaning dishes and self-cooking meals. He notices that the only person working here is the bartender, attracting and entertaining the audience. He hears a familiar voice coming from behind... 
 
@@ -20,6 +20,6 @@
 
 > Norman apologizes to the broomstick. It bows with understanding, and Norman decides to get back to his table.
 
-## getting back to the table
+## getting-back-to-the-table
 
 > The broomstick whirls one more time and starts cleaning, ignoring Norman. On his way back he hears a familiar voice coming from behind... 
