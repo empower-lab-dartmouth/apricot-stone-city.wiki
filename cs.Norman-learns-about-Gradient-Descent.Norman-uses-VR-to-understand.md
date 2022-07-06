@@ -10,3 +10,7 @@ owners: @SevakDavtyan, @NaneYeng
 
 > "That might spark an idea for how we could minimize the function: start at a random input, and as many times as we can, take a small step in the direction of the negative gradient to move downhill."
 <img width="517" alt="Screen Shot 2022-07-06 at 2 58 02 PM" src="https://user-images.githubusercontent.com/44678642/177535398-78173c75-4077-48f2-ad19-73ddfa799a52.png">
+
+_Credits for information: KhanAcademy_
+
+_Credits for information: Builtin_
