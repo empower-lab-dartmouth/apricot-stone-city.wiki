@@ -26,6 +26,7 @@ Norman starts to feel overwhelmed with huge load of information. Morgana's assis
 ## Morgana-answers-the-question
 > "A gradient simply measures the change in all weights with regard to the change in error. You can also think of a gradient as the slope of a function. The higher the gradient, the steeper the slope and the faster a model can learn. But if the slope is zero, the model stops learning. In mathematical terms, a gradient is a partial derivative with respect to its inputs."
 <img width="385" alt="Screenshot 2022-07-06 231040" src="https://user-images.githubusercontent.com/44678642/177634601-eb9fc2e3-fde4-49bb-8561-9bded74140b5.png">
+
 * ["Great!I think I got it"](#Skip-the-question)
 
 _Credits for information: KhanAcademy_
