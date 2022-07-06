@@ -4,7 +4,7 @@ owners: @SevakDavtyan, @NaneYeng
 > "Follow me" - Morgana tells Norman. She presses a secret button hidden in the bookshelf. As low sound of creaking becomes more and more laud, a door that no one noticed it before. Morgana, Norman and several members of "Self Aware" secret organization walk through the narrow corridor. 
 > "Gradient descent is one of our secret algorithms used to optimize machine learning model. We've kept it secret for years, but it is time to tell about it" - Morgana says and looks everyone on the room with a soft smile on her face. She turns on a projector with ppt.
 >
-Gradient descent is best used when the parameters cannot be calculated analytically (e.g. using linear algebra) and must be searched for by an optimization algorithm. For example, you can easily find the minimum value of a parabola - a function with the following equation: f(x)= x^2-4x , right?
+"Gradient descent is best used when the parameters cannot be calculated analytically (e.g. using linear algebra) and must be searched for by an optimization algorithm. For example, you can easily find the minimum value of a parabola - a function with the following equation: f(x)= x^2-4x , right?"
 
 * ["yes"](#yes)
 * ["no, I don't quite understand"](#no)
