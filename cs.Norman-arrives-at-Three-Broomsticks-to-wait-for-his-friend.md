@@ -54,4 +54,4 @@ Hogwarts' house elves' personal favourite. Not enough to affect a human, but hou
 
 * [Pick Firewhisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky)
 
-* [Pick Butterbeer]() 
+* [Pick Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer) 
