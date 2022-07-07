@@ -10,8 +10,10 @@ owners: @SevakDavtyan, @NaneYeng
 This is a convo our explorers see. It introduces Norman, our narrator. Through the eyes of Norman , who wants to understand AI concepts better (specifically Gradient descent) . This neighborhood ends with Norman gaining a better understanding of Gradient Descent and completing a Quiz which determines his level of knowledge.
 
 ## Linked convo scripts
-> d
-
+> * [Norman's first interaction with Gradient Descent](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-sees-blackboard-graph)
+> > * [Norman uses computers](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-computers)
+> > * [Norman uses textbooks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-textbooks)
+> > * [Goes to Morgana's class](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-min-value-of-parabola)
 
 ## [Test questions]
 
