@@ -86,7 +86,7 @@ Artak:Do you mind if I tell you my story about finding God?
   * [Yes please!](#She-listens)
   * [No I don't want to hear it](#She-doesn't-listen)
 
-## She doesn't answer
+## She-doesn't-answer
 
 Carol: I would prefer to withhold any information about myself, after all you are a stranger to me.
 
@@ -95,7 +95,7 @@ Artak: Yes that makes sense. Sorry, I won't press the matter again.
 > The rest of the ride is silent.
 * [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 
-## She listens
+## She-listens
 
 Carol: Not at all!
 
@@ -104,7 +104,7 @@ Artak: It happened when I served in the military during the recent war between A
   * [Yes the story is kind of boring for me, I am sorry](#boring)
   * [No carry on please](#not-boring)
 
-## She doesn't listen
+## She-doesn't-listen
 
 Carol: Sorry, I am currently in a bad mood. I would probably not pay attention to anything you are saying, maybe some other time, if we ever meet again.
 
@@ -120,7 +120,7 @@ Carol: Yes the story is kind of boring for me, I'm sorry
 Artak: It's ok. We can talk about something else.
 
 
-## not boring
+## not-boring
 
  Carol: No, carry on please
 
@@ -175,11 +175,11 @@ Artak: Of course! So, do you know that Armenia is the first country to adopt Chr
 
 * [answer "No, tell me about it more!](#Carol-answers-no-and-asks-for-more-info)
 
-## Carol answers yes
+## Carol-answers-yes
 Carol: Oh yes! Such an interesting story! 
 
 * [Artak continues](#artak-continues)
-## Carol answers no and asks for more info
+## Carol-answers-no-and-asks-for-more-info
 
 Carol: Oh, actually I didn't know about that! Can you tell me more?
 
@@ -187,7 +187,7 @@ Artak: Of course!
 
 * [Artak continues](#artak-continues)
 
-## Artak continues
+## artak-continues
 So, according to the Bible, Jesus had 12 apostles Peter, James, John, Andrew, Philip, Judas Iscariot, Matthew, Thomas, James the son of Alpheus, Bartholomew, Judas Thaddeus, and Simon Zelotes. Bartholomew and Thaddeus went towards Armenia, in order to teach about God. 
 One other thing you should know is concerning Gregory the Illuminator. He was the son of Anak the Parthian. Anak was the one that killed the king of Armenia, Khosrov II, who was the father of Tiridates (Trdat) III, who was the next king of Armenia. Tiridates III was the king who announced Christianity as a national religion.
 
