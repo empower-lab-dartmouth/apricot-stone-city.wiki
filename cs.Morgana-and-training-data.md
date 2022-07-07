@@ -40,7 +40,6 @@ dev-owner: @MaryGasparyan
 
 # [Test questions]
 
-## what-is-training-data
 > What is training data?
 
 - This basically tells us the next position we need to go. 
