@@ -41,6 +41,7 @@ The woman: Maybe I can help you? I can take you somewhere for tonight, if you wa
 
 Carol angrily marches away. She looks back and sees the car is gone.
 
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
   
 ## She accepts the ride
 
@@ -92,6 +93,7 @@ Carol: I would prefer to withhold any information about myself, after all you ar
 Artak: Yes that makes sense. Sorry, I won't press the matter again.
 
 > The rest of the ride is silent.
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 
 ## She listens
 
@@ -109,6 +111,7 @@ Carol: Sorry, I am currently in a bad mood. I would probably not pay attention t
 Artak: Sure!
 
 > Carol went back to staring outside the window. 
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 
 ## boring
 
@@ -158,11 +161,11 @@ Carol: That is so beautiful!
 
 Artak: Thank you. 
 
-*[Ask Artak for more information about the Armenian church](#ask-Artak-for-more-information-about-the-Armenian-church) 
+* [Ask Artak for more information about the Armenian church](#ask-Artak-for-more-information-about-the-Armenian-church) 
 
-*[sit in silence](#sit-in-silence)
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 
-## Ask Artak for more information about the Armenian church
+## ask-Artak-for-more-information-about-the-Armenian-church
 
 Carol: So, can you tell me more about the Armenian church? It sounds very interesting!
 
@@ -210,6 +213,8 @@ Carol: Oh interesting!
 Artak: Yeah and so then, Tiridates orders someone to get Gregory who cures Tiridates. After being cured, he starts to believe in Christianity and adopts it as a national religion. Gregory the Illuminator buries all the virgin women that were murdered by Tiridates' order. Three churches were later built on their graves, one for Gayane, one for Hripsime and one for Shoghakat. The first church ever built, by the order of Gregory and Tiridates was called Mother Seat of Holy Ejmiatsin, which was and still is the chruch of the Catholicos. Gregory the Illuminator was the first catholicos of Armenia. 
 
 Carol: Oh, that's so cool!
+
+* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 
 
 
