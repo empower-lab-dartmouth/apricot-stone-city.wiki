@@ -16,8 +16,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
 > live commit: <code> new </code>
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
-> * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
-> live commit: <code> new </code>
+
 > * [Apricots in Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.apricots-in-Cascade)
 > live commit: <code> new </code>
 > * [City's Statues](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.City's-statues)
@@ -56,5 +55,6 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
 > live commit: <code> 7e648a7 </code>
 >> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
-
+> * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
+> live commit: <code> ef37d96 </code>
 
