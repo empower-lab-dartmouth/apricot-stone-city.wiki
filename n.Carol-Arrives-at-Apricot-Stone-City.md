@@ -12,10 +12,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 # Linked convo scripts with story ore and learning mission pages
 ## Update needed in chatbot
 
-> * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
-> live commit: <code> new </code>
->> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
-> live commit: <code> new </code>
+
 > * [Walk in Cascade and Apricots](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.apricots-in-Cascade)
 > live commit: <code> new </code>
 > > * [so.Mher's summerhouse](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.Mher's-summerhouse--used-by-Hasmik,-Anri)
@@ -56,5 +53,8 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> 0241086 </code>
 > * [Toughest nut in town](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 > live commit: <code> 6dda495 </code>
+> * [A Woman Stops her Car](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
+> live commit: <code> 7e648a7 </code>
+>> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 
 
