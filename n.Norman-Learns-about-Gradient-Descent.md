@@ -8,3 +8,5 @@ owners: @SevakDavtyan, @NaneYeng
 
 ## Summary
 This is a convo our explorers see. It introduces Norman, our narrator. Through the eyes of Norman , who wants to understand AI concepts better (specifically Gradient descent) . This neighborhood ends with Norman gaining a better understanding of Gradient Descent and completing a Quiz which determines his level of knowledge.
+
+## Linked convo scripts
