@@ -48,6 +48,7 @@ Anoush and Arpi start to cook dinner, while Anoush's brother makes a tour throug
 
 -Chist xosqer,-says Garnik while laughing.
 
+* [Continue the story](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-goes-to-bed)
  
 
 
