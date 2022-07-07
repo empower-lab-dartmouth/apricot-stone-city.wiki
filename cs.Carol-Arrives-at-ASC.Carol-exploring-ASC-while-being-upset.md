@@ -74,4 +74,6 @@ After having a lot of fun, she tells Leo that she has to go and leaves...
 "Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go to hell, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
 
 She walks along the wet pavement...
-* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
+
+* [Go to Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
+* [Continue walking meaninglessly](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
