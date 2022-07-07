@@ -84,5 +84,5 @@ Arpi: I want you to know that I am still inviting you to our house. You may stil
 > Arpi looks happy. Carol gets into the car and they drive to their house.
 
 
-
+* [Continue the story](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
 
