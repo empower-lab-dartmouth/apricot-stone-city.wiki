@@ -18,15 +18,12 @@ owners: @gagasik & @alyayooo
 > She crashes on the wet concrete and sees a 13 year old boy in a yellow raincoat running after a paper boat. She sees that the boat falls into the sewers and the boy follows the boat, attempting to get it back.  
  Carol thinks she hears something crash. She looks in the direction of the noise. Turns out it was a cat jumping into a trash can. 
 
-* [turn back](#turn-around)
+* [turn back](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
 * [go check on the cat](#go-check-the-cat)
 
-## turning around 
-
-> As soon as she turns back, a blue car stops by...
-
-
-## going to check the cat
+## go-check-the-cat
 
 >She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is a "mimic". The mimic eats her and then she appeared in the blue car.
+
+* [Continue exploring](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
  
