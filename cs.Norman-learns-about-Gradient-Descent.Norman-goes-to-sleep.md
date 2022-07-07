@@ -88,4 +88,6 @@ We know we want to find the values of w and b that correspond to the minimum of 
 - values between one and one hundred
 
 
+_Credits for information: KhanAcademy_
 
+_Credits for information: Builtin_
