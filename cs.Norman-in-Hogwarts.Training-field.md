@@ -29,7 +29,7 @@ but the monster dodges the attack and eats Norman
 
 # Cucumberium-creatium
 
-The 5000 cucumbers are spawned in front of him
+5000 cucumbers are spawned in front of him
 
 ![Cucumber](https://user-images.githubusercontent.com/101460264/177519927-3657d400-eb9a-49b9-8b22-c48a138ff68e.jpg)
 
