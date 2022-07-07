@@ -1,4 +1,6 @@
 owners: @sophiarrmoore
+
+dev-owner: @gridavid
 <br/>
 # Neighborhood: [Norman's Adventure](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman's-Adventure)
 
