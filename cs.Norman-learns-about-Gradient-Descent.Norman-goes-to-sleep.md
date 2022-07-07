@@ -74,7 +74,14 @@ We know we want to find the values of w and b that correspond to the minimum of 
 
 > Vacho comes out of nowhere, "I think for this night it was enough information. If you can answer my questions I will let you sleep the rest of the night!"
 
-# [Test question 1]
+# [Test questions]
+
+## what-is-gradient-descent
+> Vacho looks at Norman with a soft smile, "Let's start with something simple... Gradient Descent is an optimization algorithm used for..."
+- Certain Changes in algorithm
+- minimizing the cost function in various machine learning algorithms (correct answer)
+- maximizing the cost function in various machine learning algorithms
+- remaining same the cost function in various machine learning algorithms
 
 ## give-an-example-of-cost-function
 > Vacho smiles at Norman, "Let's have some fun, why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
@@ -82,8 +89,8 @@ We know we want to find the values of w and b that correspond to the minimum of 
 
 ## learning-weights
 > Merlin takes Norman to whiteboard and shows him a picture of a graph. "So, based on what you've learned, what do weight values start with?"
-- [the best estimate]()
-- [random values]() (correct answer)
+- the best estimate
+- random values (correct answer)
 - zeros 
 - values between one and one hundred
 
@@ -91,3 +98,6 @@ We know we want to find the values of w and b that correspond to the minimum of 
 _Credits for information: KhanAcademy_
 
 _Credits for information: Builtin_
+
+_Credits for questions: MCQ Village_
+
