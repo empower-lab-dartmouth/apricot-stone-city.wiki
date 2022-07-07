@@ -38,7 +38,7 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 > She continues her path in the rain...
 
 * [Go to Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
-* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
+* [Continue walking meaninglessly](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 
 ## Look up to the person speaking
 
