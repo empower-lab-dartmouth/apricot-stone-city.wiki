@@ -1,5 +1,5 @@
 # Intro to AI
-owners: @armmel, @hasmik
+owners: @armmel, @HasmikGrigorian
 
 ![photo_5925997070030843420_x](https://user-images.githubusercontent.com/108124901/177741655-79ac523a-fe37-4df5-9786-4f16250ee03c.jpeg)
 
