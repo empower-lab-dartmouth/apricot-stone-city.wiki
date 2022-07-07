@@ -12,8 +12,12 @@ This is a convo our explorers see. It introduces Norman, our narrator. Through t
 ## Linked convo scripts
 > * [Norman's first interaction with Gradient Descent](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-sees-blackboard-graph)
 > > * [Norman uses computers](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-computers)
+> > > * [Norman goes to sleep](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-goes-to-sleep)
 > > * [Norman uses textbooks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-textbooks)
-> > * [Goes to Morgana's class](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-min-value-of-parabola)
+> > > * [Norman goes to sleep](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-goes-to-sleep)
+> > * [Norman goes to Morgana's class](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-min-value-of-parabola)
+> > > * [Morgana continues to explain](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-why-they-use-it-and-what-is-gradient)
+> > > > * [Norman uses VR to understand](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Norman-uses-VR-to-understand)
 
 ## [Test questions]
 
