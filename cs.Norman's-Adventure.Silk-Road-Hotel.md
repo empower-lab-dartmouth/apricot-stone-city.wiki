@@ -16,7 +16,7 @@ owners: @sophiarrmoore
 >>"So glad you made it! Let's get dinner tonight. I can think of two places you may like, would you like to go to Lavash, or Seasons Restaurant?"
 
 * [Choose Seasons Restaurant](#choose-seasons-restaurant)
-* [Choose Lavash](#choose-lavash)
+* [Choose Lavash](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-meets-his-photoghrapher-friend)
 
 ## not-hungry-now
 > "I don't feel like an apricot right now, but maybe later." Aregnaz leads Norman to his room, and on the way they walk through a quiet garden where apricot trees, grape vines, and pomegranate trees flourish around a peaceful fountain. They also pass through a large room filled with looms. Each loom has an intricate rug in the process of being woven. It is a beautiful sight and Norman gasps at the pure craftsmanship. When he gets to his room, Norman collapses on his bed and falls asleep. After a few hours of good rest, he wakes up to a text on his phone. His friend Serko, a photographer who lives in Apricot Stone City.
