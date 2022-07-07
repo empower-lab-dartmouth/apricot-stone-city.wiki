@@ -72,3 +72,18 @@ Imagine you have a machine learning problem and want to train your algorithm wit
 
 We know we want to find the values of w and b that correspond to the minimum of the cost function (marked with the red arrow). To start finding the right values we initialize w and b with some random numbers. Gradient descent then starts at that point (somewhere around the top of our illustration), and it takes one step after another in the steepest downside direction (i.e., from the top to the bottom of the illustration) until it reaches the point where the [cost function](https://builtin.com/data-science/regression-machine-learning) is as small as possible.
 
+# [Test question 1]
+
+## give-an-example-of-cost-function
+> Merlin smiles at Norman, "it looks like you're really getting this. Let's have some fun, why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
+- [Free response]
+
+## learning-weights
+> Merlin takes Norman to whiteboard and shows him a picture of a graph. "So, based on what you've learned, what do weight values start with?"
+- [the best estimate]()
+- [random values]() (correct answer)
+- zeros 
+- values between one and one hundred
+
+
+
