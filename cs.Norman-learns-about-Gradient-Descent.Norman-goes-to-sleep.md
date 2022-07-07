@@ -89,20 +89,34 @@ We know we want to find the values of w and b that correspond to the minimum of 
 A Cost Function is something we want to minimize. For example, our cost function might be the sum of squared errors over the training set.
 
 ## give-an-example-of-cost-function
-> Vacho smiles at Norman, "Let's have some fun, why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
+> Vacho's smile gets wider, "Why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
 - [Free response]
 
+## how-does-the-GD-work
+> "You seem quite smart. Let's chat more about Gradient descent! Can you describe what is the idea behind the Gradient Descent?"
+- [Free response](#Answer-GD)
+
+### Answer-GD
+The main idea behind the gradient descent is to take steps in the negative direction of the gradient. This will lead to the steepest descent and eventually it will lead to the minimum point.
+
 ## learning-weights
-> Merlin takes Norman to whiteboard and shows him a picture of a graph. "So, based on what you've learned, what do weight values start with?"
+> Vacho takes Norman to whiteboard and shows him a picture of a graph. "So, based on what you've learned, what do weight values start with?"
 - the best estimate
 - random values (correct answer)
 - zeros 
 - values between one and one hundred
 
+## learning-rate
+> "How about the rate of choosing weight values...Which is better small or large learning rate?"
+- [free response](#Answer-learning-rate)
 
-_Credits for information: KhanAcademy_
+### Answer-learning-rate
+The way we change update the value of the bias and weights is through a variable called the learning rate. We have to be wise on the learning rate because choosing:
+* A small leaning rate may lead to the model to take some time to learn
+* A large learning rate will make the model converge as our pointer will shoot and we’ll not be able to get to minima.
+
 
 _Credits for information: Builtin_
 
-_Credits for questions: MCQ Village_
+_Credits for questions: [MCQ Village](https://www.mlstack.cafe/)_
 
