@@ -61,7 +61,4 @@ The way we change update the value of the bias and weights is through a variable
 * A large learning rate will make the model converge as our pointer will shoot and we’ll not be able to get to minima.
 <img width="481" alt="Screen Shot 2022-07-07 at 12 52 47 PM" src="https://user-images.githubusercontent.com/44678642/177733411-9fc29cb4-dc63-4d83-9de8-0b971bb0acdc.png">
 
-
-_Credits for information: Builtin_
-
 _Credits for questions: [MCQ Village](https://www.mlstack.cafe/)_
