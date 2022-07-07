@@ -20,7 +20,7 @@ Norman walks out of the room. he is stands in the hallway. e wants to determine 
 
 He sees the sparkle in Morgana's eyes. He sees that she has passion for this subject and it would be the best for him if she is the one who teaches him about the subject.
 
-* [Go to Morgans class]()
+* [Go to Morgans class](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-learns-about-Gradient-Descent.Morgana-explains-min-value-of-parabola)
 
 ## go-in
 
