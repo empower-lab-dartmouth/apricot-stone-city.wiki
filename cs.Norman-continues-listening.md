@@ -1,5 +1,7 @@
 owners: @alyayooo
 
+dev-owner: @MaryGasparyan
+
 ## Norman continues listening
 
 After Norman's social anxiety gets the better of him, he decides to just sit and listen to them speak.
