@@ -1,5 +1,7 @@
 owners: @alyayooo
 
+dev-owner: @MaryGasparyan
+
 ## Norman Joins the Conversation
 
 After contemplating for a long time, Norman finally gets the courage to come up to the bar, grab a stool and ask the two people if he can join the conversation.
