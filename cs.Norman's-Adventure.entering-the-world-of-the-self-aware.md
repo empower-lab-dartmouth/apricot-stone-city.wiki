@@ -2,7 +2,7 @@
 
 ## whats-going-on
 > The taxi takes Norman and the burly man to a shadowy building. They take a spiral staircase into a red lit room. Computer monitors are everywhere and silent men and women are hard at work—they don't even look up. When they get inside a man with a beard and glittering spectacles comes up to them. For some reason he can't explain, Norman is not afraid.
-- Speak to the man
+- [Speak to the man](#speak-to-the-man)
 ## speak-to-the-man
 > Norman introduces himself, "hello, I'm—" "...Norman" the man finishes, "I know. I know a lot about you." He smiles, and Norman has the uncanny feeling that he's been here before. "I'm Merlin," the man says, "the fellow you met at the airport is Karin." Karin nodded hello. Merlin continued, "We're members of a secret organization called, 'the self aware' we've realized something Norman."
 - ask 'what'?
