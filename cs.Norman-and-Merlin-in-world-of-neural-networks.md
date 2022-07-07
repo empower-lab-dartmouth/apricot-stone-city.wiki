@@ -1,6 +1,6 @@
 вowners: @ghorqurigandz
 
-dev-owner: armmel
+dev-owner: @armmel
 
 # [neighborhood] Norman hails a cab from the airpor
 ![taxi](https://images.emojiterra.com/google/noto-emoji/v2.034/512px/1f695.png)
