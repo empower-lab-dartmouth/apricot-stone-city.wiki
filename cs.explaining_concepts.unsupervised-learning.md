@@ -1,4 +1,4 @@
-owner: @10Arman10, @mMelanie3333
+owner: @10Arman10, @Melanie3333
 
 
 [Graph of the story](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
