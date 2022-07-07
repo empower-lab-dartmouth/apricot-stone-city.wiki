@@ -2,7 +2,7 @@
 
 dev-owner: @armmel
 
-# [neighborhood] Norman hails a cab from the airpor
+# [neighborhood] Norman hails a cab from the airport
 ![taxi](https://images.emojiterra.com/google/noto-emoji/v2.034/512px/1f695.png)
 ## [Neighborhood graph](https://app.diagrams.net/#G1CUVsQTsbZyAs-moYOYIU_bM9QRhN_3pF)
 ## Summary:
