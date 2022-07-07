@@ -27,8 +27,7 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 > live commit: <code> new </code>
 > * [Carol arrives at the warm home](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Carol-arrives-at-the-warm-home)
 > live commit: <code> new </code>
-> * [Dinner at Anoush's Place](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
-> live commit: <code> new </code>
+
 > * [Carol Goes to Bed](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-goes-to-bed)
 > live commit: <code> new </code>
 
@@ -57,4 +56,5 @@ This is the first convo our explorers see. It introduces Carol, our first narrat
 >> * [so.The Sergeant Who Found God In War](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 > * [Carol Arrives at the Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
 > live commit: <code> ef37d96 </code>
-
+> * [Dinner at Anoush's Place](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
+> live commit: <code> aea9cd0 </code>
