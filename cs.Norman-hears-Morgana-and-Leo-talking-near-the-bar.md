@@ -1,5 +1,7 @@
 owners: @alyayooo
 
+dev-owner: @MaryGasparyan
+
 ## Norman sees Morgana and Leo talking near the bar
 
 As Norman turns, after hearing a familiar voice, he sees none other than Morgana Pendragon herself, in all beauty and glory.
