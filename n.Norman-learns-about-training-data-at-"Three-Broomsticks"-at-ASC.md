@@ -25,21 +25,6 @@ Merlin is telling Leo about his method of taming dragons.
 
 ## Needs to be added to code
 
-- [Norman arrives at Three Broomsticks](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-arrives-at-Three-Broomsticks-to-wait-for-his-friend) <code>new</code>
-
-- [Norman orders Firewisky](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Firewhisky) <code>new</code>
-
-- [Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer) <code>new</code>
-
-- [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend) <code>new</code>
-
-- [Norman hears Morgana and Leo talking near the bar](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar) <code>new</code>
-
-- [Norman joins the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-joins-the-conversation) <code>new</code>
-
-- [Norman continues listening to the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-continues-listening) <code>new</code>
-
-- [Morgana and training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data) <code>new</code>
 
 ## Already live
 
@@ -50,6 +35,14 @@ Merlin is telling Leo about his method of taming dragons.
 - [Norman orders Butterbeer](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-picks-Butterbeer) <code>c32cae4</code>
 
 - [Norman waits for his friend](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-waits-for-his-friend) <code>f898f9a</code>
+
+- [Norman hears Morgana and Leo talking near the bar](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-hears-Morgana-and-Leo-talking-near-the-bar) <code>2714567</code>
+
+- [Norman joins the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-joins-the-conversation) <code>59ec504</code>
+
+- [Norman continues listening to the conversation](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-continues-listening) <code>91bef66</code>
+
+- [Morgana and training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Morgana-and-training-data) <code>75e4de5</code>
 
 
 
