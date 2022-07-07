@@ -30,4 +30,3 @@ dev-owner: @gridavid
 > Norman puts the napkin in his pocket for safe keeping and puts up his tray table before fastening his seatbelt. He glances up at the overhead storage, remembering that he has to grab his suit jacket and ties that he put up there before the flight, hoping they aren't to crumpled. After a bit of time, the plane gradually glides down to a landing on the tarmac. Norman has always loved the rush feeling of plane landings. When the plane comes to a stop, everyone stands up and Norman waits his turn to grab suit and head out of the plane to get his luggage.
 * [Get luggage](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.too-many-bags)
 
-* [Continue](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.too-many-bags)
