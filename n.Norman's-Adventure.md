@@ -17,7 +17,8 @@ It introduces Norman, our second narrator. Through the eyes of Norman, who is vi
 >[cs.Norman's-Adventure.too-many-bags](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.too-many-bags)
 > live commit: <code> new </code>
 
-> [cs.Norman's-Adventure.entering-the-world-of-the-self-aware](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.entering-the-world-of-the-self-aware)
+> [cs.Norman's-Adventure.entering-the-world-of-the-self-aware](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.entering-the-world-of-the-self-aware): <code> new </code>
+
 >[cs.Norman's-Adventure.Silk-Road-Hotel](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman's-Adventure.Silk-Road-Hotel)
 
 ## Already live
