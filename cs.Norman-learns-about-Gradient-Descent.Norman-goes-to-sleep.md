@@ -82,6 +82,11 @@ We know we want to find the values of w and b that correspond to the minimum of 
 - minimizing the cost function in various machine learning algorithms (correct answer)
 - maximizing the cost function in various machine learning algorithms
 - remaining same the cost function in various machine learning algorithms
+## define-cost-function
+> "Great! What about cost function? How will you define it?"
+- [free response](#Answer-cost-function)
+### Answer-cost-function
+A Cost Function is something we want to minimize. For example, our cost function might be the sum of squared errors over the training set.
 
 ## give-an-example-of-cost-function
 > Vacho smiles at Norman, "Let's have some fun, why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
