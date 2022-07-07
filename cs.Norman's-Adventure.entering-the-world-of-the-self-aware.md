@@ -24,3 +24,4 @@
 ## lets-do-it
 > Norman smiles. He sees his purpose, it's so clear. Merlin cries with joy. Norman says, "well then, I know nothing now, but I can learn. Let's get to work!"
 
+* [Continue]()
