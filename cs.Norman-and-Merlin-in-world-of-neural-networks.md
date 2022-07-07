@@ -19,11 +19,11 @@ we can stop here and use this as an example.
 ## NN-example
 ![](https://miro.medium.com/max/1400/1*rYnAXDQbci7oUXZXFVw-Gg.png)
 Suppose you want to program a self-driving car to activate the brakes, accelerator,and to steer left or right at the appropriate times. You have a number of sensors:
-* front proximity radarrear
-* proximity radarleft
-* proximity radarright
-* proximity radar,
-* and a speedometer.
+1.  front proximity radarrear
+2.  proximity radarleft
+3.  proximity radarright
+4.  proximity radar,
+5.  and a speedometer.
 If you knew what you were doing, you would wire the front proximity sensor to the breaks so that when something was really close in front of the car then the brakes would be activated hard.
 Likewise you would wire the left proximity radar and right proximity radar to the steering wheel such that the steering wheel was turned away from things that threaten the car from the side.
 * [So easy, where's the catch?](#Catch)
@@ -32,7 +32,7 @@ Likewise you would wire the left proximity radar and right proximity radar to th
 ![](https://miro.medium.com/max/1000/1*zPiik9vlW_G7GU9bTjxhJQ.jpeg)
 Let's say you don't know how a machine works.How would you connect the sensors?
 * [I will use transistors, integrated circuits or logic gates.](#Transistors)
-* I have no idea](#Connect-all-sensors-to-all-outputs)
+* [I have no idea](#Connect-all-sensors-to-all-outputs)
 * [I can connect all sensors to all outputs.](#Yes)
 
 # Transistors
