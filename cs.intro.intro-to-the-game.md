@@ -10,7 +10,7 @@
 > Awesome, let's just get some quick info from you (just name and email). Please be accurate. \n\nWhat's your name?
 - [please input text on your keyboard, ignore this button]
 ## check-name
-> Great, thanks, you entered: ____, is this correct?
+> Great, thanks, you entered that your name is: ____, is this correct?
 - yes
 - no
 ## re-enter-name
@@ -21,7 +21,7 @@
 > what's your email?
 - [please input text on your keyboard, ignore this button] 
 ## check-email
-> Great, thanks, you entered: ____, is this correct?
+> Great, thanks, you entered your email is: ____, is this correct?
 - yes
 - no
 ## suggest-they-do-free-response
