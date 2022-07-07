@@ -49,6 +49,8 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 
 "TAXI!" she yells...
 
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
+
 ## Turn to see who snapped their fingers
 
 > Carol turns around to see who had granted her glass wipers. It is none other than-
@@ -74,6 +76,8 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 
 > Carol runs away from Ryan towards the cab on the side of the road. She approaches the cab...
 
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
+
 ## Answer
 
 "Great, now that I know **_you're_** here." Carol says flirtatiously. 
@@ -81,6 +85,8 @@ She feels herself get wet from the rain. She's afraid she'll **_catch_** a cold,
 "I have to go, but I recommend you to visit Cascade in the city center. They have a lot of interesting stuff there!" she hears Ryan say, as he gets into a Superman pose and flies away. 
 
 **_Oh well, I guess I'll catch a cab to the city center then!_** 
+
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
 
 ...
 
@@ -104,6 +110,8 @@ She gets a shovel from her mini-purse and slams it on his head.
 
 She yells "TAXI!!!!" and runs to the first one that stops...
 
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
+
 ## boulder
 
 > She tries to find something in her bag, but it's useless!!! There's nothing! 
@@ -118,6 +126,8 @@ She takes the boulder and throws it at him.
 
 She yells "TAXI!!!!" and runs to the first one that stops...
 
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
+
 # Purse
 
 **_Nothing useful in my purse, goddamnit! I guess I'll pull a "grandma move" and hit him with my purse instead._** 
@@ -125,3 +135,5 @@ She yells "TAXI!!!!" and runs to the first one that stops...
 She slams it on his head and runs away. 
 
 She yells "TAXI!!!!" and runs to the first one that stops...
+
+* [Catch taxi](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.Carol-stops-a-taxi)
