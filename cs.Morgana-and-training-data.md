@@ -38,5 +38,16 @@ dev-owner: @MaryGasparyan
 * [Norman] Oh wow it really makes sense now, thanks.
 
 
+# [Test questions]
+
+## what-is-training-data
+> What is training data?
+
+- Used to evaluate model’s accuracy. 
+- Used to validate the model during training.
+- Used to fit the model.(correct answer)
+
+
+
 
 
