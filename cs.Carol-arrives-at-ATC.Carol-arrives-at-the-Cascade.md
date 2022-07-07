@@ -21,7 +21,7 @@ dev-owner: @MaryGasparyan
 > She is very tired, sits at Cascade. She is not in the mood, she does not want to do anything. She sits there about 5 minutes and then Carol sees an interesting statue of a large man leaning over a table. Carol wants to know what statue is that. Then an old woman comes and talks about that statue.
  
 [**_Old Woman_**]-He is Alexander Tamanyan, an Armenian architect, well known for his work in the city of Yerevan'. And then the old woman decides to share one of donuts with her. Carol very grateful.
-* [Continue the story](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Dinner-at-Anoush's-place)
+* [Continue the story](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Arpi-invites-Carol-to-stay-overnight)
 
 
 ##  Accidentally meeting
