@@ -9,9 +9,10 @@ _Welcome to the Apricot Stone City Dev Platform!_
 * Architect's "how to" guide
 * Neighborhoods
 > * [Carol Arrives at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City) [GAME START]
+> * [Norman's Adventure](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman's-Adventure)
 > * [Norman learns about training data at "Three Broomsticks" at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-learns-about-training-data-at-%22Three-Broomsticks%22-at-ASC)
 > * [Unsupervised learning](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.unsupervised-learning)
-> * [Norman's Adventure](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman's-Adventure)
+
 > * [Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
 > * [Norman Learns about Gradient Descent](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Learns-about-Gradient-Descent)
 ## TODOs
