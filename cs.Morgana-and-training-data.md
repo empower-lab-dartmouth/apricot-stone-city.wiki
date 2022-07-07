@@ -43,7 +43,7 @@ dev-owner: @MaryGasparyan
 ## what-is-training-data
 > What is training data?
 
-- Used to evaluate model’s accuracy. 
+- This basically tells us the next position we need to go. 
 - By using Training Data we will not be able to teach dragons identifying enemies.
 - By using Training Data we will be able to teach dragons identifying enemies.(correct answer)
 
