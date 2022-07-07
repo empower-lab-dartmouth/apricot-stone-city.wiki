@@ -89,6 +89,13 @@ Norman asks Sam with laughing and tickling him.
 
 -You're welcome.
 
+## Continue conversation
+
+-Oh, I see,-says Norman,-don't you wanna tell me about your life in Yerevan?
+
+-Yeah I do, but before that I want to share with you my excitement about these new technologies. I want to tell you about artificial intelligence.
+
+* [Ask about AI](#What-is-AI) 
 
 ## Do not ask
 
