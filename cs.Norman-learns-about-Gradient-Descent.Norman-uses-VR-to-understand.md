@@ -17,6 +17,20 @@ Turns out they were right. Though it was hard to walk eyes closed, but Norman us
 
 Norman walks out of the room, really excited to learn more about it later.
 
+# [Test question 1]
+
+## give-an-example-of-cost-function
+> Merlin smiles at Norman, "it looks like you're really getting this. Let's have some fun, why don't you try and come up with an example of a cost function on your own. Write one that makes sense to you:"
+- [Free response]
+
+## learning-weights
+> Merlin takes Norman to whiteboard and shows him a picture of a graph. "So, based on what you've learned, what do weight values start with?"
+- [the best estimate]()
+- [random values]() (correct answer)
+- zeros 
+- values between one and one hundred
+
+
 _Credits for information: KhanAcademy_
 
 _Credits for information: Builtin_
