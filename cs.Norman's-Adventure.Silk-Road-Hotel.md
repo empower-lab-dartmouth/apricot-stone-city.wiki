@@ -23,4 +23,4 @@ owners: @sophiarrmoore
 
 
 * [Choose Seasons Restaurant](#choose-seasons-restaurant)
-* [Choose Lavash](#choose-lavash)
+* [Choose Lavash](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-meets-his-photoghrapher-friend)
