@@ -8,7 +8,6 @@ In this convo, Karol and Merlin are studying neural networks using a car as an e
 
 ### Start game time: day 0 plane arrives
 ### End game time: day 0 night
-### Possible state variables changed:
 
 # Merlin takes Norman on a training mission to learn about Neural networks
 ## Auto repair shop 
