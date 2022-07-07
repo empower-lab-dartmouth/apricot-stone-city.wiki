@@ -67,6 +67,8 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 "Not anymore!" she says and shoots Leo with water. 
 
 After having a lot of fun, she tells Leo that she has to go and leaves...
+
+* [Go to Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
 * [Leave](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 
 ## Tell him to go to hell
