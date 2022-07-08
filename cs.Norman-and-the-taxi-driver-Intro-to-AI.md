@@ -38,6 +38,7 @@ There are mainly 2 subtypes of Ai. One of them is machine learning. For example,
 ## The-basis-of-the-principle-of-machine-learning
 
 It is created on the basis of the principle of machine learning, which, thanks to the data it knows, is able to distinguish a car from a truck and use this knowledge when we ask it for something.
+
 And what is the other subspecies?
 
 That is deep learning. It can independently distinguish between objects, text, and even sounds and videos.
