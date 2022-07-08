@@ -8,9 +8,8 @@ dev-owners: same
 Norman get into taxi. He must go to the Silk Road Hotel on the way, so that they don't go silently, the taxi driver asks for what purpose he is here
 
 * [Norman prefers to remain silent.](#remain-silent)
-* [He immediately answers dismissively that he is here as a tourist.](#answers-dismissively)
 
-![photo_5867208012949728200_x](https://user-images.githubusercontent.com/108124901/177742753-f183fa94-34dc-43cf-a7e9-2e03bb3383b1.jpeg)
+* [He immediately answers dismissively that he is here as a tourist.](#answers-dismissively)
 
 * [Norman says he studies artificial intelligence and is here for that purpose.](#artificial-intelligence)
 
@@ -21,6 +20,8 @@ Norman get into taxi. He must go to the Silk Road Hotel on the way, so that they
 The taxi driver realizes that he has no desire to talk and takes him to the destination.
 
 ## answers-dismissively
+
+![photo_5867208012949728200_x](https://user-images.githubusercontent.com/108124901/177742753-f183fa94-34dc-43cf-a7e9-2e03bb3383b1.jpeg)
 
 The taxi driver picks up on the tone of Norman's voice and doesn't continue the conversation saying it's understandable.
 
