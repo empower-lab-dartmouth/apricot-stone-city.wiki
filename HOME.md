@@ -13,6 +13,7 @@ _Welcome to the Apricot Stone City Dev Platform!_
 > * [Norman learns about training data at "Three Broomsticks" at Apricot Stone City](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-learns-about-training-data-at-%22Three-Broomsticks%22-at-ASC)
 > * [Unsupervised learning](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.unsupervised-learning)
 > * [Norman Potter and the training data](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Potter-and-the-training-data)
+> * [Norman and the taxi driver intro to AI](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Norman-and-the-taxi-driver-Intro-to-AI)
 > * [Norman Learns about Gradient Descent](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Norman-Learns-about-Gradient-Descent)
 ## TODOs
 * [page name] what's changed, i.e. since commit
