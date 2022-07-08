@@ -32,15 +32,20 @@ And so Norman began to tell.
 
 There are mainly 2 subtypes of Ai. One of them is machine learning. For example, have you ever wondered how you can type car in a picture search and open car pictures?
 
-* [yes, I thought about it, but then I said that it was probably not my mind, and I moved on.](#The-basis-of-the-principle-of-machine-learning)
-
-* [no, I've never tried to find a picture that way in my life.](#The-basis-of-the-principle-of-machine-learning)
-
-## The-basis-of-the-principle-of-machine-learning
+yes, I thought about it, but then I said that it was probably not my mind, and I moved on.
 
 It is created on the basis of the principle of machine learning, which, thanks to the data it knows, is able to distinguish a car from a truck and use this knowledge when we ask it for something.
 
 And what is the other subspecies?
 
-That is deep learning. It can independently distinguish between objects, text, and even sounds and videos.
-There are cases that what humans have, AI also has. For example, Brain Neurons, or a Neural Network. Each of these is responsible individually, separately from each other Brain Neurons that is deep learning in AI One of the simplest examples of Neural Network is the Face ID technology released by Apple company, which is able to identify the face in case of not too big deviations.
+That is deep learning. It can independently distinguish between objects, text, and even sounds and videos. There are cases that what humans have, AI also has. For example, Brain Neurons, or a Neural Network. Each of these is responsible individually, separately from each other
+Brain Neurons that is deep learning in AI One of the simplest examples of Neural Network is the Face ID technology released by Apple company, which is able to identify the face in case of not too big deviations.
+
+I think you will be familiar with the Tesla car,
+and so Tesla Autopilot is the result of Neural Network and Deep Learning working together.
+It can work in many different road situations.
+However, they don't use it much, because there is very little chance
+that it will go wrong and take a person's life.
+
+In fact, computers have no borders and will soon
+begin to coexist with humans as usual?
