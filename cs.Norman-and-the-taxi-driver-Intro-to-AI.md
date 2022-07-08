@@ -41,6 +41,8 @@ And so Norman began to tell.
 -That is deep learning. It can independently distinguish between objects, text, and even sounds and videos. There are cases that what humans have, AI also has. For example, Brain Neurons, or a Neural Network. Each of these is responsible individually, separately from each other
 Brain Neurons that is deep learning in AI One of the simplest examples of Neural Network is the Face ID technology released by Apple company, which is able to identify the face in case of not too big deviations.
 
+![deep-learning-vs-machine-learning-t](https://user-images.githubusercontent.com/108124901/177968682-6426bd41-9fc2-411f-ad78-c3a93b1cf8ab.jpg)
+
 I think you will be familiar with the Tesla car,
 and so Tesla Autopilot is the result of Neural Network and Deep Learning working together.
 It can work in many different road situations.
