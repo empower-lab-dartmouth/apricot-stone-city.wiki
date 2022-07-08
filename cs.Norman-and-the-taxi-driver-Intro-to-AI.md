@@ -1,9 +1,11 @@
 # Intro to AI
 owners: @armmel, @HasmikGrigorian
+dev-owners: same
 
 ![photo_5925997070030843420_x](https://user-images.githubusercontent.com/108124901/177741655-79ac523a-fe37-4df5-9786-4f16250ee03c.jpeg)
 
-## Norman get into taxi. On the way, so that they don't go silently, the taxi driver asks for what purpose he is here.
+## Norman hails a cab from the airport
+Norman get into taxi. He must go to the Silk Road Hotel on the way, so that they don't go silently, the taxi driver asks for what purpose he is here
 
 * [Norman prefers to remain silent.](#remain-silent)
 * [He immediately answers dismissively that he is here as a tourist.](#answers-dismissively)
@@ -24,5 +26,19 @@ The taxi driver picks up on the tone of Norman's voice and doesn't continue the 
 
 ## artificial-intelligence
 
-He taxi driver is interested in what artificial intelligence is։ He hadn't heard of it before. He asks norman to tell him more about AI. Artificial intelligence is the ability of a computer to think and learn. Engages in the construction of intelligent machines, and performs tasks that humans perform.
+The taxi driver is interested in what artificial intelligence is։ He hadn't heard of it before. He asks norman to tell him more about AI. Artificial intelligence is the ability of a computer to think and learn. Engages in the construction of intelligent machines, and performs tasks that humans perform. The driver began to like hearing about artificial intelligence even more everyone is happy with new knowledge.
+And so Norman began to tell. 
 
+There are mainly 2 subtypes of Ai. One of them is machine learning. For example, have you ever wondered how you can type car in a picture search and open car pictures?
+
+* [yes, I thought about it, but then I said that it was probably not my mind, and I moved on.](#The-basis-of-the-principle-of-machine-learning)
+
+* [no, I've never tried to find a picture that way in my life.](#The-basis-of-the-principle-of-machine-learning)
+
+## The-basis-of-the-principle-of-machine-learning
+
+It is created on the basis of the principle of machine learning, which, thanks to the data it knows, is able to distinguish a car from a truck and use this knowledge when we ask it for something.
+And what is the other subspecies?
+
+That is deep learning. It can independently distinguish between objects, text, and even sounds and videos.
+There are cases that what humans have, AI also has. For example, Brain Neurons, or a Neural Network. Each of these is responsible individually, separately from each other Brain Neurons that is deep learning in AI One of the simplest examples of Neural Network is the Face ID technology released by Apple company, which is able to identify the face in case of not too big deviations.
