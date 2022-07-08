@@ -49,3 +49,5 @@ that it will go wrong and take a person's life.
 
 -In fact, computers have no borders and will soon
 begin to coexist with humans as usual?
+
+Artificial Intelligence can be equal or superior to humans only in specific actions. For example, there are many games in which AI is more advanced and plays smarter than humans, often with cheats. Now we are trying to achieve that AI should be able to think, create, work like a human. However, all these exist separately from each other and even if they are united, they will still not be close to man. In any case, such an AI has not yet been created that will surpass a human in all matters.
