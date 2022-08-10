@@ -5,3 +5,8 @@
 - [ok](#get-started)
 ## get-started
 > let's get started (TODO)
+
+## finished-how-does-it-work
+> Now that you've finished playing, do you want to know how this game works?
+- [how does it work?]
+- [continue with the story]
