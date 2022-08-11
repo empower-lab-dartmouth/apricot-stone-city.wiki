@@ -16,4 +16,4 @@
 ## look-at-the-photobook
 > ![image](https://user-images.githubusercontent.com/108261809/176661365-1e950df1-cc40-431b-a9c9-d5df498e6d05.png)She opens the photobook. In the first page it's Anoush as a child, her hands and mouth are covered with ice cream and she has a big smile. In the second page it's her again standing in front of a zoo cage with an elephant, and she's wearing a pink bucket hat. Next is a photo of her in front of an old armenian church, she's wearing a black skirt and a white blouse with a ribbon, she has a serious face. Carol turns the page and a photo falls out of it faced down on the ground. She reaches down to pick it up and when she turns it over she sees a photo of Anoush surrounded by entertainers wearing teletubbies costumes. She drops the photo "oh hell naaahhhhh!", she picks up the photo again, puts it inside the photobook and closes it. She's now creeped out and decides to go to bed.
 ![image](https://user-images.githubusercontent.com/108261809/176659755-e6a86e4d-b254-4258-9811-4776c10130f8.png)
-* [fall asleep]
+* [fall asleep](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.teletubbies#carol-wakes-up)
