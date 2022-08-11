@@ -1,7 +1,7 @@
 # _**When Carol looks at photobook**_
 ***
 She wakes up in the room again. She hears chanting downstairs. Slowly she is heading downstairs and sees something peculiar...
-*[What are they doing?](##What are they doing?)
+- [What are they doing?](##What are they doing?)
 
 
 ## What are they doing?
@@ -24,16 +24,17 @@ Carol: Uhh, okay?
 *film recommendation game*
 
 
-Choice wether she watches the film or refuses.
+- she watches the film 
+- she refuses
 
-## watch the film
+## she watches the film
 
 Carol shrugs: I guess I will watch the film then. I'm not sleepy anymore.
 Green Teletubbie: Great!
 The film starts. Carol loves it.
+- continue
 
-
-## refuses
+## she refuses
 
 Carol: Go to hell I don’t want to watch your film! And I'm sleepy because you woke me up!
 Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
@@ -42,3 +43,10 @@ Carol: Where am I?
 The green Teletubbie smiles at her: Let's watch the film then!
 The film starting playing and Carol starts feeling better.
 When it ends, she has to say: It was really interesting. I love it!
+- continue
+
+## they watch _Teletubbies_
+
+After the film ended, they decide to watch _Teletubbies_. Carol falls asleep.
+
+
