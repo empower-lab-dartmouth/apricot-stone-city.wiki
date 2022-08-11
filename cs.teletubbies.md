@@ -14,8 +14,8 @@ She sees four Teletubbies gathered around the green Teletubby and watching _Tele
 <img width="493" alt="Bildschirmfoto 2022-08-10 um 15 48 28" src="https://user-images.githubusercontent.com/105520369/184103378-54d50314-2368-44b3-b509-633976fc584c.png">
 
 Carol: Uhh, what are you doing?
-Red Teletubby says: We are watching Teletubbies! Yeah!!
-Purple Teletubby asks: Do you wanna watch with us?
+Red Teletubby: We are watching Teletubbies! Yeah!!
+Purple Teletubby: Do you wanna watch with us?
 Carol: I’m not sure …
 The red Teletubby interrupts her: We don’t have to watch _Teletubbies_, what do you want to watch? 
 Carol shrugs: I don’t kno-
