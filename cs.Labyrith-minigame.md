@@ -12,7 +12,7 @@ You get asked 3 times **Right** or **Left** but the First time you get a Hint
 ***
 
 ## Hint
-1. Hint: where is your Thumb on your Left Hand?
+1. Hint: where is your Thumb on your Left Hand if you put your hand Palm down on the Table?
 
 
 ## Solution
