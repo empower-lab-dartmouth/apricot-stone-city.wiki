@@ -92,12 +92,12 @@
 
 ![image](https://user-images.githubusercontent.com/110830575/184129908-e66de73f-759c-4873-be23-e8fa87eb529b.png)
 
-(- own input)
+(- own input) (Mr.Bean)
 > Which character is on this picture?
 
 ![image](https://user-images.githubusercontent.com/110830575/184130298-39210b14-ca33-47bc-8b62-9c159035e9b0.png) 
 
-(- own input)
+(- own input) 
 > Which character is on this picture? 
 
 ![image](https://user-images.githubusercontent.com/110830575/184130502-ea93876d-672f-4370-b2ee-4ad29dcc3786.png)
@@ -147,12 +147,11 @@
 - [yes]
 - [no]
 > In which genre does Will Smith mostly play characters in?
-- [...]
+(- Sci-fi)
 > Dwayne Johnson is mostly seen in which genre?
-(- ac
+(- Action)
 > Who is your favorite actor?
-> The following ... is a part of a movie which movie is it?
-- [...]
+(- own input)
 > Which movie franchise would you rather have movie marathon in?
 - [Harry Potter]
 - [Die Hard]
