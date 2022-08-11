@@ -5,7 +5,7 @@ owner: wawi1dro
 > Did you ever ask yourself, how a movie platform algorithm can give you perfect movie recommendations based on your movie preference? If not, this is our approach for a possible solution. All you need are the following components:<br />
 
 
-> -> movie database (MOVIE_LIBRARY)<br />
+> -> movie Database (MOVIE_LIBRARY)<br />
 
 ![Movie-List](https://user-images.githubusercontent.com/110830478/184249977-d683dfd4-923c-4fb7-acff-3331cccf8fdb.png)
          
@@ -22,13 +22,13 @@ owner: wawi1dro
 
 ## Movie-Database
 > Our program provides an intelligent decision support, for finding the best three movie matches, based on the movie preference of the user. 
-To achieve this, the program is searching through its movie database (movie list), comparing the genre characteristics of each movie (movie datapoint), with the corresponding given movie preference (target datapoint). 
+To achieve this, the program is searching through its movie Database (movie list), comparing the genre characteristics of each movie (movie datapoint), with the corresponding given movie preference (target Datapoint). 
 
 * [Continue](#K-Nearest-Neighbor)
 
 ## K-Nearest-Neighbor
 > To have a more accurate result, the program is using the euclidean distance formula, also used in ‚K-Nearest Neighbor‘ algorithm.
-The ‚K-Nearest Neighbor‘ algorithm finds the distance between two movie datapoints in our movie space.
+The ‚K-Nearest Neighbor‘ algorithm finds the distance between two movie Datapoints in our movie space.
 
 ![nearestneighbor](https://s3.amazonaws.com/stackabuse/media/k-nearest-neighbors-algorithm-python-scikit-learn-2.png))
 * [Continue](#Rating)
