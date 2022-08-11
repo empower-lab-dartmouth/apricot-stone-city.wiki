@@ -27,7 +27,7 @@ Carol: Uhh, okay?
 Choice wether she wants to watch the film or refuses.
 
 
-refuses:
+## refuses
 
 Carol: Go to hell I don’t want to watch your film! And I'm sleepy but you woke me up!
 Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
