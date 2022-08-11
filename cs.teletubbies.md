@@ -31,118 +31,21 @@ Carol goes down the stairs. She wants to go to the kitchen, but in the hallway s
 ## go-to-the-light-source
 She follows the light to its source, in the livingroom. In the livivngroom she sees the Teletubbies watching a cursed sun on one of their screens, while singing the Teletubbies-show opening-theme. Carol gats nearby slowly. Abrupt they turn their heads in Carols direction and ask "DO YOU WANT TO WATCH A MOVIE?" with a creepy voice.
 - agree to watch a movie
-- ask wich movie
+- ask which movie
 
 
 ## catch-the-vase
 The vase falls and almost is touching the ground but luckily Carol catches it last second and puts it back to where it was.
+- go to the light source
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
+- go to the light source
 
+## agree-watching
+Carol agrees to watch a Movie with the Teletubbies. .....................
 
-{
-            id: 'go-on',
-                convo: [
-                    {
-                        type: 'text',
-                        text: 'Luckily the vase droped on the fluffy carpet. Now carol can see a flickering light at the end of the hallway.',
-                    },
-                ],
-    
-            choices: [
-                {
-                    text: "go to the light source",
-                    logic: [
-                        {
-                            do: [
-                                {
-                                    type: 'goto',
-                                    path: ['go-to-the-light'],
-                                },
-                            ],
-                        },
-                    ],
-                },
-            ],
-        },
-        {
-            id: 'agree-watching',
-                convo: [
-                    {
-                        type: 'text',
-                        text: 'Carol agrees to watch a Movie with the Teletubbies. .....................',
-                    },
-                ],
-    
-            choices: [
-                {
-                    text: "..................",
-                    logic: [
-                        {
-                            do: [
-                                {
-                                    type: 'goto',
-                                    path: ['ending'],
-                                },
-                            ],
-                        },
-                    ],
-                },
-            ],
-        },
-        {
-            id: 'ask-which-movie',
-                convo: [
-                    {
-                        type: 'text',
-                        text: 'Carol asks which movie thy want to watch. "Its your choice", the yellow Teletubbie whispers. .....................................',
-                    },
-                ],
-    
-            choices: [
-                {
-                    text: "..................",
-                    logic: [
-                        {
-                            do: [
-                                {
-                                    type: 'goto',
-                                    path: ['ending'],
-                                },
-                            ],
-                        },
-                    ],
-                },
-            ],
-        },
-        {
-            id: 'ending',
-                convo: [
-                    {
-                        type: 'text',
-                        text: 'end(debugging only)',
-                    },
-                ],
-    
-            choices: [
-                {
-                    text: 'Carol fall asleep.',
-                    logic: [
-                        {
-                            do: [
-                                {
-                                    type: 'goto',
-                                    path: [
-                                        'root',
-                                        'norman-arrives-at-ASC',
-                                        'norman-on-the-plane',
-                                        'introduction',
-                                    ],
-                                },
-                            ],
-                        },
-                    ],
-                },
-            ],
-        },
+## ask-which-movie
+Carol asks which movie thy want to watch. "It's your choice", the yellow Teletubbie whispers. .....................................
+
+- norman-arrives-at-ASC
