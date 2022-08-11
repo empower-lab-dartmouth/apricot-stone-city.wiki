@@ -39,5 +39,3 @@ The vase falls and almost is touching the ground but luckily Carol catches it la
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
-![image](https://user-images.githubusercontent.com/110893347/184129427-69298794-3452-49d7-bc22-f245fb629420.png)
-NOW CAROL SAYS I LOVE THE TELETUBBIES
