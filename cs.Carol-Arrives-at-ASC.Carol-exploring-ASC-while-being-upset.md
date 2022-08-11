@@ -58,7 +58,6 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 "Actually, it's pretty dope that it's raining. It's quite symbolic! It shows the appreciation of The Goddess Astghik for holding onto traditions! So? Wanna join?" she hears him ask again.
 
 * [Join](#join)
-* [Tell him to go to hell](#tell-him-to-go-to-hell)
 * [Go KYS](#go-KYS)
 ## Join
 
@@ -75,7 +74,7 @@ After having a lot of fun, she tells Leo that she has to go and leaves...
 
 ## Go KYS
 
-"Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go to hell, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
+"Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go KYS, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
 
 She walks along the wet pavement...
 
