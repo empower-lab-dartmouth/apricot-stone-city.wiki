@@ -39,4 +39,6 @@ Carol catches the vase closely.
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
-<img width="493" alt="(https://www.boredpanda.com/teletubbies-black-white-horror-show/)">
+<
+![image](https://user-images.githubusercontent.com/110893347/184129427-69298794-3452-49d7-bc22-f245fb629420.png)
+">
