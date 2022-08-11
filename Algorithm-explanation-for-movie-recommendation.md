@@ -29,6 +29,7 @@ To archieve this, the program is searching through its movie database (movie lis
 > To have a more accurate result, the program is using the eucledian distance formula, also used in ‚K-Nearest Neighbor‘ algorithm.
 The ‚K-Nearest Neighbor‘ algorithm finds the distance between two movie datapoints in our movie space.
 
+![nearestneighbor](https://s3.amazonaws.com/stackabuse/media/k-nearest-neighbors-algorithm-python-scikit-learn-2.png))
 * [Continue](#Rating)
 
 ## Rating
@@ -36,12 +37,10 @@ The ‚K-Nearest Neighbor‘ algorithm finds the distance between two movie data
 The more a movie is resembling the user preference, the smaller the calculated distance value is.
 This distance value is stored after each comparison in the respective movie datapoint.
 
+![rating](https://user-images.githubusercontent.com/110830478/184241182-816ac5a7-3d65-4ed2-a7d0-0b42633c69fd.png))
+
 * [Continue](#Result)
 
 ## Result
 > Finally the program is sorting the movie list by distance from small to big and listing the first three movies of this list.
-
-
-
-
-
+![result](https://user-images.githubusercontent.com/110830478/184243398-b86b2f0d-5eae-4fa5-ac3d-8b11b5ab4b3b.png)
