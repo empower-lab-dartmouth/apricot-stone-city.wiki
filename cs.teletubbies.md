@@ -8,6 +8,7 @@ She wakes up in the room but it somehow feels strange. She hears chanting downst
 
 
 She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
+http://i.imgur.com/Gtk4NFf.jpg
 Carol: Uhh, what are you doing?
 The red Teletubbie says: We are watching Teletubbies! Yeah!!
 Then the purple Teletubbie asks: Do you wanna watch with us?
@@ -17,13 +18,11 @@ Carol shrugs: I don’t kno-
 But then the yellow Teletubbie interrupts her: Oh, that’s no problem. We can do a film recommendation game!
 Carol: Uhh, okay?
 
+*film recommendation game*
 
+Choice wether she wants to watch the film or refuses.
 
-
-
-
-
-
+refuses:
 
 Carol: Go to hell I don’t want to watch your film!
 Carol is trying to run away but Telettubies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
