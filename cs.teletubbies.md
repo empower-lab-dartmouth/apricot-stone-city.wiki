@@ -7,19 +7,19 @@ She wakes up in the room again. She hears chanting downstairs. Slowly she is hea
 ## What does she see?
 
 
-She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
+She sees four Teletubbies gathered around the green Teletubby and watching _Teletubbies_ on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
 <img width="1281" alt="Bildschirmfoto 2022-08-11 um 11 34 09" src="https://user-images.githubusercontent.com/110831447/184105598-488b9968-45ea-4606-92c5-aa8fbc742b50.png">
 
 
 <img width="493" alt="Bildschirmfoto 2022-08-10 um 15 48 28" src="https://user-images.githubusercontent.com/105520369/184103378-54d50314-2368-44b3-b509-633976fc584c.png">
 
 Carol: Uhh, what are you doing?
-Red Teletubbie says: We are watching Teletubbies! Yeah!!
-Purple Teletubbie asks: Do you wanna watch with us?
+Red Teletubby says: We are watching Teletubbies! Yeah!!
+Purple Teletubby asks: Do you wanna watch with us?
 Carol: I’m not sure …
-The red Teletubbie interrupts her: We don’t have to watch Teletubbies, what do you want to watch? 
+The red Teletubby interrupts her: We don’t have to watch _Teletubbies_, what do you want to watch? 
 Carol shrugs: I don’t kno-
-But then the yellow Teletubbie interrupts her: Oh, that’s no problem. We can do a film recommendation game!
+But then the yellow Teletubby interrupts her: Oh, that’s no problem. We can do a film recommendation game!
 Carol: Uhh, okay?
 
 
@@ -32,17 +32,17 @@ Carol: Uhh, okay?
 ## she watches the film
 
 Carol shrugs: I guess I will watch the film then. I'm not sleepy anymore.
-Green Teletubbie: Great!
+Green Teletubby: Great!
 The film starts. Carol loves it.
 - continue
 
 ## she refuses
 
 Carol: Go to hell, I don’t want to watch your film! And I'm sleepy because you woke me up!
-Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
-Carol opens her eyes but she cannot move.
+Carol is trying to run away but the Teletubbies catch her. Her heart is beating frantically and she’s so scared that she blacks out.
+Carol opens her eyes but she cannot move. When she looks down, she realizes, she is tied to a chair.
 Carol: Where am I? 
-The green Teletubbie smiles cheerfully at her: Let's watch the film then!
+The green Teletubbie smiles cheerfully at her: Oh, you woke up? Great! Let's watch the film then!
 The film starting playing and Carol starts feeling better.
 When it ends, she has to say: It was really interesting. I love it!
 - continue
