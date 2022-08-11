@@ -1,7 +1,14 @@
 owner: wawi1dro
 
 
-## Introduction:
+## Introduction
+> Did you ever asked yourself, how a movie platform algorithm can give you perfect movie recommendations based on your movie preference? If no, this is our approach for a possible solution. All you need are the following components:<br />
+> movie database (MOVIE_LIBRARY)<br />
+> user movie preference (SAMPLE_TARGET)<br />
+> AI algorithm ‚K-Nearest neighbor‘ (findKNearestNeighbors1)<br />
+
+
+
 * [Continue](#Movie-Database)
 
 ## Movie-Database
