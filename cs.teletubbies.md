@@ -51,5 +51,3 @@ When it ends, she has to say: It was really interesting. I love it!
 ## they watch _Teletubbies_
 
 After the film ended, they decide to watch _Teletubbies_. Carol falls asleep.
-
-
