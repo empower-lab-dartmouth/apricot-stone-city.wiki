@@ -1,13 +1,7 @@
-const teletubbies = make.module({
-    id: 'teletubbies',
-    submodules: [],
-    convoSegments: [
-        {
-            id:'carol-wakes-up',
-            convo: [
-                {
-                    type: 'text',
-                    text: 'She looks outside the window. Its still dark outside. She tries to sleep again, but in the corner of her eye she detects something weird: the dolls',
+## **Waking up in the middle of the night**
+
+## carol-wakes-up
+She looks outside the window. Its still dark outside. She tries to sleep again, but in the corner of her eye she detects something weird: the dolls
                 },
                 {
                     type: 'text',
