@@ -38,11 +38,11 @@ The film starts. Carol loves it.
 
 ## she refuses
 
-Carol: Go to hell I don’t want to watch your film! And I'm sleepy because you woke me up!
+Carol: Go to hell, I don’t want to watch your film! And I'm sleepy because you woke me up!
 Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
-Carol opens her eyes but feeling that she can not move.
+Carol opens her eyes but she cannot move.
 Carol: Where am I? 
-The green Teletubbie smiles at her: Let's watch the film then!
+The green Teletubbie smiles cheerfully at her: Let's watch the film then!
 The film starting playing and Carol starts feeling better.
 When it ends, she has to say: It was really interesting. I love it!
 - continue
