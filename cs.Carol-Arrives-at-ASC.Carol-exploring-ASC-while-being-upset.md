@@ -58,7 +58,7 @@ Momentarily, the ground splits in two. Carol barely escapes the fall. She sees m
 "Actually, it's pretty dope that it's raining. It's quite symbolic! It shows the appreciation of The Goddess Astghik for holding onto traditions! So? Wanna join?" she hears him ask again.
 
 * [Join](#join)
-* [Go KYS](#go-KYS)
+* [Tell him "go KYS"](#Tell-him-"go-KYS")
 ## Join
 
 > Carol thinks for a moment. She looks at the time. She still has a lot of time on her hands, so she nods and takes the watergun from Leo's hands.
@@ -72,7 +72,7 @@ After having a lot of fun, she tells Leo that she has to go and leaves...
 * [Go to Cascade](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ATC.Carol-arrives-at-the-Cascade)
 * [Leave](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.toughest-nut-in-town)
 
-## Go KYS
+## Tell him "go KYS"
 
 "Heck no! I'm already drenched and I don't have any spare clothes! How can you be so inconsiderate! I lost my baggage! I lost my passport! You know what?! Go KYS, Leo! You are definitely not as nice as I thought you were!!!" Carol yells and pushes him on the grown. 
 
