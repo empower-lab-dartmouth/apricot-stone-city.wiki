@@ -31,7 +31,7 @@ Carol: Uhh, okay?
 
 ## she watches the film
 
-Carol shrugs: I guess I will watch the film then. I'm not sleepy anymore.
+Carol shrugs: I guess I will watch the film then. I'm not sleepy anymore. Although I'm sure I will be tomorrow.
 She remembers the singing that woke her up and glares at the Teletubbies which seem oblivious.
 Green Teletubby: Great! 
 The film starts. Soon she forgets everything and watches intently. Carol loves the film.
