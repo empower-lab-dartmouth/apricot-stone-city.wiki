@@ -2,12 +2,13 @@ owner: wawi1dro
 
 
 ## Introduction
-> Did you ever asked yourself, how a movie platform algorithm can give you perfect movie recommendations based on your movie preference? If not, this is our approach for a possible solution. All you need are the following components:<br />
+> Did you ever ask yourself, how a movie platform algorithm can give you perfect movie recommendations based on your movie preference? If not, this is our approach for a possible solution. All you need are the following components:<br />
 
 
 > -> movie database (MOVIE_LIBRARY)<br />
 
-![Movie-List](https://user-images.githubusercontent.com/110830478/184229707-bd2785c5-c3e5-40b4-8ecf-956b646d1f67.png))
+![Movie-List](https://user-images.githubusercontent.com/110830478/184249977-d683dfd4-923c-4fb7-acff-3331cccf8fdb.png)
+         
 
 > -> user movie preference (SAMPLE_TARGET)<br />
 
@@ -21,21 +22,21 @@ owner: wawi1dro
 
 ## Movie-Database
 > Our program provides an intelligent decision support, for finding the best three movie matches, based on the movie preference of the user. 
-To archieve this, the program is searching through its movie database (movie list), comparing the genre characteristics of each movie (movie datapoint), with the corresponding given movie preference (target datapoint). 
+To achieve this, the program is searching through its movie database (movie list), comparing the genre characteristics of each movie (movie datapoint), with the corresponding given movie preference (target datapoint). 
 
 * [Continue](#K-Nearest-Neighbor)
 
 ## K-Nearest-Neighbor
-> To have a more accurate result, the program is using the eucledian distance formula, also used in ‚K-Nearest Neighbor‘ algorithm.
+> To have a more accurate result, the program is using the euclidean distance formula, also used in ‚K-Nearest Neighbor‘ algorithm.
 The ‚K-Nearest Neighbor‘ algorithm finds the distance between two movie datapoints in our movie space.
 
 ![nearestneighbor](https://s3.amazonaws.com/stackabuse/media/k-nearest-neighbors-algorithm-python-scikit-learn-2.png))
 * [Continue](#Rating)
 
 ## Rating
-> The outcome of each distance calculation is the grade of similarity (rating) between two datapoints.
+> The outcome of each distance calculation is the grade of similarity (rating) between two Datapoints.
 The more a movie is resembling the user preference, the smaller the calculated distance value is.
-This distance value is stored after each comparison in the respective movie datapoint.
+This distance value is stored after each comparison in the respective movie Datapoint.
 
 ![rating](https://user-images.githubusercontent.com/110830478/184241182-816ac5a7-3d65-4ed2-a7d0-0b42633c69fd.png))
 
