@@ -4,16 +4,20 @@
 > Hello... you are currently in the television of a teletubby. Here you will be lead through different rooms to figure out the movie you want to watch with them. You will be asked different questions to figure out your movie recommendation. You will have to complete this game to go back to the teletubies, get out of television and watch a movie. Are you ready? Let's get started! 
  
 ## 1st-room
-> In front of you there is a table with a piece of paper on it. On this paper are different movie genres. Rate each of the 13 basic movie genres from 0 - 100.
-- [Scifi]
+> In front of you there is a table with a piece of paper on it. On this paper are different movie genres. Rate each of the 13 basic movie genres from 0 - 10.
 - [Comedy]
-- [...]
-> You are now in an abandoned school. Rate the following school subjects from 1 - 12.
-- [Philosophy]
-- [Maths]
-- [...]
+- [Action]
+- [Drama]
+- [Horror]
+- [Sci-fi]
+- [Romance]
+- [Thriller]
+- [Fantasy]
+- [Animation]
+- [Crime]
+- [Historical]
+- [Documentary]
 > Now that you have rated these movies, a door opens in front of you. Go through it to a new room.
-> Now that you have told us your favorite subjects, a door opens in front of you. Go through it to your new room. 
 
 ## 2nd-room
 >  In this room your birthday is being celebrated but your cake doesn't have an age written on it. How old are you?
@@ -31,9 +35,40 @@
 > What is your star sign? 
 - [Aries]
 - [Cancer]
-- [...]
-> Pick between these two movies. ? Or choose help to get a short description of the two moves.
-- [...]
+- [Taurus] 
+- [Gemini]
+- [Leo]
+- [Virgo] 
+- [Libra] 
+- [Scorpio]
+- [Sagittarius] 
+- [Capricorn]
+- [Aquarius]
+- [Pisces]
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
+> Pick between these two movies. Or choose help to get a short description of the two moves.
+- []
 > Which actor played ... in ...?
 - [...]
 > Which languages can you understand?
