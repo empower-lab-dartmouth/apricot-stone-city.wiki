@@ -1,10 +1,10 @@
 # _**When Carol looks at photobook**_
 ***
 She wakes up in the room again. She hears chanting downstairs. Slowly she is heading downstairs and sees something peculiar...
-- [What are they doing?](##What are they doing?)
+- [What does she see?](##What does she see?)
 
 
-## What are they doing?
+## What does she see?
 
 
 She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
