@@ -40,7 +40,7 @@ The vase falls and almost is touching the ground but luckily Carol catches it la
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
-- go to the light source
+* [go to the light source](#go-to-the-light-source)
 
 ## agree-watching
 Carol agrees to watch a Movie with the Teletubbies. .....................
