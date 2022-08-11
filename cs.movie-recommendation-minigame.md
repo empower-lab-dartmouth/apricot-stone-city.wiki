@@ -88,6 +88,9 @@
 - "Lose Yourself" by Eminem ("8 Mile")
 - "Men in Black" by Will Smith ("Men in Black")
 - "Hakuna Matata" and "Can You Feel the Love Tonight" ("The Lion King")
+> Now the first part of the quiz is over take a break if you want to and continue with the second part which is all about actors.
+
+## 3rd-room(pt.2)
 > Which character is on this picture? 
 
 ![image](https://user-images.githubusercontent.com/110830575/184129908-e66de73f-759c-4873-be23-e8fa87eb529b.png)
@@ -147,11 +150,11 @@
 - [yes]
 - [no]
 > In which genre does Will Smith mostly play characters in?
-(- Sci-fi)
+- Sci-fi
 > Dwayne Johnson is mostly seen in which genre?
-(- Action)
+- Action
 > Who is your favorite actor?
-(- own input)
+- own input
 > Which movie franchise would you rather have movie marathon in?
 - [Harry Potter]
 - [Die Hard]
