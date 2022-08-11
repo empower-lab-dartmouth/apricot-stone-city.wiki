@@ -25,5 +25,8 @@ owners: @gagasik & @alyayooo
 
 >She approaches the trash can, seeing the cat, gagging, trying to throw up and then she sees a blue glowing cube come out of the cat's mouth. She sees an old chest. Carol thinks that in the old chest will be an expensive things. She decides to open it. Then she understand that it is not old chest, it is a "mimic". The mimic eats her and then she appeared in the blue car.
 
+![image](https://user-images.githubusercontent.com/110831447/184125287-bf128efd-5135-4bda-8d4f-1cb5b0a05b64.png)
+
+
 * [Continue exploring](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.Carol-arrives-at-ASC.A-woman-stops-her-car)
  
