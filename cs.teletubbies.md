@@ -31,9 +31,10 @@ Choice wether she wants to watch the film or refuses.
 
 refuses:
 
-Carol: Go to hell I don’t want to watch your film!
-Carol is trying to run away but Telettubies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
-Carol opens her eyes but feeling that she can not move
+Carol: Go to hell I don’t want to watch your film! And I'm sleepy but you woke me up!
+Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
+Carol opens her eyes but feeling that she can not move.
 Carol: Where am I? 
-The film starting playing and Carol feeling better.
-Carol: it´s really interesting I love it!
+The green Teletubbie smiles at her: Let's watch the film then!
+The film starting playing and Carol starts feeling better.
+When it ends, she has to say: It was really interesting. I love it!
