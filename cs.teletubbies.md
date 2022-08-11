@@ -251,6 +251,31 @@ She looks outside the window. Its still dark outside. She tries to sleep again, 
             ],
         },
         {
+        id: 'catch-the-vase',
+            convo: [
+                {
+                    type: 'text',
+                    text: 'Carol just catches the vase closely',
+                },
+            ],
+
+            choices: [
+                {
+                    text: "go on",
+                    logic: [
+                        {
+                            do: [
+                                {
+                                    type: 'goto',
+                                    path: ['go-on-2'],
+                                },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
             id: 'go-on',
                 convo: [
                     {
