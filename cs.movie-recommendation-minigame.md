@@ -71,11 +71,6 @@
 > Now the first part of the quiz is over take a break if you want to and continue with the second part which is all about actors and characters.
 
 ## 3rd-room(pt.2)
-> Which character is on this picture? 
-
-![image](https://user-images.githubusercontent.com/110830575/184129908-e66de73f-759c-4873-be23-e8fa87eb529b.png)
-
-(- own input) (Mr.Bean)
 > Which character is on this picture?
 
 ![image](https://user-images.githubusercontent.com/110830575/184130298-39210b14-ca33-47bc-8b62-9c159035e9b0.png) 
@@ -91,11 +86,6 @@
 ![image](https://user-images.githubusercontent.com/110830575/184130740-788191d3-d437-4e90-a4a7-8c28c26891df.png) 
 
 (- own input)
-> Which character is on this picture?
-
-![image](https://user-images.githubusercontent.com/110830575/184132301-59e0fad0-f725-43db-b9b4-88619a21491a.png) 
-
-(- own input) 
 > Which character is on this picture? 
 
 ![image](https://user-images.githubusercontent.com/110830575/184132585-7183c93d-e4cf-40c5-ae88-7bc13db5fcb1.png)
@@ -109,11 +99,6 @@
 > Which character is on this picture?
 
 ![image](https://user-images.githubusercontent.com/110830575/184133037-40ce9c06-c829-40f6-a51d-98ad11f1286e.png) 
-
-(- own input) 
-> Which character is on this picture?
- 
-![image](https://user-images.githubusercontent.com/110830575/184134140-076b9566-7630-40eb-b59c-b3c671c89c5f.png)
 
 (- own input) 
 > Which character is on this picture?
