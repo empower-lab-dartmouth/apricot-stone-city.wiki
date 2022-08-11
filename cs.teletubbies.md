@@ -9,7 +9,10 @@ She wakes up in the room again. She hears chanting downstairs. Slowly she is hea
 
 She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
 
-<img width="1051" alt="Bildschirmfoto 2022-08-11 um 10 42 18" src="https://user-images.githubusercontent.com/105520369/184097132-e79b6ae4-1c93-4497-9cc0-22bd1d440f0c.png">
+<img width="
+![Uploading Bildschirmfoto 2022-08-11 um 10.42.18.png…]()
+1051" alt="Bildschirmfoto 2022-08-11 um 10 42 18" src="https://user-images.githubusercontent.com/105520369/184097132-e79b6ae4-1c93-4497-9cc0-22bd1d440f0c.png">
+<img width="493" alt="Bildschirmfoto 2022-08-10 um 15 48 28" src="https://user-images.githubusercontent.com/105520369/184103378-54d50314-2368-44b3-b509-633976fc584c.png">
 
 Carol: Uhh, what are you doing?
 The red Teletubbie says: We are watching Teletubbies! Yeah!!
