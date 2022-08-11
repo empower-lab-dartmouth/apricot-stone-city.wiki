@@ -24,12 +24,18 @@ Carol: Uhh, okay?
 *film recommendation game*
 
 
-Choice wether she wants to watch the film or refuses.
+Choice wether she watches the film or refuses.
+
+## watch the film
+
+Carol shrugs: I guess I will watch the film then. I'm not sleepy anymore.
+Green Teletubbie: Great!
+The film starts. Carol loves it.
 
 
 ## refuses
 
-Carol: Go to hell I don’t want to watch your film! And I'm sleepy but you woke me up!
+Carol: Go to hell I don’t want to watch your film! And I'm sleepy because you woke me up!
 Carol is trying to run away but Teletubbies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
 Carol opens her eyes but feeling that she can not move.
 Carol: Where am I? 
