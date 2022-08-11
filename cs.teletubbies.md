@@ -1,5 +1,5 @@
-# _**When Carol looks at photobook**_
-***
+## **Waking up in the middle of the night**
+
 She wakes up in the room again. She hears chanting downstairs. Slowly she is heading downstairs and sees something peculiar...
 - [What does she see?](##What does she see?)
 
