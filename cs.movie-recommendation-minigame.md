@@ -5,18 +5,13 @@
  
 ## 1st-room
 > In front of you there is a table with a piece of paper on it. On this paper are different movie genres. Rate each of the 13 basic movie genres from 0 - 10.
-- [Comedy]
+- [Mystery]
 - [Action]
 - [Drama]
 - [Horror]
 - [Sci-fi]
-- [Romance]
 - [Thriller]
 - [Fantasy]
-- [Animation]
-- [Crime]
-- [Historical]
-- [Documentary]
 > Now that you have rated these movies, a door opens in front of you. Go through it to a new room.
 
 ## 2nd-room
@@ -45,9 +40,6 @@
 - [Capricorn]
 - [Aquarius]
 - [Pisces]
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Comedy)
-- [Minions: The Rise of Gru]
-- [The Hangover Part II]
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Action)
 - [Avatar]
 - [Avengers: Endgame] 
@@ -60,27 +52,15 @@
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Sci-fi)
 - [Star Wars Ep. VII: The Force Awakens]
 - [Jurassic World]
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Romance)
-- [Titanic]
-- [Beauty and the beast]
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Thriller)
 - [Joker]
 - [The Hunger Games: Mockingjay - Part 1] 
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Fantasy)
 - [Harry Potter and the Deathly Hallows: Part II]
 - [The Lord of the Rings: The Return of the King]
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Animation)
-- [The Lion King (remake)]
-- [Frozen II]
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Crime)
-- [The Dark Knight]
-- [Furious 7] 
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Historical)
-- [Pirates of the Caribbean: Dead Man's Chest]
-- [Titanic]
-> Pick between these two movies. Or choose help to get a short description of the two moves. (Documentary)
-- [Fahrenheit 9/11]
-- [March of the Penguins] 
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Mystery)
+- [Shutter Island (2010)]
+- [M (1931)] 
 > Which languages can you understand?
 - (own input)
 > Pick an iconic song which was played in a movie?
