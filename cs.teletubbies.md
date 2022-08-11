@@ -1,6 +1,6 @@
 # _**When Carol looks at photobook**_
 ***
-She wakes up in the room but it somehow feels strange. She hears chanting downstairs. Slowly she is heading downstairs and sees something peculiar...
+She wakes up in the room again. She hears chanting downstairs. Slowly she is heading downstairs and sees something peculiar...
 *[What are they doing?](##What are they doing?)
 
 
