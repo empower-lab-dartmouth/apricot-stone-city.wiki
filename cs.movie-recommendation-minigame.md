@@ -1,54 +1,61 @@
 # Movie Recommendation Minigame
 
-## minigame-welcome-message
-> Hello! Let's play a game where I try and guess movies that you like. I'll ask you for some preferences and then I'll try and guess a movie that you like based on that. Afterwards, I'll tell you how I'm able to do this. Sound good?
-- [ok](#get-started)
-## get-started
-> let's get started! Pick a movie genre you'd most like to watch right now. (or Rate the following movie genres.) 
-- Scifi
-- Comedy 
-- ...
-> Pick between two these two movies? Or choose help to get a short description of the two moves.
-> Which character is on this picture? 
-> What genre was the last movie you really enjoyed?
-> Which movie age ratings do you watch the most? 
-> The following ... is a part of a movie which movie is it?
-> What's your favorite color?
-> How old are you?
-> Do you like movies more from the past < 2000 or more modern ones > Now?
-> Who is your favorite actor?
-> Least favorite actor?
-> Least favorite movie?
-What is your name?
-How old are you?
-What are your hobbies?
-What are your favorite games?
-What are your favorite school subject?
-- Philosophy 
-- Maths
-- English
-- Science 
-- History
-- Politics 
-- ...
-Why do you think people like superhero movies?
-Do you like these movies?
-What is your star sign?
-- Aries
-- Cancer
-- Gemini
-- Capricorn 
-- ...
-What are your favorite colors?
-How many languages can you speak?
-What are they?
-Which movie franchise would you rather marathon on a weekend?
-Pick a movie genre you'd most like to watch right now.
-Which black and white movie is your favorite?
-Pick an iconic movie song:
-What is your fave movie night dinner?
+## Minigame-Welcome-Message
+> Hello... you are currently in the television of a teletubby. Here you will be lead through different rooms to figure out the movie you want to watch with them. You will be asked different questions to figure out your movie recommendation. You will have to complete this game to go back to the teletubies, get out of television and watch a movie. Are you ready? Let's get started! 
+ 
+## 1st-room
+> In front of you there is a table with a piece of paper on it. On this paper are different movie genres. Rate each of the 13 basic movie genres from 0 - 100.
+- [Scifi]
+- [Comedy]
+- [...]
+> You are now in an abandoned school. Rate the following school subjects from 1 - 12.
+- [Philosophy]
+- [Maths]
+- [...]
+> Now that you have rated these movies, a door opens in front of you. Go through it to a new room.
+> Now that you have told us your favorite subjects, a door opens in front of you. Go through it to your new room. 
 
-## finished-how-does-it-work
-> Now that you've finished playing, do you want to know how this game works?
-- [how does it work?]
-- [continue with the story]
+## 2nd-room
+>  In this room your birthday is being celebrated but your cake doesn't have an age written on it. How old are you?
+- [< 6]
+- [< 12]
+- [< 16]
+- [< 18]
+> In this room there is a big screen in front of you. Here you can choose between watching movies in the past and watching modern movie. Which movie era are you choosing?
+- [Past]
+- [Modern (movies that have already come out)]
+> Another door opens on the other side of the room. Do the same thing you did before.
+
+## 3rd-room
+> In this room in the sky sitting on top of a cloud. In front of you there is another cloud that will ask you different question, that you will have to answer. To start choose the "start" button. 
+> What is your star sign? 
+- [Aries]
+- [Cancer]
+- [...]
+> Pick between these two movies. ? Or choose help to get a short description of the two moves.
+- [...]
+> Which actor played ... in ...?
+- [...]
+> Which languages can you understand?
+> Lastly pick an iconic song which was played in a movie?
+- [...]
+> Which character is on this picture? 
+- [...]
+> ... is a ... actor?
+- [...]
+> In which genre do/ does ... mostly play characters in?
+- [...]
+> ... is/are mostly seen in which genre?
+- [...]
+> Who is your favorite actor?
+> The following ... is a part of a movie which movie is it?
+- [...]
+> Which movie franchise would you rather have movie marathon in?
+- [...]
+> Now that you have completed this the cloud with the questions and the one you are sitting dissolve them self and you slowing fall down until you reach solid ground.
+
+## End-of-game
+> Now that the game is over you are free to leave and watch the movie with them. But before you do so, do you want to know how this game works?
+- [How does it work?]
+- [Continue with the story] 
+ 
