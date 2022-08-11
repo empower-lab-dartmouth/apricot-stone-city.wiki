@@ -86,11 +86,7 @@
 ![image](https://user-images.githubusercontent.com/110830575/184130740-788191d3-d437-4e90-a4a7-8c28c26891df.png) 
 
 (- own input)
-> Which character is on this picture? 
 
-![image](https://user-images.githubusercontent.com/110830575/184132585-7183c93d-e4cf-40c5-ae88-7bc13db5fcb1.png)
-
-(- own input) 
 > Which character is on this picture?
 
 ![image](https://user-images.githubusercontent.com/110830575/184132861-63579772-3e30-4350-ab95-39bccc2c181d.png) 
