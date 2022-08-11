@@ -45,29 +45,36 @@
 - [Capricorn]
 - [Aquarius]
 - [Pisces]
-> Pick between these two movies. Or choose help to get a short description of the two moves.
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Comedy)
+- [Minions: The Rise of Gru]
+- [The Hangover Part II]
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Action)
+- [Avatar]
+- [Avengers: Endgame] 
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Drama)
+- [Titanic]
+- [Bohemian Rhapsody]
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Horror) 
+- [It]
+- [I am Legend]
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Sci-fi)
+- [Star Wars Ep. VII: The Force Awakens]
+- [Jurassic World]
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Romance)
+- [Titanic]
+- [Beauty and the beast]
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Thriller)
+- [Joker]
+- [The Hunger Games: Mockingjay - Part 1] 
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Fantasy)
 - []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Animation)
 - []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Crime)
 - []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Historical)
 - []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
-- []
-> Pick between these two movies. Or choose help to get a short description of the two moves.
+> Pick between these two movies. Or choose help to get a short description of the two moves. (Documentary)
 - []
 > Which actor played ... in ...?
 - [...]
