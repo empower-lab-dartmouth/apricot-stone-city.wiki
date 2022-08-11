@@ -1,3 +1,5 @@
+##code-sharing
+</br>
 import make from '../../core/util/make'
 
 const teletubbies = make.module({
