@@ -88,7 +88,7 @@
 - "Lose Yourself" by Eminem ("8 Mile")
 - "Men in Black" by Will Smith ("Men in Black")
 - "Hakuna Matata" and "Can You Feel the Love Tonight" ("The Lion King")
-> Now the first part of the quiz is over take a break if you want to and continue with the second part which is all about actors.
+> Now the first part of the quiz is over take a break if you want to and continue with the second part which is all about actors and characters.
 
 ## 3rd-room(pt.2)
 > Which character is on this picture? 
