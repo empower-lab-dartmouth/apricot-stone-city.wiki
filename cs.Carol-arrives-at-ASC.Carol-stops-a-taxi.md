@@ -9,7 +9,7 @@
 
  **_Taxi Driver:_** Ու՞ր ենք գնում քուրս:
 * [**_Carol:_** I don't understand!](#i-dont-understand)
-* [**_Carol:_** Sorry, I only speak English. ](#sorry-i-only-speak-english)
+* [**_Carol:_** Sorry, I only speak AMERICAN. ](#sorry-i-only-speak-american)
 ## I don't understand
 
  **_Taxi Driver:_** Why so munat (mad) qurs (sister)? 
@@ -29,7 +29,7 @@
 > They drive in silence
 * [Just go](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/cs.carol-arrives-in-ASC.Lost-her-passport)
 
-## sorry I only speak English
+## sorry I only speak American
 
 **_Taxi Driver:_** Vochinch (it's okay)! I speak English very well! Where are we going qurs (sister)?
 
