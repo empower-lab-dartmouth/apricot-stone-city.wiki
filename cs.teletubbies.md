@@ -20,7 +20,7 @@ Carol goes back to the bed and lies down again. She closes her eyes and... Sudde
 * [go to the light source](#go-to-the-light-source)
 
 ## run-down-fast-to-stop-the-person-from-escaping
-Carol runs down the stairs. She follows the source of the noises. On her way she crashes into a vase.
+Carol runs down the stairs. She follows the source of the noises. On her way she crashes into a vase. The vase hobbles and falls with full speed to the ground.
 * [catch the vase](#catch-the-vase)
 * [go on](#go-on)
 
@@ -35,10 +35,9 @@ She follows the light to its source, in the livingroom. In the livivngroom she s
 
 
 ## catch-the-vase
-Carol catches the vase closely.
+The vase falls and almost is touching the ground but luckily Carol catches it last second and puts it back to where it was.
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
-<
 ![image](https://user-images.githubusercontent.com/110893347/184129427-69298794-3452-49d7-bc22-f245fb629420.png)
-">
+NOW CAROL SAYS I LOVE THE TELETUBBIES
