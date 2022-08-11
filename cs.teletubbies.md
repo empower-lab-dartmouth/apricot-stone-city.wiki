@@ -8,6 +8,10 @@ She wakes up in the room but it somehow feels strange. She hears chanting downst
 
 
 She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
+*[What does it looks like?](##What does it looks like?)
+
+
+## What does it looks like?
 http://i.imgur.com/Gtk4NFf.jpg
 
 Carol: Uhh, what are you doing?
