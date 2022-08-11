@@ -1,7 +1,6 @@
-owners: @Lusine77777 @AniDashyan7 @alyayooo
+owner: wawi1dro
 
 
-dev-owner: @MaryGasparyan
 ## Used from:
 * [the sergeant who found god in war](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/so.the-sergeant-who-found-god-in-war)
 
