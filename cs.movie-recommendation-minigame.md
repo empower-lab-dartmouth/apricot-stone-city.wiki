@@ -67,24 +67,64 @@
 - [Joker]
 - [The Hunger Games: Mockingjay - Part 1] 
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Fantasy)
-- []
+- [Harry Potter and the Deathly Hallows: Part II]
+- [The Lord of the Rings: The Return of the King]
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Animation)
-- []
+- [The Lion King (remake)]
+- [Frozen II]
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Crime)
-- []
+- [The Dark Knight]
+- [Furious 7] 
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Historical)
-- []
+- [Pirates of the Caribbean: Dead Man's Chest]
+- [Titanic]
 > Pick between these two movies. Or choose help to get a short description of the two moves. (Documentary)
-- []
-> Which actor played ... in ...?
-- [...]
+- [Fahrenheit 9/11]
+- [March of the Penguins] 
 > Which languages can you understand?
-> Lastly pick an iconic song which was played in a movie?
-- [...]
+- (own input)
+> Pick an iconic song which was played in a movie?
+- "Happy" by Pharrell Williams ("Despicable Me 2")
+- "Lose Yourself" by Eminem ("8 Mile")
+- "Men in Black" by Will Smith ("Men in Black")
+- "Hakuna Matata" and "Can You Feel the Love Tonight" ("The Lion King")
 > Which character is on this picture? 
-- [...]
-> ... is a ... actor?
-- [...]
+![image](https://user-images.githubusercontent.com/110830575/184129908-e66de73f-759c-4873-be23-e8fa87eb529b.png)
+(- own input)
+> Which character is on this picture?
+![image](https://user-images.githubusercontent.com/110830575/184130298-39210b14-ca33-47bc-8b62-9c159035e9b0.png) 
+(- own input)
+> Which character is on this picture? 
+![image](https://user-images.githubusercontent.com/110830575/184130502-ea93876d-672f-4370-b2ee-4ad29dcc3786.png)
+(- own input) 
+> Which character is on this picture?
+![image](https://user-images.githubusercontent.com/110830575/184130740-788191d3-d437-4e90-a4a7-8c28c26891df.png) 
+(- own input)
+> Which character is on this picture?
+![image](https://user-images.githubusercontent.com/110830575/184132301-59e0fad0-f725-43db-b9b4-88619a21491a.png) 
+(- own input) 
+> Which character is on this picture? 
+![image](https://user-images.githubusercontent.com/110830575/184132585-7183c93d-e4cf-40c5-ae88-7bc13db5fcb1.png)
+(- own input) 
+> Which character is on this picture?
+![image](https://user-images.githubusercontent.com/110830575/184132861-63579772-3e30-4350-ab95-39bccc2c181d.png) 
+(- own input) 
+> Which character is on this picture?
+![image](https://user-images.githubusercontent.com/110830575/184133037-40ce9c06-c829-40f6-a51d-98ad11f1286e.png) 
+(- own input) 
+> Which character is on this picture? 
+![image](https://user-images.githubusercontent.com/110830575/184134140-076b9566-7630-40eb-b59c-b3c671c89c5f.png)
+(- own input) 
+> Which character is on this picture? 
+
+(- own input) 
+> Which character is on this picture? 
+(- own input)
+> Which character is on this picture? 
+(- own input) 
+> Adam Sandler is famously known as a comedy actor?
+- [yes]
+- [no]
 > In which genre do/ does ... mostly play characters in?
 - [...]
 > ... is/are mostly seen in which genre?
@@ -93,7 +133,14 @@
 > The following ... is a part of a movie which movie is it?
 - [...]
 > Which movie franchise would you rather have movie marathon in?
-- [...]
+- [Harry Potter]
+- [Die Hard]
+- [Star Wars]
+- [Marvel universe chronological]
+- [The Hobbit & Lord of the Rings]
+- [James Bond]
+- [Pirates of the Caribbean]
+- [The Godfather]
 > Now that you have completed this the cloud with the questions and the one you are sitting dissolve them self and you slowing fall down until you reach solid ground.
 
 ## End-of-game
