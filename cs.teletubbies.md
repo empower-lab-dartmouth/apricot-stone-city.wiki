@@ -16,3 +16,18 @@ The red Teletubbie interrupts her: We don’t have to watch Teletubbies, what do
 Carol shrugs: I don’t kno-
 But then the yellow Teletubbie interrupts her: Oh, that’s no problem. We can do a film recommendation game!
 Carol: Uhh, okay?
+
+
+
+
+
+
+
+
+
+Carol: Go to hell I don’t want to watch your film!
+Carol is trying to run away but Telettubies are catching her and tying her up. Her heart beats so fast and she’s so scared so she’s blacking out.
+Carol opens her eyes but feeling that she can not move
+Carol: Where am I? 
+The film starting playing and Carol feeling better.
+Carol: it´s really interesting I love it!
