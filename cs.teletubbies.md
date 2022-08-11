@@ -39,3 +39,110 @@ The vase falls and almost is touching the ground but luckily Carol catches it la
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
+
+
+{
+            id: 'go-on',
+                convo: [
+                    {
+                        type: 'text',
+                        text: 'Luckily the vase droped on the fluffy carpet. Now carol can see a flickering light at the end of the hallway.',
+                    },
+                ],
+    
+            choices: [
+                {
+                    text: "go to the light source",
+                    logic: [
+                        {
+                            do: [
+                                {
+                                    type: 'goto',
+                                    path: ['go-to-the-light'],
+                                },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            id: 'agree-watching',
+                convo: [
+                    {
+                        type: 'text',
+                        text: 'Carol agrees to watch a Movie with the Teletubbies. .....................',
+                    },
+                ],
+    
+            choices: [
+                {
+                    text: "..................",
+                    logic: [
+                        {
+                            do: [
+                                {
+                                    type: 'goto',
+                                    path: ['ending'],
+                                },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            id: 'ask-which-movie',
+                convo: [
+                    {
+                        type: 'text',
+                        text: 'Carol asks which movie thy want to watch. "Its your choice", the yellow Teletubbie whispers. .....................................',
+                    },
+                ],
+    
+            choices: [
+                {
+                    text: "..................",
+                    logic: [
+                        {
+                            do: [
+                                {
+                                    type: 'goto',
+                                    path: ['ending'],
+                                },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            id: 'ending',
+                convo: [
+                    {
+                        type: 'text',
+                        text: 'end(debugging only)',
+                    },
+                ],
+    
+            choices: [
+                {
+                    text: 'Carol fall asleep.',
+                    logic: [
+                        {
+                            do: [
+                                {
+                                    type: 'goto',
+                                    path: [
+                                        'root',
+                                        'norman-arrives-at-ASC',
+                                        'norman-on-the-plane',
+                                        'introduction',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
