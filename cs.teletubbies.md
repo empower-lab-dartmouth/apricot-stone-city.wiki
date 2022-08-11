@@ -9,7 +9,6 @@ She wakes up in the room but it somehow feels strange. She hears chanting downst
 
 She sees four Teletubbies gathered around the green Teletubbie and watching Teletubbies on the TV on his stomach. They are singing the opening song of the Teletubbies-show.
 http://i.imgur.com/Gtk4NFf.jpg
-<img width="493" alt="Bildschirmfoto 2022-08-10 um 15 48 28" src="https://user-images.githubusercontent.com/105520369/184097166-0ab8494d-334f-4153-b68a-3a015899778a.png">
 
 <img width="1051" alt="Bildschirmfoto 2022-08-11 um 10 42 18" src="https://user-images.githubusercontent.com/105520369/184097132-e79b6ae4-1c93-4497-9cc0-22bd1d440f0c.png">
 
