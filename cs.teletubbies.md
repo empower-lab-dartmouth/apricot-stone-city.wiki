@@ -30,13 +30,13 @@ Carol goes down the stairs. She wants to go to the kitchen, but in the hallway s
 
 ## go-to-the-light-source
 She follows the light to its source, in the livingroom. In the livivngroom she sees the Teletubbies watching a cursed sun on one of their screens, while singing the Teletubbies-show opening-theme. Carol gats nearby slowly. Abrupt they turn their heads in Carols direction and ask "DO YOU WANT TO WATCH A MOVIE?" with a creepy voice.
-- agree to watch a movie
-- ask which movie
+* [agree to watch a movie](#agree-to-watch-a-movie)
+* [ask which movie](#ask-which-movie)
 
 
 ## catch-the-vase
 The vase falls and almost is touching the ground but luckily Carol catches it last second and puts it back to where it was.
-- go to the light source
+* [go to the light source](#go-to-the-light-source)
 
 ## go-on
 Luckily the vase dropped on the fluffy carpet. In this moment Carol can see a flickering light.
