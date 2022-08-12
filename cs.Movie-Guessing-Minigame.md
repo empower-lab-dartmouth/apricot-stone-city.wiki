@@ -1,5 +1,6 @@
 ## How-does-the-Minigame-work?
 ***
+
 The player will get 20 movies displayed. 2 movies for each of the 10 big/famous genre. The genres will be:
 Romance
 Western
