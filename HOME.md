@@ -1,6 +1,6 @@
 owners: @dylanedwardmoore
 
-# Apricot Stone City Wikii
+# Apricot Stone City Wiki
 _Welcome to the Apricot Stone City Dev Platform!_
 <br />
 ![apricot_stone_city_night_icon](https://user-images.githubusercontent.com/5395091/175830425-d815ed07-26ac-4d92-ba4c-cd32dbceecae.png)
