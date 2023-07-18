@@ -103,6 +103,7 @@ Norman: Yes.
 
 Merlin: Ok. Now about k-means. K-means clustering is a very famous and powerful unsupervised machine learning algorithm. It is used to solve many complex unsupervised machine learning problems. A K-means clustering algorithm tries to group similar items in the form of clusters. The number of groups is represented by K. Now on the example of our data set I will try to explain how the k-means clustering algorithm works.
 
+## norman-says-go-on
 Norman: Go on.
 
 Merlin: We begin with defining the number of clusters. Keep in mind that the accuracy of our clustering largely depends on whether we picked the most optimal number of clusters. In our example things are more simple because we know that we have 4 types of fruit, therefore the correct number of clusters is 4.
