@@ -103,7 +103,12 @@ Norman: Yes.
 
 Merlin: Ok. Now about k-means. K-means clustering is a very famous and powerful unsupervised machine learning algorithm. It is used to solve many complex unsupervised machine learning problems. A K-means clustering algorithm tries to group similar items in the form of clusters. The number of groups is represented by K. Now on the example of our data set I will try to explain how the k-means clustering algorithm works.
 
-## norman-says-go-on
+* [Could you explain that in more detail?](Weight)
+* [Ok, that makes sense](Volume)
+* [Give me another example](Volume)
+
+
+## Merlin-creates-centroids
 Norman: Go on.
 
 Merlin: We begin with defining the number of clusters. Keep in mind that the accuracy of our clustering largely depends on whether we picked the most optimal number of clusters. In our example things are more simple because we know that we have 4 types of fruit, therefore the correct number of clusters is 4.
@@ -117,7 +122,9 @@ Merlin: Now Let's put 4 random points into our graphs. These points will later b
 Merlin: Now the distance from the first point to each of the cluster centroids is measured. The point is then assigned to the cluster that is closest to it. This is now repeated for all further points. The final result should look something like this.
 
 <img width="697" alt="Screen Shot 2022-07-06 at 12 51 10 PM" src="https://user-images.githubusercontent.com/68229446/177510775-73a683d1-06a3-4420-81f0-837bbe8c1081.png">
+* [Gotcha!](Volume)
 
+## Calculate-centers
 
 Merlin: Then we calculate the center of each cluster. These centers are the new Centroids of the clusters. So the cluster centroids are moved to the cluster centers.
 
